@@ -1,0 +1,63 @@
+## Introduction
+
+This tutorial is designed to build an application to perform order management for a company. The requirements are that employees can register purchase orders, as well as their receptions and that the purchase orders are integrated into an external system (Primavera ERP).
+
+The extensibility steps assume you have access to a template which includes the configurations for the Primavera ERP. If you do not have access to one, but you have an installation of the ERP, please contact us.
+
+## Steps
+
+Begin by following the [main tutorial](https://github.com/numbersbelieve/MyMIS-Tutorials/wiki/myMIS-Modeling-Tutorial). After it is complete, we will add integration to it:
+
+
+1. Access the application, create a connector, and configure your MyMIS Connector to use its endpoint and license file.
+
+  For help with configuring the connector, see [this tutorial](https://github.com/numbersbelieve/myMIS-Tutorials/wiki/myMIS-Platform-Deployment-and-Configuration).
+
+2. Configure the Primavera external entity to access your ERP using this connector.
+
+  [![](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/5a357f9c6c08223070fb42bfccb9983dc965b5bd/PrimaveraTutorial/Images/1.png)](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/5a357f9c6c08223070fb42bfccb9983dc965b5bd/PrimaveraTutorial/Images/1.png)
+
+3.  Access the modeler, and create an external entity with the code GetERPItem. It should have the following parameters:
+
+  * Query: 
+
+        SELECT Artigo, Descricao
+        FROM Artigo
+
+  * Query Key Parameter:
+
+      Artigo
+
+  * Script: 
+
+     Upload the RemoteQuery.cs file found in this tutorial's folder.
+
+  [![](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/5a357f9c6c08223070fb42bfccb9983dc965b5bd/PrimaveraTutorial/Images/2.png)](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/5a357f9c6c08223070fb42bfccb9983dc965b5bd/PrimaveraTutorial/Images/2.png)
+
+4. Test the connector by accessing the external entity you just created and verifying if the list of articles shows up.
+
+5. Access the modeler again. Now we are going to write to the ERP instead of just reading. Create an Extensibility Script named PurchaseOrder with the following configuration:
+
+  * External System:
+
+    Primavera
+
+  * Entity:
+
+    Interaction -> PurchaseManagement -> PurchaseRequest
+
+  * Action: 
+
+    State transition -> After -> ManagerApprove to Completed
+
+   * Files:
+   
+    Upload the PurchaseOrder.cs file found in this tutorial's folder, set to Remote execution.
+
+  [![](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/5a357f9c6c08223070fb42bfccb9983dc965b5bd/PrimaveraTutorial/Images/3.png)](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/5a357f9c6c08223070fb42bfccb9983dc965b5bd/PrimaveraTutorial/Images/3.png)
+
+6. Access the application, and create and approve a new PurchaseOrder document, using an Item resource that has the same code as one of the ERP articles seen in the previous item. Verify that it is integrated successfully.
+
+## Exercises
+
+See [the exercises page](https://github.com/numbersbelieve/MyMIS-Tutorials/wiki/MyMIS-Primavera-Integration-Tutorial---Exercises) for this tutorial.
