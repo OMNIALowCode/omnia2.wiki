@@ -1,4 +1,3 @@
-# myMIS Platform - Modeling Tutorial
 ## Introduction
 
 This tutorial is designed to build an application to perform order management for a company. The requirements are that employees can register purchase orders, as well as their receptions.
