@@ -6,8 +6,7 @@ The extensibility steps assume you have access to a template which includes the 
 
 ## Steps
 
-Begin by following the [main tutorial](https://github.com/numbersbelieve/MyMIS-Tutorials/wiki/myMIS-Modeling-Tutorial). After it is complete, we will add integration to it:
-
+Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchase Management application from that tutorial is complete, here we will add integration into an external system to its orders:
 
 1. Access the application, create a connector, and configure your MyMIS Connector to use its endpoint and license file.
 
@@ -30,7 +29,7 @@ Begin by following the [main tutorial](https://github.com/numbersbelieve/MyMIS-T
 
   * Script: 
 
-     Upload the [RemoteQuery.cs](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/master/PrimaveraTutorial/Scripts/RemoteQuery_V2.cs).
+     Upload the [RemoteQuery.cs](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/master/PrimaveraTutorial/Scripts/RemoteQuery_V2.cs) file.
 
   [![](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/5a357f9c6c08223070fb42bfccb9983dc965b5bd/PrimaveraTutorial/Images/2.png)](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/5a357f9c6c08223070fb42bfccb9983dc965b5bd/PrimaveraTutorial/Images/2.png)
 
