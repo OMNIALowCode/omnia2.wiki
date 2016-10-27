@@ -155,4 +155,4 @@ Use it to satisfy the commitment you approved in the last section. If you create
 
 ## Exercises
 
-See [the exercises page](../Modeling-Tutorial-Exercises) for this tutorial.
+See [the exercises page](Modeling-Tutorial-Exercises) for this tutorial.
