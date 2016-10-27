@@ -4,7 +4,7 @@ This tutorial is designed to build an application to perform order management fo
 
 This tutorial assumes that you have created a tenant based on the myMIS Modeling Template, and are using a user with modeling privileges (preferably not the subscription's master account) to access this tenant.
 
-See [the Primavera tutorial](https://github.com/numbersbelieve/MyMIS-Tutorials/wiki/MyMIS-Primavera-Integration-Tutorial)  if you want to add integration into an external system to this tutorial, after you complete it.
+See [the Primavera tutorial](../Primavera-ERP-Tutorial)  if you want to add integration into an external system to this tutorial, after you complete it.
 
 ## Modeling the problem
 
@@ -155,4 +155,4 @@ Use it to satisfy the commitment you approved in the last section. If you create
 
 ## Exercises
 
-See [the exercises page](https://github.com/numbersbelieve/MyMIS-Tutorials/wiki/MyMIS-Modeling-Tutorial---Exercises) for this tutorial.
+See [the exercises page](../Modeling-Tutorial-Exercises) for this tutorial.
