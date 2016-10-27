@@ -20,7 +20,7 @@ See [the Primavera tutorial](https://github.com/numbersbelieve/MyMIS-Tutorials/w
 
   The interaction should not have any transactional entities in Summary, but it will have one in Details:
 
-  2.1.  Create a **Commitment** in the Details section with the code GoodsPurchaseRequest. It should be of Increment kind, representing a transaction of the resource Item between the Provider supplier and the receiver myCompany.
+  3.1.  Create a **Commitment** in the Details section with the code GoodsPurchaseRequest. It should be of Increment kind, representing a transaction of the resource Item between the Provider supplier and the receiver myCompany.
 
   [![](https://github.com/numbersbelieve/myMIS-Tutorials/raw/32c5f107803363a06c06db17ff726d72198a02e8/ModelingTutorial/Images/4.png)](https://github.com/numbersbelieve/myMIS-Tutorials/raw/32c5f107803363a06c06db17ff726d72198a02e8/ModelingTutorial/Images/4.png)
 
