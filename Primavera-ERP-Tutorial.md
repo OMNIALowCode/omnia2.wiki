@@ -30,7 +30,7 @@ Begin by following the [main tutorial](https://github.com/numbersbelieve/MyMIS-T
 
   * Script: 
 
-     Upload the RemoteQuery.cs file found in this tutorial's folder.
+     Upload the [RemoteQuery.cs](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/master/PrimaveraTutorial/Scripts/RemoteQuery_V2.cs).
 
   [![](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/5a357f9c6c08223070fb42bfccb9983dc965b5bd/PrimaveraTutorial/Images/2.png)](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/5a357f9c6c08223070fb42bfccb9983dc965b5bd/PrimaveraTutorial/Images/2.png)
 
@@ -52,7 +52,7 @@ Begin by following the [main tutorial](https://github.com/numbersbelieve/MyMIS-T
 
    * Files:
    
-    Upload the PurchaseOrder.cs file found in this tutorial's folder, set to Remote execution.
+    Upload the [PurchaseOrder.cs](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/master/PrimaveraTutorial/Scripts/PurchaseOrder_V2.cs) file, set to Remote execution.
 
   [![](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/5a357f9c6c08223070fb42bfccb9983dc965b5bd/PrimaveraTutorial/Images/3.png)](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/5a357f9c6c08223070fb42bfccb9983dc965b5bd/PrimaveraTutorial/Images/3.png)
 
@@ -60,4 +60,4 @@ Begin by following the [main tutorial](https://github.com/numbersbelieve/MyMIS-T
 
 ## Exercises
 
-See [the exercises page](https://github.com/numbersbelieve/MyMIS-Tutorials/wiki/MyMIS-Primavera-Integration-Tutorial---Exercises) for this tutorial.
+See [the exercises page](Primavera-ERP-Tutorial-Exercises) for this tutorial.
