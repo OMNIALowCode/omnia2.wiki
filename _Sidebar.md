@@ -1,5 +1,6 @@
 * Tutorials
-  * Modeling Tutorial
+  * [Modeling Tutorial](https://github.com/numbersbelieve/myMIS.biz/wiki/Modeling-Tutorial)
+    * [Primavera Tutorial](https://github.com/numbersbelieve/myMIS.biz/wiki/Primavera-Tutorial)
   * SQL Tutorial
   * PDF Tutorial
   * UI Extensibility Tutorial
