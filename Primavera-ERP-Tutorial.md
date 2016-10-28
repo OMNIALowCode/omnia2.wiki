@@ -60,6 +60,6 @@ Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchas
 7. Access the application, and create and approve a new **PurchaseOrder** document, using an **Item** resource that has the same code as an ERP article, and a **Supplier** that has the same code as an ERP supplier. Verify in the ERP that the document is integrated successfully.
 
 ## Next Steps
-There are a set of exercises associated with this tutorial you can follow to improve the produced application and your knowledge of the platform. See the [the exercises page](Primavera-ERP-Tutorial-Exercises)
+There are a set of exercises associated with this tutorial you can follow to improve the produced application and your knowledge of the platform. See [the exercises page](Primavera-ERP-Tutorial-Exercises).
 
 You can continue the tutorials by performing [the SQL tutorial](SQL-Tutorial). 
