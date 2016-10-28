@@ -179,7 +179,7 @@ Now that we have a connection to the SQL Database ready, we can test the connect
 
 14. Add an Approval Stage with Code and Name **"Initial"** and click in the option **Add**
 
-    [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/22.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/22.png)
+    [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/24.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/24.png)
 
 15. Add an Approval Stage with Code and Name **"Approve"** and click in the option **Add**
 
