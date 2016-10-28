@@ -1,6 +1,6 @@
 * Tutorials
   * [1. Modeling](Modeling-Tutorial)
-  * [1.1. Primavera ERP](Primavera-ERP-Tutorial)
+    * [1.1. Primavera ERP](Primavera-ERP-Tutorial)
   * [2. SQL](SQL-Tutorial)
   * [3. PDF](PDF-Tutorial)
   * [4. UI Extensibility](Extensibility-Tutorial)
