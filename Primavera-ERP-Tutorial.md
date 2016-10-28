@@ -22,7 +22,7 @@ Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchas
 
 2. Configure the **Primavera** external entity to access your ERP using this connector.
 
-  [![](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/5a357f9c6c08223070fb42bfccb9983dc965b5bd/PrimaveraTutorial/Images/1.png)](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/5a357f9c6c08223070fb42bfccb9983dc965b5bd/PrimaveraTutorial/Images/1.png)
+  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/PrimaveraTutorial/Images/1.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/PrimaveraTutorial/Images/1.png)
 
 3. Create at least one **Item** and **Supplier** whose codes in the platform match to codes that exist in the Primavera ERP system.
 
@@ -39,9 +39,9 @@ Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchas
 
   * **Script:**
 
-     Upload the [RemoteQuery.cs](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/master/PrimaveraTutorial/Scripts/RemoteQuery_V2.cs) file.
+     Upload the [RemoteQuery.cs](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/PrimaveraTutorial/Scripts/RemoteQuery_V2.cs) file.
 
-  [![](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/5a357f9c6c08223070fb42bfccb9983dc965b5bd/PrimaveraTutorial/Images/2.png)](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/5a357f9c6c08223070fb42bfccb9983dc965b5bd/PrimaveraTutorial/Images/2.png)
+  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/PrimaveraTutorial/Images/2.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/PrimaveraTutorial/Images/2.png)
 
 5. Test the connector by accessing the external entity you just created and verifying if the list of articles shows up.
 
@@ -61,9 +61,9 @@ Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchas
 
    * **Files:**
    
-    Upload the [PurchaseOrder.cs](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/master/PrimaveraTutorial/Scripts/PurchaseOrder_V2.cs) file, set to Remote execution.
+    Upload the [PurchaseOrder.cs](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/PrimaveraTutorial/Scripts/PurchaseOrder_V2.cs) file, set to Remote execution.
 
-  [![](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/5a357f9c6c08223070fb42bfccb9983dc965b5bd/PrimaveraTutorial/Images/3.png)](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/5a357f9c6c08223070fb42bfccb9983dc965b5bd/PrimaveraTutorial/Images/3.png)
+  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/PrimaveraTutorial/Images/3.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/PrimaveraTutorial/Images/3.png)
 
 7. Access the application, and create and approve a new **PurchaseOrder** document, using an **Item** resource that has the same code as an ERP article, and a **Supplier** that has the same code as an ERP supplier. Verify in the ERP that the document is integrated successfully.
 
