@@ -2,6 +2,8 @@
 
 This tutorial is designed to build an application to perform order management for a company. The requirements are that employees can register purchase orders, as well as their receptions.
 
+## Prerequisites
+
 This tutorial assumes that you have created a tenant based on the myMIS **Modeling Template**, and are using a user with modeling privileges (preferably not the subscription's master account) to access this tenant. See [this page](Creating-A-Tenant) to assist in tenant creation.
 
 This tutorial also requires an understanding of the concepts driving the platform, which are described in [this page](Platform-Introduction).
