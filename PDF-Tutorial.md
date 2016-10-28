@@ -2,9 +2,13 @@
 
 This tutorial is designed to build a simple integration flow that exports an agent (Customer) from the myMIS Platform to XML, HTML and PDF formats.
 
+## Prerequisites
+
 This tutorial assumes that you have created a tenant based on the myMIS **Modeling Template**, and are using a user with modeling privileges (preferably not the subscription's master account) to access this tenant. See [this page](Creating-A-Tenant) to assist in tenant creation.
 
 This tutorial also requires an understanding of the concepts driving the platform, which are described in [this page](Platform-Introduction).
+
+You will also need an installation of the myMIS Connector. The installation and configuration process is described in [this tutorial](Connector-Configuration).
 
 ## Exporting an entity to HTML
 
