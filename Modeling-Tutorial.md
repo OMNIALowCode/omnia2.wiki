@@ -154,7 +154,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
   [![](https://github.com/numbersbelieve/myMIS-Tutorials/raw/f56adb894a0454df0511cb910139b740aa917557/ModelingTutorial/Images/26.png)](https://github.com/numbersbelieve/myMIS-Tutorials/raw/f56adb894a0454df0511cb910139b740aa917557/ModelingTutorial/Images/26.png)
 
 ## Next Steps
-There are a set of exercises associated with this tutorial you can follow to improve the produced application and your knowledge of the platform. See the section Exercises.
+There are a set of exercises associated with this tutorial you can follow to improve the produced application and your knowledge of the platform. See [the exercises page](Primavera-ERP-Tutorial-Exercises).
 
 See [the Primavera tutorial](Primavera-ERP-Tutorial) if you want to add integration into an external system to this tutorial. Otherwise, you can continue the tutorials by performing [the SQL tutorial](SQL-Tutorial). 
 
