@@ -2,7 +2,7 @@
 
 This tutorial is designed to build an application to perform order management for a company. The requirements are that employees can register purchase orders, as well as their receptions and that the purchase orders are integrated into an external system (**Primavera ERP**).
 
-The extensibility steps assume you have access to a template which includes the configurations for the Primavera ERP. If you do not have access to one, but you have an installation of the ERP, please contact us.
+It assumes you have access to a template which includes the configurations for the Primavera ERP. If you do not have access to one, but you have an installation of the ERP, please contact us.
 
 ## Steps
 
@@ -59,6 +59,7 @@ Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchas
 
 7. Access the application, and create and approve a new **PurchaseOrder** document, using an **Item** resource that has the same code as an ERP article, and a **Supplier** that has the same code as an ERP supplier. Verify in the ERP that the document is integrated successfully.
 
-## Exercises
+## Next Steps
+There are a set of exercises associated with this tutorial you can follow to improve the produced application and your knowledge of the platform. See the [the exercises page](Primavera-ERP-Tutorial-Exercises)
 
-See [the exercises page](Primavera-ERP-Tutorial-Exercises) for this tutorial.
+You can continue the tutorials by performing [the SQL tutorial](SQL-Tutorial). 
