@@ -1,5 +1,7 @@
 ##Introduction
 
+If you would like to try out the myMIS Platform, we have developed an Azure Resource Manager template that allows you to deploy to your own Azure subscription a version of our platform for you to use.
+
 ##Steps
 
 1. Access the [deployment page](http://www.numbersbelieve.com/deploy.html) on the NumbersBelieve website.
