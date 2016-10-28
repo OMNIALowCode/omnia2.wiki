@@ -22,7 +22,7 @@
 
 5. In five to ten minutes, the deployment will finish. You can follow its progress through accessing the Resource Group and clicking the "Last Deployment" option, or through the notification feature on the Azure Portal.
 
-6. When the deployment finishes, you can access the website. Select the resource group and open the website (Named wsmymis<random string>). Click the Browse button to open it, and you should be ready to start using the platform!
+6. When the deployment finishes, you can access the website. Select the resource group and open the website (it is named wsmymis followed by a random string, to guarantee unique names across Azure). Click the Browse button to open it, and you should be ready to start using the platform!
 
 ## Next Steps
 Begin by [creating a tenant](Creating-A-Tenant). After you complete that process, you can start modeling. We recommend you begin with [the modeling tutorial](Modeling-Tutorial).
