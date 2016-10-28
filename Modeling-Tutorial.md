@@ -4,7 +4,7 @@ This tutorial is designed to build an application to perform order management fo
 
 This tutorial assumes that you have created a tenant based on the myMIS Modeling Template, and are using a user with modeling privileges (preferably not the subscription's master account) to access this tenant.
 
-See [the Primavera tutorial](Primavera-ERP-Tutorial)  if you want to add integration into an external system to this tutorial, after you complete it.
+See [the Primavera tutorial](Primavera-ERP-Tutorial) if you want to add integration into an external system to this tutorial, after you complete it.
 
 ## Modeling the problem
 
