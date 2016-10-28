@@ -59,3 +59,9 @@ This tutorial also requires an understanding of the concepts driving the platfor
 8. Place a valid IBAN (for example, you can try one of the following: PT50123443211234567890172, GB29NWBK60161331926819, ES9121000418450200051332, FR1420041010050500013M02606). The platform lets you save as normal.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/6.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/6.png)
+
+## Next Steps
+There are a set of exercises associated with this tutorial you can follow to improve the produced application and your knowledge of the platform. See [the exercises page](Extensibility-Tutorial-Exercises).
+
+This is the last tutorial in our current proposed order. If you skipped any of the others, now is a good time to go back and check them out! Otherwise, just start developing in the platform - there is no better way to learn than to start working on that project you've just gotten proposed.
+
