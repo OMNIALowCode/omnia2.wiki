@@ -20,7 +20,7 @@ Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchas
 
 4.  Access the modeler, and create an external entity with the code **GetERPItem**. It should have the following parameters:
 
-  * **Query: **
+  * **Query:**
 
         SELECT Artigo, Descricao
         FROM Artigo
@@ -29,7 +29,7 @@ Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchas
 
       Artigo
 
-  * **Script: **
+  * **Script:**
 
      Upload the [RemoteQuery.cs](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/master/PrimaveraTutorial/Scripts/RemoteQuery_V2.cs) file.
 
@@ -47,7 +47,7 @@ Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchas
 
     Interaction -> PurchaseManagement -> PurchaseRequest
 
-  * **Action: **
+  * **Action:**
 
     State transition -> After -> ManagerApprove to Completed
 
