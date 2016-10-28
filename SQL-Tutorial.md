@@ -9,8 +9,6 @@ Prepare your database by executing both _.sql_ files found in this tutorial's fo
 1. [TutorialDatabase.sql](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/SQLTutorial/Scripts/TutorialDatabase.sql)
 2. [TutorialDatabase - Sample Data.sql](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/SQLTutorial/Scripts/TutorialDatabase%20-%20Sample%20Data.sql)
 
-Ensure your connector has, in its `<Plugin code="Script">` entry, the PATH set to include the .NET Framework folder. An example would be `<Plugin code="Script" options="PATH=C:\Windows\Microsoft.NET\Framework\v4.0.30319"/>`
-
 ## Modeling Entities
 
 1. Access to the Modeler to edit the Tenant (TODO: EXPLAIN)  
@@ -25,7 +23,7 @@ Ensure your connector has, in its `<Plugin code="Script">` entry, the PATH set t
 
 5. When the process is created, create an interaction under the process you just created using the option **Add Interaction**
 
-(TODO: ADD PRINT HERE)
+    [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/22.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/22.png)
 
 6. Set the code and name to **"Task"**. 
 
@@ -49,7 +47,7 @@ Ensure your connector has, in its `<Plugin code="Script">` entry, the PATH set t
 
 3. Edit the **"SystemVersion"** attribute.
 
-  (TODO: PRINT HERE)
+    [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/23.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/23.png)
 
 4. Set the Default Value in the **Behaviour** Tab to *1*.
 
@@ -181,7 +179,7 @@ Now that we have a connection to the SQL Database ready, we can test the connect
 
 14. Add an Approval Stage with Code and Name **"Initial"** and click in the option **Add**
 
-(TODO: Add print)
+    [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/22.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/22.png)
 
 15. Add an Approval Stage with Code and Name **"Approve"** and click in the option **Add**
 
