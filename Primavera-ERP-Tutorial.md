@@ -16,7 +16,9 @@ Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchas
 
   [![](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/5a357f9c6c08223070fb42bfccb9983dc965b5bd/PrimaveraTutorial/Images/1.png)](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/5a357f9c6c08223070fb42bfccb9983dc965b5bd/PrimaveraTutorial/Images/1.png)
 
-3.  Access the modeler, and create an external entity with the code GetERPItem. It should have the following parameters:
+3. Create at least one Item and Supplier whose codes in the platform match to codes that exist in the Primavera ERP system.
+
+4.  Access the modeler, and create an external entity with the code GetERPItem. It should have the following parameters:
 
   * Query: 
 
@@ -33,9 +35,9 @@ Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchas
 
   [![](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/5a357f9c6c08223070fb42bfccb9983dc965b5bd/PrimaveraTutorial/Images/2.png)](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/5a357f9c6c08223070fb42bfccb9983dc965b5bd/PrimaveraTutorial/Images/2.png)
 
-4. Test the connector by accessing the external entity you just created and verifying if the list of articles shows up.
+5. Test the connector by accessing the external entity you just created and verifying if the list of articles shows up.
 
-5. Access the modeler again. Now we are going to write to the ERP instead of just reading. Create an Extensibility Script named PurchaseOrder with the following configuration:
+6. Access the modeler again. Now we are going to write to the ERP instead of just reading. Create an Extensibility Script named PurchaseOrder with the following configuration:
 
   * External System:
 
@@ -55,7 +57,7 @@ Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchas
 
   [![](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/5a357f9c6c08223070fb42bfccb9983dc965b5bd/PrimaveraTutorial/Images/3.png)](https://raw.githubusercontent.com/numbersbelieve/myMIS-Tutorials/5a357f9c6c08223070fb42bfccb9983dc965b5bd/PrimaveraTutorial/Images/3.png)
 
-6. Access the application, and create and approve a new PurchaseOrder document, using an Item resource that has the same code as one of the ERP articles seen in the previous item. Verify that it is integrated successfully.
+7. Access the application, and create and approve a new PurchaseOrder document, using an Item resource that has the same code as one of the ERP articles seen in the previous item. Verify that it is integrated successfully.
 
 ## Exercises
 
