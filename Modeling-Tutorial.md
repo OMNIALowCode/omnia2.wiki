@@ -150,7 +150,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/24.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/24.png)
 
-2. In **Data Visualisation > Dashboards**, create a Dashboard named **Homepage**. Add a **List** type element to it, identifying the list you just created, and setting it to size 12, row 1 and column 1.
+2. In **Data Visualisation > Dashboards**, create a Dashboard named **Homepage** and mark as **Homepage dashboard**. Add a **List** type element to it, identifying the list you just created, and setting it to size 12, row 1 and column 1.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/23.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/23.png)
 
