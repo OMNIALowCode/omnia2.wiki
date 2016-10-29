@@ -11,7 +11,11 @@ Prepare your database by executing both _.sql_ files found in this tutorial's fo
 
 ## Modeling Entities
 
-1. Access to the Modeler to edit the Tenant (TODO: EXPLAIN)  
+1. Start by accessing the Modeler.
+
+   1.1. Open the user menu (click in the user name, placed in the top-right corner)
+
+   1.2. Choose the option Modeler
 
 2. Create an **Agent** Type (**Create now** button under the Agent tile) with the Code and Name **"Employee"** 
 
