@@ -10,35 +10,42 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
 ## Modeling the problem
 
-1. Start by entering the **Modeler**, and following its prompts to create an **Agent** called **Supplier**, and a **Resource** called **Item**. You do not need to customize them for now.
+1. Start by entering the **Modeler**.
+
+  1.1. Open the user menu (click in the user name, placed in the top-right corner)
+
+  1.2. Choose the option **Modeler**
+
+
+2. Follow the prompts to create an **Agent** called **Supplier**, and a **Resource** called **Item**. You do not need to customize them for now.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/1.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/1.png)
 
-2. Through the menu, access **Processes and Interactions**. Create a process called **PurchasesManagement**.
+3. Through the menu, access **Processes and Interactions**. Create a process called **PurchasesManagement**.
 
-3. Create an interaction under the process you just created, called **PurchaseRequest**.
+4. Create an interaction under the process you just created, called **PurchaseRequest**.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/3.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/3.png)
 
   The interaction should not have any transactional entities in Summary, but it will have one in Details:
 
-  3.1.  Create a **Commitment** in the Details section with the code **GoodsPurchaseRequest**. It should be of Increment kind, representing a transaction of the resource Item between the Provider supplier and the receiver myCompany.
+  4.1.  Create a **Commitment** in the Details section with the code **GoodsPurchaseRequest**. It should be of Increment kind, representing a transaction of the resource Item between the Provider supplier and the receiver myCompany.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/4.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/4.png)
 
   Save the interaction.
 
-4. Leave the modeler by entering the application. We will now proceed to add some data.
+5. Leave the modeler by entering the application. We will now proceed to add some data.
   
-5. Create a **myCompany**, in **Configurations > myCompany**.
+6. Create a **myCompany**, in **Configurations > myCompany**.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/5.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/5.png) 
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/6.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/6.png)
 
-6. Follow the same process to also create an **Item** and a **Supplier**.
+7. Follow the same process to also create an **Item** and a **Supplier**.
 
-7. After creating the company, the **Purchase Management** section will show up in the menu. Access the **Purchase Request > Purchase Management > Create** option. See that the entities you just created are possible to select in the relevant fields (click to expand).
+8. After creating the company, the **Purchase Management** section will show up in the menu. Access the **Purchase Request > Purchase Management > Create** option. See that the entities you just created are possible to select in the relevant fields (click to expand).
 ´
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/7.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/7.png)
 
