@@ -53,5 +53,5 @@ If you want to try one of the tutorials, these are the steps you should follow:
 
 The administration user of the tenant will be created if they do not exist yet, but they must be edited through **Users > List** if you want them to have modeling access to this new tenant.
 
-3. When the tenant is created, access it with the platform's administration account or the new administration user, if you gave them modeling permissions. You are now ready to begin the tutorials! We suggest you begin with [the modeling tutorial](Modeling-Tutorial).
+1. When the tenant is created, access it with the platform's administration account or the new administration user, if you gave them modeling permissions. You are now ready to begin the tutorials! We suggest you begin with [the modeling tutorial](Modeling-Tutorial).
 
