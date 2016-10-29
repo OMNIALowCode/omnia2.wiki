@@ -51,7 +51,11 @@ If you want to try one of the tutorials, these are the steps you should follow:
 
 2. Fill the tenant in with the information you need. It should have the Modeling Template as the template it's based on, and be of Demonstration type. We recommend to create the tenant with a new administrator user (different from the subscription manager).
 
-The administration user of the tenant will be created if they do not exist yet, but they must be edited through **Users > List** if you want them to have modeling access to this new tenant.
+The administration user of the tenant will be created if they do not exist yet, but they must be edited if you want them to have modeling access to this new tenant.
 
-1. When the tenant is created, access it with the platform's administration account or the new administration user, if you gave them modeling permissions. You are now ready to begin the tutorials! We suggest you begin with [the modeling tutorial](Modeling-Tutorial).
+1. Through the menu, access **Users > List**.
+
+2. Edit the user you want, mark the system role **Modeler** and select the new tenant in the list.
+
+When the tenant is created, access it with the platform's administration account or the new administration user, if you gave them modeling permissions. You are now ready to begin the tutorials! We suggest you begin with [the modeling tutorial](Modeling-Tutorial).
 
