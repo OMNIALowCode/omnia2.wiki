@@ -30,7 +30,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
   The interaction should not have any transactional entities in Summary, but it will have one in Details:
 
   4.1.  Create a **Commitment** in the Details section with the code **GoodsPurchaseRequest**. 
-  It should be of **Increment** kind, representing a transaction of the **resource Item** between the **Provider Supplier** and the **receiver myCompany**.
+  It should be of **Increment** kind, representing a transaction of the **resource Item** between the **provider Supplier** and the **receiver myCompany**.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/4.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/4.png)
 
