@@ -109,13 +109,11 @@ Now that we have a connection to the SQL Database ready, we can test the connect
 
 1. Go back to the Modeler using the side bar accessible when you click in your username, and select the option **Modeler**.
 
-2. In the tenant list, edit the Tenant where you are working.
+2. In the navigation bar click the **External > Entities** options 
 
-3. In the navigation bar click the **External > Entities** options 
+3. With the **Add new** option create an external entity with code **"ExternalProject"** and name **"External Project"**.
 
-4. With the **Add new** option create an external entity with code **"ExternalProject"** and name **"External Project"**.
-
-5. Set the **Query** field:
+4. Set the **Query** field:
 
           SELECT [Code]
                 ,[Name]
@@ -123,13 +121,13 @@ Now that we have a connection to the SQL Database ready, we can test the connect
           FROM [dbo].[Project]
           WHERE [EndDate] IS NULL
 
- 6. Identitfy the **Query Key Parameter** with: **Code**
+ 5. Identitfy the **Query Key Parameter** with: **Code**
 
- 7. In the **Script file**, upload the *[SQLRemoteQuery_V2.cs](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/SQLTutorial/Scripts/SqlRemoteQuery_V2.cs)* file found in this tutorial's folder.
+ 6. In the **Script file**, upload the *[SQLRemoteQuery_V2.cs](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/SQLTutorial/Scripts/SqlRemoteQuery_V2.cs)* file found in this tutorial's folder.
 
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/5.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/5.png)
 
- 8. Save the External Entity.
+ 7. Save the External Entity.
  
     *If the connection to the database fails (for example, you did not connect the connector yet), you will see a Warning (yellow) notification (at the navigation bar), informing you that the default view for this external entity was not created.* 
 
