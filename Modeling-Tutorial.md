@@ -119,7 +119,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
 ## Request fulfillment
 1. Access the modeler. Create a new interaction (**GoodsPurchaseReceipt**) under the PurchasesManagement process. Just like the previous interaction, have no entity in Summary, and, in the Details:
 
-  1.1 Create an **Event** with the code **ItemReceipt**, of Increment type, between the provider agent Supplier and the receiver agent myCompany, transactioning the resource Item.
+  1.1 Create an **Event** with the code **ItemReceipt**, of **Increment** kind, between the **provider Supplier** and the **receiver myCompany**, transactioning the **resource Item**.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/19.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/19.png)
 
