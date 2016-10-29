@@ -12,49 +12,55 @@ You will also need an installation of the myMIS Connector. The installation and 
 
 ## Exporting an entity to HTML
 
-1. Start by entering the **Modeler**, and following its prompts to create an agent called Customer. You do not need to create a Resource, as we will have no interactions for this example.
+1. Start by accessing the **Modeler**.
+
+  1.1. Open the user menu (click in the user name, placed in the top-right corner)
+
+  1.2. Choose the option **Modeler**
+
+2. Following the prompts to create an agent called Customer. You do not need to create a Resource, as we will have no interactions for this example.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/1.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/1.png)
 
-2. In **Entities > Agents**, edit the agent Customer, and add the following attributes to it:
+3. In **Entities > Agents**, edit the agent Customer, and add the following attributes to it:
 
-  2.1. **ContractStart** and **ContractEnd**, of type **Date**
+  3.1. **ContractStart** and **ContractEnd**, of type **Date**
   
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/2.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/2.png)
   
-  2.2. **Address**, of type **Text**
+  3.2. **Address**, of type **Text**
     
-  2.3. **FinancialID**, of type **Text**
+  3.3. **FinancialID**, of type **Text**
 
-  2.4. **Supplier**, of type **Other Entity > Agent > myCompany**
+  3.4. **Supplier**, of type **Other Entity > Agent > myCompany**
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/3.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/3.png)
 
-3.  Access **External > Systems** in the menu, and create an external system called **ExternalSystem**, which will represent the server where we want to export our customers' files. Before saving the external system:
+4.  Access **External > Systems** in the menu, and create an external system called **ExternalSystem**, which will represent the server where we want to export our customers' files. Before saving the external system:
 
-  3.1. Add a default value (for example, 1) to the **SystemVersion** attribute, and make it **not Visible**. It is not necessary for this example.
+  4.1. Add a default value (for example, 1) to the **SystemVersion** attribute, and make it **not Visible**. It is not necessary for this example.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/4.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/4.png)
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/5.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/5.png)
 
-  3.2. Make the **Username** and **Password** fields also **not Visible** (we won't need them for this example)
+  4.2. Make the **Username** and **Password** fields also **not Visible** (we won't need them for this example)
 
-  3.3. Add a new attribute, **FilePath**, of type **Text**
+  4.3. Add a new attribute, **FilePath**, of type **Text**
 
-4. Access the application. Create a connector, in **Administration > Connectors**, and configure your **myMIS Connector** to use its endpoint and license file.
+5. Access the application. Create a connector, in **Administration > Connectors**, and configure your **myMIS Connector** to use its endpoint and license file.
 
   For help with configuring the connector, see [this tutorial](Connector-Configuration).
 
-5. Create a **myCompany**, in **Configurations > myCompany**.
+6. Create a **myCompany**, in **Configurations > myCompany**.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/12.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/12.png)
   
-6. Access **Configurations > ExternalSystem** and create an instance of the external system that uses this connector. Define the external machine's path where you want your documents to be saved to in the **FilePath** attribute.
+7. Access **Configurations > ExternalSystem** and create an instance of the external system that uses this connector. Define the external machine's path where you want your documents to be saved to in the **FilePath** attribute.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/6.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/6.png)
 
-7. Access the modeler again. Access **Scripting** in the menu, and create an **Extensibility Script** named **Create Customer File** with the following configuration:
+8. Access the modeler again. Access **Scripting** in the menu, and create an **Extensibility Script** named **Create Customer File** with the following configuration:
 
   * **External System:**
 
@@ -74,7 +80,7 @@ You will also need an installation of the myMIS Connector. The installation and 
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/7.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/7.png)
 
-8. Access the application, and create a new **Customer**. Verify that the HTML file is exported to the folder you defined in step 6.
+9. Access the application, and create a new **Customer**. Verify that the HTML file is exported to the folder you defined in step 6.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/8.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/8.png)
 
