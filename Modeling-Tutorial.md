@@ -157,7 +157,8 @@ This tutorial also requires an understanding of the concepts driving the platfor
 3. Access the application again, and submit a new **Purchase Request** for approval. Verify that it is seen in the **Dashboard** you just created.
 
 ## Security configurations
-1. First, create a role named **SubmittingUser**. This role should have access to **Data Access** and **List** on every entity and interaction. For the Purchase Request and Goods Purchase Receipt interactions, they should also have access to **Create** and **Edit**, as well as the default list for those operations.
+1. In the application, access Administration > Security Configurations > Roles > Create, to create a role, named **SubmittingUser**. 
+<br/>This role should have access to **Data Access** and **List** on every entity and interaction. For the Purchase Request and Goods Purchase Receipt interactions, they should also have access to **Create** and **Edit**, as well as the default list for those operations.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/25.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/25.png)
 
