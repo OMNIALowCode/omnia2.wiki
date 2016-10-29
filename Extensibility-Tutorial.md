@@ -35,7 +35,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
   * **Files:**
    
-      Upload the [ValidateIBAN.cs](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Scripts/ValidateIBAN.cs) file, set to Local execution.
+      Upload the [ValidateIBAN.cs](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/ExtensibilityTutorial/Scripts/Validate_IBAN.cs) file, set to Local execution.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/3.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/3.png)
 
