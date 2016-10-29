@@ -10,7 +10,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
 ## Modeling the problem
 
-1. Start by entering the **Modeler**.
+1. Start by accessing the **Modeler**.
 
   1.1. Open the user menu (click in the user name, placed in the top-right corner)
 
