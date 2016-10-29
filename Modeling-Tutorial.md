@@ -70,7 +70,9 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/10.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/10.png)
 
-  1.4. Go back to the application and verify that it looks much more readable _(click to expand)_.
+  1.4. Save the changes
+  
+  1.5. Go back to the application and verify that it looks much more readable _(click to expand)_.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/11.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/11.png)
 
