@@ -3,7 +3,7 @@ Welcome to the myMIS.biz wiki!
 This wiki contains a set of tutorials and documentation for the myMIS Platform. 
 
 ### Tutorials
-In order to execute the tutorials, you will need an account on a subscription of the platform. You can request an account on our subscription at [myMIS.biz](http://myMIS.biz), or follow the deployment steps at [Deploying the Platform](./wiki/Deploying-the-Platform).
+In order to execute the tutorials, you will need an account on a subscription of the platform. You can request an account on our subscription at [myMIS.biz](http://myMIS.biz), or follow the deployment steps at [Deploying the Platform](./Deploying-the-Platform).
 
 Most tutorials also require the myMIS Connector, which is available from [our site](http://www.numbersbelieve.com).
 
