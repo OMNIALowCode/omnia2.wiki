@@ -35,7 +35,7 @@ You will also need an installation of the myMIS Connector. The installation and 
   3.4. **Supplier**, of type **Other Entity > Agent > myCompany**
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/3.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/3.png)
-
+  3.5. Save the changes
 4.  Access **External > Systems** in the menu, and create an external system called **ExternalSystem**, which will represent the server where we want to export our customers' files. Before saving the external system:
 
   4.1. Add a default value (for example, 1) to the **SystemVersion** attribute, and make it **not Visible**. It is not necessary for this example.
