@@ -78,7 +78,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
 ## Adding an approval flow
 
-1. Go back to the modeler, and start by creating a new Agent, **Employee**, through **Entities > Agents**. Make sure this agent has the **Allow Users** parameter set to true. This will allow a user's account on the platform to be automatically mapped to an instance of this entity.
+1. Go back to the modeler, and start by creating a new Agent, **Employee**, through **Entities > Agents**. Make sure this agent has the **Allow Users** (under Other configurations) parameter set to true. This will allow a user's account on the platform to be automatically mapped to an instance of this entity.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/12.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/12.png)
 
