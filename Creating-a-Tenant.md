@@ -49,7 +49,7 @@ If you want to try one of the tutorials, these are the steps you should follow:
 
 1. Access the Subscription Management and, through the menu, access **Tenant Accounts > Create**.
 
-2. Fill the tenant in with the information you need. It should have the Modeling Template as the template it's based on, and be of Demonstration type. We recommend to create the tenant with a new administrator user (different from the subscription manager)
+2. Fill the tenant in with the information you need. It should have the Modeling Template as the template it's based on, and be of Demonstration type. We recommend to create the tenant with a new administrator user (different from the subscription manager).
 
 The administration user of the tenant will be created if they do not exist yet, but they must be edited through **Users > List** if you want them to have modeling access to this new tenant.
 
