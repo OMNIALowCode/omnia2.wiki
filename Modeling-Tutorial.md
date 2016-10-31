@@ -169,7 +169,9 @@ This tutorial also requires an understanding of the concepts driving the platfor
 ## Next Steps
 There are a set of exercises associated with this tutorial you can follow to improve the produced application and your knowledge of the platform. See [the exercises page](Modeling-Tutorial-Exercises).
 
-See [the Primavera tutorial](Primavera-ERP-Tutorial) if you want to add integration into an external system to this tutorial. Otherwise, you can continue the tutorials by performing [the SQL tutorial](SQL-Tutorial). 
+The next tutorial we recommend is [the SQL tutorial](SQL-Tutorial). 
+
+See [the Primavera tutorial](Primavera-ERP-Tutorial) if you want to add integration into a Primavera external system to this tutorial. 
 
 ## Exercises
 
