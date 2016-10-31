@@ -78,41 +78,64 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
 ## Adding an approval flow
 
-1. Go back to the modeler, and start by creating a new Agent, **Employee**, through **Entities > Agents**. Make sure this agent has the **Allow Users** (under Other configurations) parameter set to true. This will allow a user's account on the platform to be automatically mapped to an instance of this entity.
+1. Go back to the modeler, and start by creating a new Agent, **Employee**, through **Entities > Agents**. 
+
+2. Prepare it for approvals, by marking the **Allow Users** checkbox at the **Other configurations** tab.
+
+_This will allow a user's account on the platform to be automatically mapped to an instance of this entity._
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/12.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/12.png)
 
-2. Also in **Entities > Agents**, edit the **myCompany** agent, and add a new attribute to it, of type **Other Entity** and representing an **Employee** agent. Name the attribute **Manager**.
+3. **Save** the Employee entity.
+
+4. Also in **Entities > Agents**, edit the **myCompany** agent.
+
+5. Add a new attribute to it, of type **Other Entity** and representing an **Employee** agent. Name the attribute **Manager**.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/13.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/13.png)
 
-3. Go back to the application, and create an Employee, in **Configurations > Employee**.
+6. Go back to the application, and create an Employee, in **Configurations > Employee**.
 
-4. Edit the company you are using, and make its **Manager** the Employee you just created.
+7. Edit the company you are using, and make its **Manager** the Employee you just created.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/17.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/17.png)
 
-5. Access **Administration > Security Configurations > Users > List**, and edit your current user to be associated with the Employee (If you are using the platform's administrator account, you will need to create a new user for this step).
+8. Access **Administration > Security Configurations > Users > List**, and edit your current user to be associated with the Employee (If you are using the platform's administrator account, you will need to create a new user for this step).
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/14.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/14.png)
 
-6. Go back to the modeler, and access the **Configure Approval Stages** option for the **PurchaseRequest** interaction. 
+9. Go back to the modeler, and access the **Configure Approval Stages** option for the **PurchaseRequest** interaction. 
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/15.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/15.png)
 
-  We are going to add a flow of approvals consisting of three distinct approval stages:
+  We are going to add a flow of approvals consisting of three distinct approval stages.
 
-  * **Pending**, the start stage. Its next stage when approved will be ManagerApprove;
+10. Add an Approval Stage with Code and Name **"Pending"** and click the option Add.
 
-  * **ManagerApprove**, the stage where the approval is performed. You need to define an approval rule here, with the Assign To being Company.Manager.User, and mark the Goods Purchase Request commitment as the commitment to approve, in the To Approve section. Its next stage when approved will be Completed, and when rejected will be Pending.
+11. Add an Approval Stage with Code and Name **"ManagerApprove"** and click the option Add.
+
+12. Add an Approval Stage with Code and Name **"Completed"** and click the option Add.
+
+13. Configure the "Pending" approval stage:
+  * Set it as the **Start Stage**;
+
+  * Set its Next Stage When Approved to **"ManagerApprove"**.
+
+14. Configure the "ManagerApprove" approval stage:
+  * Define an approval rule here, with the **Assign To** to Company.Manager.User;
+
+  * In To Approve, mark Goods Purchase Request as the commitment to approve;
+
+  * Set its Next Stage When Approved to **Completed**.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/16.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/16.png)
 
-  * **Completed**, the end stage.
+15. Configure the "Completed" approval stage:
+  * Set it as an **End Stage**
 
-7. Go back to the application, and create a new Purchase Request. Here, the button **Submit for Approval** will appear. Submit an interaction for approval.
+16. Go back to the application, and create a new Purchase Request. Here, the button **Submit for Approval** will appear. Submit an interaction for approval.
 
-8. Access the **Manager Approve** option under the Purchase Request, and approve the request you just submitted.
+17. Access the **Manager Approve** option under the Purchase Request, and approve the request you just submitted.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/18.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/18.png)
 
