@@ -82,7 +82,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
 2. Prepare it for approvals, by marking the **Allow Users** checkbox at the **Other configurations** tab.
 
-_This will allow a user's account on the platform to be automatically mapped to an instance of this entity._
+  _This will allow a user's account on the platform to be automatically mapped to an instance of this entity._
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/12.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/12.png)
 
@@ -131,7 +131,7 @@ _This will allow a user's account on the platform to be automatically mapped to 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/16.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/16.png)
 
 15. Configure the "Completed" approval stage:
-  * Set it as an **End Stage**
+  * Set it as an **End Stage**.
 
 16. Go back to the application, and create a new Purchase Request. Here, the button **Submit for Approval** will appear. Submit an interaction for approval.
 
