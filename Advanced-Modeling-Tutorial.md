@@ -11,13 +11,15 @@ This tutorial also requires an understanding of the concepts driving the platfor
 It is necessary to have completed the steps in the [Modeling tutorial](Modeling-Tutorial), as this tutorial builds upon it. 
 
 ## Request fulfillment
-1. Access the modeler. Create a new interaction (**GoodsPurchaseReceipt**) under the PurchasesManagement process. Just like the previous interaction, have no entity in Summary, and, in the Details:
+1. Access the modeler. Create a new interaction (**GoodsPurchaseReceipt**) under the PurchasesManagement process. 
 
-  1.1 Create an **Event** with the code **ItemReceipt**, of **Increment** kind, between the **provider Supplier** and the **receiver myCompany**, transactioning the **resource Item**.
+2. In the **Details** section, create an **Event** with the code **ItemReceipt**, of **Increment** kind, between the **provider Supplier** and the **receiver myCompany**, transactioning the **resource Item**.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/19.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/19.png)
 
-2. Access the **Configure Fulfillments** option for the interaction you just created. 
+3. **Save** the Interaction.
+
+4. Access the **Configure Fulfillments** option for the interaction you just created. 
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/20.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/20.png)
 
@@ -25,7 +27,7 @@ It is necessary to have completed the steps in the [Modeling tutorial](Modeling-
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/21.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/21.png)
 
-3. Go back to the application. Submit a new **Goods Purchase Receipt** interaction, and note the Import option. 
+5. Go back to the application. Submit a new **Goods Purchase Receipt** interaction, and note the Import option. 
 
   Use it to satisfy the commitment you approved in the last section. If you create a new goods receipt afterwards and access the Import button again, the commitment will show up as fulfilled.
 
@@ -34,29 +36,40 @@ It is necessary to have completed the steps in the [Modeling tutorial](Modeling-
 ## Customizing lists 
 1. Access the modeler. Select the **PurchaseRequest** interaction, and access its **Configure Views** screen. Create a new view, named **Pending Purchase Requests**, with the following settings:
 
-  1.1. Add the **NumberSerieCode**, **Number**, **DateCreated**, **Supplier** _(Agent:#Supplier.Code)_, **CompanyCode** _(Agent:Company.Code)_ and **ApproverEmail** fields to the list. The ApproverEmail field will have to be entered manually, but the others are available from the selector. Add labels to identify these fields.
+2. Add the **NumberSerieCode**, **Number**, **DateCreated**, **Supplier** _(Agent:#Supplier.Code)_, **CompanyCode** _(Agent:Company.Code)_ and **ApproverEmail** fields to the list. The ApproverEmail field will have to be entered manually, but the others are available from the selector. Add labels to identify these fields.
 
-  1.2. In the **Data filtering** tab, add the condition **ApprovalStageCode='ManagerApprove'**
+3. In the **Data filtering** tab, add the condition **ApprovalStageCode='ManagerApprove'**
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/22.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/22.png)
 
-  1.3. Access the tab **Operations**, and make all operations unavailable except for Approve.
+4. Access the tab **Operations**, and make all operations unavailable except for Approve.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/24.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/24.png)
 
-2. In **Data Visualisation > Dashboards**, create a Dashboard named **Homepage** and mark as **Homepage dashboard**. Add a **List** type element to it, identifying the list you just created, and setting it to size 12, row 1 and column 1.
+5. **Save** the list.
+
+6. In **Data Visualisation > Dashboards**, create a Dashboard named **Homepage**.
+
+7. Mark the **Homepage dashboard** checkbox. 
+
+8. Add a **List** type element to the dashboard, identifying the list you just created, and setting it to size 12, row 1 and column 1.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/23.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/23.png)
 
-3. Access the application again, and submit a new **Purchase Request** for approval. Verify that it is seen in the **Dashboard** you just created.
+9. Access the application again, and submit a new **Purchase Request** for approval. Verify that it is seen in the **Dashboard** you just created by accessing the homepage or **Dashboards > Homepage**.
 
 ## Security configurations
 1. In the application, access **Administration > Security Configurations > Roles > Create**, to create a role, named **SubmittingUser**. 
-<br/>This role should have access to **Data Access** and **List** on every entity and interaction. For the Purchase Request and Goods Purchase Receipt interactions, they should also have access to **Create** and **Edit**, as well as the default view for those operations.
+
+2. Set access to **Data Access** and **List** on every entity and interaction. 
+
+3. For the Purchase Request and Goods Purchase Receipt interactions, they should also have access to **Create** and **Edit**, as well as the default view for those operations.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/25.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/25.png)
 
-2. Create a new user, accessing **Administration > Security Configurations > Users > Create**, utilizing this role. Login with them (preferrably on a separate browser) and verify what options they have access to. Submit a **PurchaseOrder** and approve it with your modeling user.
+4. **Save** the created role.
+
+5. Create a new user, accessing **Administration > Security Configurations > Users > Create**, utilizing this role. Login with them (preferrably on a separate browser) and verify what options they have access to. Submit a **PurchaseOrder** and approve it with your modeling user.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/26.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/26.png)
 
