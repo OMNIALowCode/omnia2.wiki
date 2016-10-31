@@ -21,31 +21,29 @@ Prepare your database by executing both _.sql_ files found in this tutorial's fo
 
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/15.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/15.png)
 
-3. Create a **Resource** Type with the Code and Name **"Hours"**
+3. Through the top navigation menu, access to **Processes and Interactions**, click the **Add new Process** button and create a process with the code **"TaskManagement"** and the name **"Task Management"**. 
 
-4. Through the top navigation menu, access to **Processes and Interactions**, click the **Add new Process** button and create a process with the code **"TaskManagement"** and the name **"Task Management"**. 
-
-5. When the process is created, create an interaction under the process you just created using the option **Add Interaction**
+4. When the process is created, create an interaction under the process you just created using the option **Add Interaction**
 
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/22.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/22.png)
 
-6. Set the code and name to **"Task"**. 
+5. Set the Code and Name of the Interaction to **"Task"**. 
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/16.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/16.png)
   
-7. Add an attribute (*option Add Attribute* in the Attributes section) to this interaction, with the Code and Name **"Description"**, of **Text** type.
+6. Add an attribute (*option Add Attribute* in the Attributes section) to this interaction, with the Code and Name **"Description"**, of **Text** type.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/17.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/17.png)
 
-8. Add an attribute, with code and name equal to **"Completed"**, of **True/False** (boolean) type.
+7. Add an attribute, with code and name equal to **"Completed"**, of **True/False** (boolean) type.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/1.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/1.png)
 
-9. Save the interaction.
+8. Save the interaction.
 
 ## Model the SQL Server system
 
-1. Access **External > Systems** in the  top menu
+1. Access **External > Systems** in the top menu.
 
 2. Create an external system (*option Add New*) with the Code **"SqlDatabase"** and the name **"Sql Database"**. This entity will represent the server containing our external database.
 
@@ -115,19 +113,19 @@ Now that we have a connection to the SQL Database ready, we can test the connect
 
 4. Set the **Query** field:
 
-          SELECT [Code]
-                ,[Name]
-                ,[BeginDate]
-          FROM [dbo].[Project]
-          WHERE [EndDate] IS NULL
+        SELECT [Code]
+        ,[Name]
+        ,[BeginDate]
+        FROM [dbo].[Project]
+        WHERE [EndDate] IS NULL
+        
+5. Identify the **Query Key Parameter** with: **Code**
 
- 5. Identitfy the **Query Key Parameter** with: **Code**
-
- 6. In the **Script file**, upload the *[SQLRemoteQuery_V2.cs](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/SQLTutorial/Scripts/SqlRemoteQuery_V2.cs)* file found in this tutorial's folder.
+6. In the **Script file**, upload the *[SQLRemoteQuery_V2.cs](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/SQLTutorial/Scripts/SqlRemoteQuery_V2.cs)* file found in this tutorial's folder.
 
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/5.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/5.png)
 
- 7. Save the External Entity.
+7. Save the External Entity.
  
     *If the connection to the database fails (for example, you did not connect the connector yet), you will see a Warning (yellow) notification (at the navigation bar), informing you that the default view for this external entity was not created.* 
 
@@ -135,87 +133,15 @@ Now that we have a connection to the SQL Database ready, we can test the connect
 
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/6.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/6.png)
 
-11. In order to test the Sql Query and the Connection, go back to the Application and access the list of the ExternalProject, through **Configurations > External Project > List**. 
+8. In order to test the Sql Query and the Connection, go back to the Application and access the list of the ExternalProject, through **Configurations > External Project > List**. 
 
-12. Verify the projects that show up are those you created in the initial setup.
+9. Verify the projects that show up are those you created in the initial setup.
 
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/7.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/7.png)
 
-## Configure Interaction to Write data to the SQL Server
-
-1. Access to the account Modeler page.
-
-2. Go to the **Processes and Interactions** option.
-
-3. Edit the **Task Management** Interaction.
- 
-4. Add an attribute to the interaction with the Code **"TaskApprover"** and Name **"Task Approver"**
-
-5. Set the Type to **Other Entity** and select the Entity Kind **Agent** and the Entity Type **Employee**.
-
-    [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/8.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/8.png)
-
-6. Use the **Accept** button to confirm the changes.
-
-7. Add a second **Other Entity** attribute, with Code and Name **Project**, of kind **External Entity** and type **ExternalProject**.
-
-8. Save the changes to the Interaction.
-
-9. Access to the Agents through **Entities > Agents**. 
-
-10. Edit the **Employee** Agent. 
-
-11. Prepare it for approvals, by marking the **Allow Users** checkbox at the **Other configurations** tab. 
-
-    *This will allow a user's account on the platform to be automatically mapped to an instance of this entity.*
-
-    [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/9.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/9.png)
-
-12. **Save** the Employee entity.
-
-13. Go to **Processes and Interactions**, and access the **Configure Approval Stages** option for the **Task** interaction.
-
-    [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/21.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/21.png)
-
-    We are going to add a flow of approvals consisting of three distinct approval stages.
-
-14. Add an Approval Stage with Code and Name **"Initial"** and click in the option **Add**
-
-    [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/24.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/24.png)
-
-15. Add an Approval Stage with Code and Name **"Approve"** and click in the option **Add**
-
-16. Add an Approval Stage with Code and Name **"Completed"** and click in the option **Add**
-
-17. Set the "Initial" Approval Stage:
-
-    - As **Start Stage**
-    
-    - Set the Next Stage, when Approved to **Approve**.
-    
-18. Set the "Approve" Approval Stage:
-
-    - Define an approval rule here, with the **Assign To** being *TaskApprover.User*
-    
-    - Its next stage when approved will be **Completed**
-
-    [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/10.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/10.png)
-
-19. Set the "Completed" Approval Stage as **End Stage**.
-
-20. **Save** the approval stages.
-
-21. Go back to the Application. Assign to an Employee the document's approver responsibility.
-
-22. Create an Employee, in **Configurations > Employee > Create**.
-
-23. Access **Administration > Security Configurations > Users > List**, and edit your current user to be associated with the **Employee** (If you are using the platform's administrator account, you will need to create a new user for this step).
-
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/12.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/12.png)
-
 ## Writing data to the SQL Server
 
-After adding the approvals, we are going to add the script that integrates the Task in the SQL database, when the approver approves it. 
+Now, we are going to add the script that integrates the Task in the SQL database, when it is created. 
 
 1. Access **Scripting** in the menu and create an **ExtensibilityScript** called **IntegrateTask**.
 
@@ -223,7 +149,7 @@ After adding the approvals, we are going to add the script that integrates the T
 
 3. Set the **Moment** to **"After"**.
 
-4. Set to execute on **State Transition** between **Approval** and **Completed**. 
+4. Set to execute on **Create**. 
 
 5. It should have the [*SQLIntegrateTask_V2.cs*](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/SQLTutorial/Scripts/SqlIntegrateTask_V2.cs) file as its only script, set to execute on **Remote**.
 
@@ -235,23 +161,13 @@ After adding the approvals, we are going to add the script that integrates the T
 
 8. Submit a new Task for Approval by accessing **Task Management > Task > Create**.
 
-9. Fill the form and **Submit for Approval**.
+9. Fill the form and **Save**.
 
-10. Login with the user that you define as the Approver.
+10. In your SQL database, verify if it is integrated successfully.
 
-11. Approve the task, by accessing **Task Management > Task > Approve**.
+11. So that it is not necessary to manually access the SQL Server to see what tasks were integrated, access the modeler again, and, in **External > Entities**, create a new external entity named **ExternalTask**.
 
-12. Select the task and save it to Approve.
-
-13. Click in the **Submit for Approval** option.
-
-14. In your SQL database, verify if it is integrated successfully.
-
-    [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/13.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/13.png)
-
-15. So that it is not necessary to manually access the SQL Server to see what tasks were integrated, access the modeler again, and, in **External > Entities**, create a new external entity named **ExternalTask**.
-
-16. Set the **Query** field:
+12. Set the **Query** field:
 
           SELECT [ID]
                 ,[ProjectID]
@@ -259,15 +175,14 @@ After adding the approvals, we are going to add the script that integrates the T
                 ,[Completed]
           FROM [dbo].[Task]
 
-17. Identitfy the **Query Key Parameter** with: **ID**.
+13. Identitfy the **Query Key Parameter** with: **ID**.
  
-18. In the **Script file**, upload the  *[SQLRemoteQuery_V2.cs](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/SQLTutorial/Scripts/SqlRemoteQuery_V2.cs)* file found in this tutorial's folder.
+14. In the **Script file**, upload the  *[SQLRemoteQuery_V2.cs](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/SQLTutorial/Scripts/SqlRemoteQuery_V2.cs)* file found in this tutorial's folder.
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/5.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/5.png)
 
-19. Save the External Entity.
+15. Save the External Entity.
 
-20. Go back to the application, and access the new list, through **Configurations > ExternalTask > List**, and see the task you just integrated.
-
+16. Go back to the application, and access the new list, through **Configurations > ExternalTask > List**, and see the task you just integrated.
 
 ## Next Steps
 There are a set of exercises associated with this tutorial you can follow to improve the produced application and your knowledge of the platform. 
