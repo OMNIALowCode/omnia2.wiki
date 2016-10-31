@@ -10,6 +10,8 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
 You will also need an installation of the myMIS Connector. The installation and configuration process is described in [this tutorial](Connector-Configuration).
 
+_If you are performing this tutorial on top of a tenant that was already used to execute a previous tutorial, when there is an instruction to create an Entity and then perform further operations on that entity, if you already created one with the given name, you can reuse the one that already exists._
+
 ## Exporting an entity to HTML
 
 1. Start by accessing the **Modeler**.
