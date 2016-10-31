@@ -42,7 +42,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
 5. Access **Entities > Agents**, and edit the agent Customer. Edit the **IBAN** attribute, and add to it a Triggered Action with the following configuration:
   * **Type:**
   
-    Execute a non-blocking script
+    Execute a blocking script
 
   * **Script:**
   
