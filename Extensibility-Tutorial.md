@@ -12,17 +12,19 @@ _If you are performing this tutorial on top of a tenant that was already used to
 
 ## Validating an IBAN
 
-1. Start by entering the Modeler, and following its prompts to create an agent called Customer. You do not need to create a Resource, as we will have no interactions for this example.
+1.  Through the top navigation menu, access **Entities > Agents**. Create an **Agent** Type (**Add new** button), and set its Code and Name to **"Customer"**.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/1.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/1.png)
 
-2. In **Entities > Agents**, edit the agent Customer, and add an attribute named **IBAN**, of type **Text**.
+2. Add an attribute to **Customer** with the Code and Name of **IBAN**, of type **Text**.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/2.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/2.png)
 
-3.  Access **External > Systems** in the menu, and create an external system called **ExternalSystem**. This will not be used directly, but is necessary for script creation.
+3. **Save** the **Customer** **Agent**.
 
-4.  Access **Scripting** in the menu, and create an **Extensibility Script** named **Validate IBAN** with the following configuration:
+4.  Access **External > Systems** in the menu, and create an external system called **ExternalSystem**. This will not be used directly, but is necessary for script creation.
+
+5.  Access **Scripting** in the menu, and create an **Extensibility Script** named **Validate IBAN** with the following configuration:
   * **External System:**
 
       ExternalSystem
@@ -41,7 +43,7 @@ _If you are performing this tutorial on top of a tenant that was already used to
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/3.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/3.png)
 
-5. Access **Entities > Agents**, and edit the agent Customer. Edit the **IBAN** attribute, and add to it a Triggered Action with the following configuration:
+6. Access **Entities > Agents**, and edit the agent Customer. Edit the **IBAN** attribute, and add to it a Triggered Action with the following configuration:
   * **Type:**
   
     Execute a blocking script
@@ -52,15 +54,15 @@ _If you are performing this tutorial on top of a tenant that was already used to
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/4.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/4.png)
 
-6. Save the changes
+7. Save the changes.
 
-7. Access the application. Go to **Configurations > Customer > Create** and access the customer creation form.
+8. Access the application. Go to **Configurations > Customer > Create** and access the customer creation form.
 
-8. Place an invalid IBAN. Verify the platform gives you a warning.
+9. Place an invalid IBAN. Verify the platform gives you a warning.
  
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/5.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/5.png)
 
-9. Place a valid IBAN (for example, you can try one of the following: PT50123443211234567890172, GB29NWBK60161331926819, ES9121000418450200051332, FR1420041010050500013M02606). The platform lets you save as normal.
+10. Place a valid IBAN (for example, you can try one of the following: PT50123443211234567890172, GB29NWBK60161331926819, ES9121000418450200051332, FR1420041010050500013M02606). The platform lets you save as normal.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/6.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/6.png)
 
