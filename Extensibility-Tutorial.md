@@ -8,6 +8,8 @@ This tutorial assumes that you have created a tenant based on the myMIS **Modeli
 
 This tutorial also requires an understanding of the concepts driving the platform, which are described in [this page](Platform-Introduction).
 
+_If you are performing this tutorial on top of a tenant that was already used to execute a previous tutorial, when there is an instruction to create an Entity and then perform further operations on that entity, if you already created one with the given name, you can reuse the one that already exists._
+
 ## Validating an IBAN
 
 1. Start by entering the Modeler, and following its prompts to create an agent called Customer. You do not need to create a Resource, as we will have no interactions for this example.
