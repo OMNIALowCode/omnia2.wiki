@@ -1,8 +1,6 @@
 ## Introduction
 
-This tutorial is designed to build an application to perform order management for a company. The requirements are that employees can register purchase orders, as well as their receptions.
-
-After you complete the first tutorial's steps, this Advanced tutorial adds a request fulfillment logic, customized lists and dashboards, and explains the roles and security functions of the platform.
+After you complete the first tutorial's steps, and create a basic purchases management application, this Advanced tutorial adds a request fulfillment logic, as well as customized lists and dashboards to it. It also explains the roles and security functions of the platform, allowing you to define multiple profiles for different types of users.
 
 ## Prerequisites
 
@@ -10,7 +8,7 @@ This tutorial assumes that you have created a tenant based on the myMIS **Modeli
 
 This tutorial also requires an understanding of the concepts driving the platform, which are described in [this page](Platform-Introduction).
 
-It is necessary to have completed the steps in the [Modeling tutorial](Modeling-Tutorial). 
+It is necessary to have completed the steps in the [Modeling tutorial](Modeling-Tutorial), as this tutorial builds upon it. 
 
 ## Request fulfillment
 1. Access the modeler. Create a new interaction (**GoodsPurchaseReceipt**) under the PurchasesManagement process. Just like the previous interaction, have no entity in Summary, and, in the Details:
@@ -63,5 +61,8 @@ It is necessary to have completed the steps in the [Modeling tutorial](Modeling-
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/26.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/26.png)
 
 ## Next Steps
-There are a set of exercises associated with this tutorial you can follow to improve the produced application and your knowledge of the platform. See [the exercises page](Modeling-Tutorial-Exercises).
+Continue learning about the platform by following through to the next tutorial, [the SQL tutorial](SQL-Tutorial). 
 
+See [the Primavera tutorial](Primavera-ERP-Tutorial) if you want to add integration into a Primavera ERP external system to this tutorial.
+
+There are a set of exercises associated with this tutorial you can follow to improve the produced application and your knowledge of the platform. See [the exercises page](Modeling-Tutorial-Exercises).
