@@ -20,11 +20,11 @@ _If you are performing this tutorial on top of a tenant that was already used to
 
   1.2. Choose the option **Modeler**
 
-2. Through the top navigation menu, access **Entities > Agents**. Create an **Agent** Type (**Add new** button), and set its Code and Name to **"Customer"**. Click the **Save** button.
+2. Through the top navigation menu, access **Entities > Agents**. Create an **Agent** Type (**Add new** button), and set its Code and Name to **"Customer"**.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/1.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/1.png)
 
-3. Before pressing Save, add the following attributes to it:
+3. Before saving the entity, add the following attributes to it:
 
   3.1. **ContractStart** and **ContractEnd**, of type **Date**
   
@@ -34,7 +34,7 @@ _If you are performing this tutorial on top of a tenant that was already used to
     
   3.3. **FinancialID**, of type **Text**
 
-4. Save the entity.
+4. **Save** the **Customer** entity.
 
 5.  Access **External > Systems** in the menu, and create an external system called **ExternalSystem**, which will represent the server where we want to export our customers' files. Before saving the external system:
 
