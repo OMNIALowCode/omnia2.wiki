@@ -9,5 +9,5 @@
     * [1.1. Advanced Modeling](Advanced-Modeling-Tutorial)
     * [1.2. Primavera ERP](Primavera-ERP-Tutorial)
   * [2. SQL](SQL-Tutorial)
-  * [3. PDF](PDF-Tutorial)
+  * [3. XML](XML-Tutorial)
   * [4. UI Extensibility](Extensibility-Tutorial)
