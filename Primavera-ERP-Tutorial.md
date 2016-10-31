@@ -18,9 +18,9 @@ Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchas
 
 1. Access the application. Create a connector, in **Administration > Connectors**, and configure your myMIS Connector to use its endpoint and license file.
 
-  For help with configuring the connector, see [this tutorial](Connector-Configuration).
+  _For help with configuring the connector, see [this tutorial](Connector-Configuration)._
 
-2. Configure the **Primavera** external entity to access your ERP using this connector.
+2. Access **Configurations > Primavera > Create** and configure a **Primavera** external entity to access your ERP using this connector.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/PrimaveraTutorial/Images/1.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/PrimaveraTutorial/Images/1.png)
 
