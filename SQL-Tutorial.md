@@ -19,11 +19,11 @@ _If you are performing this tutorial on top of a tenant that was already used to
 
    1.2. Choose the option Modeler
 
-2. Create an **Agent** Type (**Create now** button under the Agent tile) with the Code and Name **"Employee"** 
+2. Through the top navigation menu, access **Entities > Agents**. Create an **Agent** Type (**Add new** button), and set its Code and Name to **"Employee"**. Click the **Save** button.
 
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/15.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/15.png)
 
-3. Through the top navigation menu, access to **Processes and Interactions**, click the **Add new Process** button and create a process with the code **"TaskManagement"** and the name **"Task Management"**. 
+3. Access **Processes and Interactions**, click the **Add new Process** button and create a process with the code **"TaskManagement"** and the name **"Task Management"**. 
 
 4. When the process is created, create an interaction under the process you just created using the option **Add Interaction**
 
