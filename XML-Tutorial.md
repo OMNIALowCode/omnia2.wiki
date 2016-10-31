@@ -1,6 +1,6 @@
 ## Introduction
 
-This tutorial is designed to build a simple integration flow that exports an agent (Customer) from the myMIS Platform to XML, HTML and PDF formats.
+This tutorial is designed to build a simple integration flow that exports an agent (Customer) from the myMIS Platform to XML and HTML.
 
 ## Prerequisites
 
@@ -88,19 +88,7 @@ _If you are performing this tutorial on top of a tenant that was already used to
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/9.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/9.png)
 
-
-## Exporting an entity to PDF
-First, you will need to configure your remote machine to have the necessary DLLs. This script was tested by extracting the HtmlRenderer.dll, HtmlRenderer.PdfSharp.dll and PdfSharp.dll from the package available at  https://www.nuget.org/packages/HtmlRenderer.PdfSharp/1.5.0.6
-
-Either add those DLLs to the C:/DLLs/ folder, or edit the provided script to use a different folder. You can also use dynamic DLL references and add the folder to the paths in the Connector, but there is a higher probability of collisions with already installed DLLs.
-
-1. Access the modeler. Access **Scripting** in the menu, and edit the **Create Customer File** extensibility script to use [CustomerHTMLandPDF.cs](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Scripts/CustomerHTMLandPDF_V2.cs) instead.
-
-2. Access the application, and create a new **Customer**. Verify that the HTML file and PDF file are exported to the folder you defined.
-
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/10.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/10.png)
-
 ## Next Steps
-There are a set of exercises associated with this tutorial you can follow to improve the produced application and your knowledge of the platform. See [the exercises page](PDF-Tutorial-Exercises).
+There are a set of exercises associated with this tutorial you can follow to improve the produced application and your knowledge of the platform. See [the exercises page](XML-Tutorial-Exercises).
 
 To continue the tutorials, execute [the Extensiblility tutorial](Extensibility-Tutorial) next.
