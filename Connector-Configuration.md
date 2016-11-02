@@ -19,8 +19,10 @@ There, give a name to it, and save it.
 
 4. In the installer, locate the path to the downloaded license.lic file, as well as the code you copied, and input the URL of the subscription's api (e.g. https://wsmymis<random string>.azurewebsites.net/api/)
 
+5. The connector is instaled in **C:\Program Files (x86)\MyMIS** and the service is **stopped** and with **Manual** startup type by default
+
 ## Advanced settings
-1. After installing, you may need to edit the configuration file of the connector. It may be necessary to configure the Plugin section to add the path to folders with DLLs - for example, you may want to add a folder with the DLLs to connect to a specific system that you then reference in scripts that communicate with that system.
+After installing, you may need to edit the configuration file of the connector. It may be necessary to configure the Plugin section to add the path to folders with DLLs - for example, you may want to add a folder with the DLLs to connect to a specific system that you then reference in scripts that communicate with that system.
 
 ## Run the connector
 1. There are two ways of executing the connecto: via Command Line by running the MyMis.Connector.Service.exe, and via the Windows service automatically installed. 
