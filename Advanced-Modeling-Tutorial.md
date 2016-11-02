@@ -38,7 +38,7 @@ It is necessary to have completed the steps in the [Modeling tutorial](Modeling-
 
 2. Add the **NumberSerieCode**, **Number**, **DateCreated**, **Supplier** _(Agent:#Supplier.Code)_, **CompanyCode** _(Agent:Company.Code)_ and **ApproverEmail** fields to the list. The ApproverEmail field will have to be entered manually, but the others are available from the selector. Add labels to identify these fields.
 
-3. In the **Data filtering** tab, add the condition **ApprovalStageCode='ManagerApprove'**
+3. In the **Data filtering** section, add the condition **ApprovalStageCode='ManagerApprove'**
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/22.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/22.png)
 
