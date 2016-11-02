@@ -6,6 +6,8 @@ This tutorial is designed to build an application to perform order management fo
 
 This tutorial assumes that you have created a tenant based on the myMIS **Modeling Template**, and are using a user with modeling privileges (preferably not the subscription's master account) to access this tenant. See [this page](Creating-A-Tenant) to assist in tenant creation.
 
+Furthermore, the platform's new installations come with a demonstration template that contains a completed version of this tutorial. Follow [the tenant creation](Creating-A-Tenant) documentation to create a new tenant based off the template **ModelingTutorial_Completed** in order to see this.
+
 This tutorial also requires an understanding of the concepts driving the platform, which are described in [this page](Platform-Introduction).
 
 ## Modeling the problem
