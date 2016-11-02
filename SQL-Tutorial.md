@@ -1,6 +1,6 @@
 ## Introduction
 
-This tutorial is designed to model a very simple interaction in the myMIS platform, and use the [myMIS Connector](https://github.com/numbersbelieve/myMIS-Tutorials/wiki/myMIS-Platform-Deployment-and-Configuration) to register the documents created in that interaction into an external system (an SQL database).
+This tutorial is designed to model a very simple interaction in the myMIS platform, and use the [myMIS Connector](https://github.com/numbersbelieve/myMIS-Tutorials/wiki/Connector-Configuration) to register the documents created in that interaction into an external system (an SQL database).
 
 ## Prerequisites 
 
@@ -93,7 +93,7 @@ _If you are performing this tutorial on top of a tenant that was already used to
 
 9. Configure your myMIS Connector to use its endpoint and license file.
     
-    *You can find more information about configuring the connector at [this tutorial](https://github.com/numbersbelieve/myMIS-Tutorials/wiki/myMIS-Platform-Deployment-and-Configuration).*
+    *You can find more information about configuring the connector at [this tutorial](https://github.com/numbersbelieve/myMIS-Tutorials/wiki/Connector-Configuration).*
 
 10. Ensure your SQL Database has a user with read and write privileges, for the platform to use.
 
