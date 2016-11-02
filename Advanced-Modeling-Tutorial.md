@@ -29,7 +29,7 @@ It is necessary to have completed the steps in the [Modeling tutorial](Modeling-
 
 5. Go back to the application. Submit a new **Goods Purchase Receipt** interaction, and note the Import option. 
 
-  Use it to satisfy the commitment you approved in the last section. If you create a new goods receipt afterwards and access the Import button again, the commitment will show up as fulfilled.
+  Use it to satisfy the commitment you approved in the last section. If you create a new goods receipt afterwards and access the Import button again, the previous commitment will not show up, because it was already fulfilled.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/27.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/27.png)
 
