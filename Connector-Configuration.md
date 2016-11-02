@@ -5,7 +5,7 @@
 2. In a tenant of the platform, create a connector by accessing Administration > Connectors > Create. 
 There, give a name to it, and save it.
 
-  [![](https://github.com/numbersbelieve/myMIS-Tutorials/raw/e5eacf708a904f7081226cab53ce4ae265861512/DeploymentTutorial/1.png)](https://github.com/numbersbelieve/myMIS-Tutorials/raw/e5eacf708a904f7081226cab53ce4ae265861512/DeploymentTutorial/1.png)
+  [![](https://github.com/numbersbelieve/myMIS.biz/raw/e5eacf708a904f7081226cab53ce4ae265861512/DeploymentTutorial/1.png)](https://github.com/numbersbelieve/myMIS.biz/raw/e5eacf708a904f7081226cab53ce4ae265861512/DeploymentTutorial/1.png)
 
 3. Access the connectors' list and download the license file (License.lic, see red highlight in image), and copy the code.
 
