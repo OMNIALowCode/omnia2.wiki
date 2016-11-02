@@ -190,4 +190,4 @@ Now, we are going to add the script that integrates the Task in the SQL database
 There are a set of exercises associated with this tutorial you can follow to improve the produced application and your knowledge of the platform. 
 See [the exercises page](SQL-Tutorial-Exercises).
 
-You can continue the tutorials by performing [the PDF tutorial](PDF-Tutorial). 
+You can continue the tutorials by performing [the XML tutorial](XML-Tutorial). 
