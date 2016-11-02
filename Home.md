@@ -11,4 +11,6 @@ To begin, we suggest you start with the [Modeling Tutorial](./wiki/Modeling-Tuto
 
 ### Full Documentation
 
-Complete documentation for the platform's different components is available on [our site](http://www.numbersbelieve.com).
+Complete documentation for the platform's different components is available throughout this wiki.
+
+Manuals in .pdf format are available [here](./wiki/Platform-Manuals).
