@@ -45,7 +45,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
 9. Follow the same process to also create an **Item** and a **Supplier**.
 
-10. After creating the company, the **Purchase Management** section will show up in the menu. Access the **Purchase Request > Purchase Management > Create** option. Verify that the entities you just created are possible to select in the relevant fields (click to expand).
+10. After creating the company, the **Purchase Management** section will show up in the menu. Access the **Purchase Management > Purchase Request > Create** option. Verify that the entities you just created are possible to select in the relevant fields (click to expand).
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/7.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/7.png)
 
