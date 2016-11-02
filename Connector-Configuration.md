@@ -26,8 +26,11 @@ After installing, you may need to edit the configuration file of the connector. 
 
 ## Run the connector
 There are two ways of executing the connector: 
+
 *via Command Line by running the MyMis.Connector.Service.exe
+
 *via the Windows service automatically installed. 
+
 <br/>The first case is ideal for development, but for production applications the service is a better option. Logs in the console mode are seen directly in the console, and in the service they go to the Event Viewer.
 
   [![](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/DeploymentTutorial/3.png)](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/DeploymentTutorial/3.png)
