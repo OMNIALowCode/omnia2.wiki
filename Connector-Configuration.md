@@ -1,6 +1,6 @@
 ## Installing and configuring the myMIS Connector
 
-1. Obtain the connector's installer.
+1. Obtain the connector's installer from [http://www.numbersbelieve.com/deploy](http://www.numbersbelieve.com/deploy).
 
 2. In a tenant of the platform, create a connector by accessing Administration > Connectors > Create. 
 There, give a name to it, and save it.
