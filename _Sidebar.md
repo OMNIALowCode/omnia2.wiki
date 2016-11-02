@@ -1,4 +1,4 @@
-[Home](../)
+[Home](.)
 * Configuration
   * [Deploying the Platform](Deploying-the-Platform)
   * [Connector Configuration](Connector-Configuration)
