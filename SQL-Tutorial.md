@@ -53,7 +53,7 @@ _If you are performing this tutorial on top of a tenant that was already used to
 
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/23.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/23.png)
 
-4. Set the Default Value in the **Behaviour** Tab to *1*.
+4. In the **Behaviour** Tab, set the Default Value to *1*.
 
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/2.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/2.png)
 
