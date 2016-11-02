@@ -1,6 +1,6 @@
 ## Prerequisites
 
-myMIS Connector runs as Windows service, so the system requirements are:
+myMIS Connector runs as Windows service.The system requirements are:
 * Operating System: Microsoft Windows (any version)
 * .NET Framework: 4.6 or higher
 
