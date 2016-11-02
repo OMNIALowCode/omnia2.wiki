@@ -161,7 +161,7 @@ Now, we are going to add the script that integrates the Task in the SQL database
 
 7. Go back to the application. 
 
-8. Submit a new Task for Approval by accessing **Task Management > Task > Create**.
+8. Create a new Task by accessing **Task Management > Task > Create**.
 
 9. Fill the form and **Save**.
 
