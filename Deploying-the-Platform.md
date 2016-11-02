@@ -20,7 +20,7 @@ If you would like to try out the myMIS Platform, we have developed an Azure Reso
 
   * The **Administration Email** is the email that is used to log onto the platform. The default email is master@mymis.biz, but if it is changed, the new administration user will be automatically created and have 'master' privileges over all the subscription - please ensure, in this case, you deactivate the old master user. Users are always created with the default password 'adminadmin'.
 
-  * The **Customer ID** and **License Key** are sent when you click the Deploy to Azure button on the platform, and uniquely identify you.
+  * The **Customer ID** and **License Key** are sent to the email you provide when you click the Deploy to Azure button on the platform, and uniquely identify you.
 
 4. Please read the Azure Marketplace Terms and Conditions and, if you agree with them, move on through the "Purchase" button. At this step, the deployment of the platform's resources will begin.
 
