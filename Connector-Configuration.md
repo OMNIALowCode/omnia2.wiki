@@ -1,3 +1,9 @@
+## Prerequisites
+
+1. Machine with Microsoft Windows installed
+
+2. .NET Framework 4.6 installed
+
 ## Installing and configuring the myMIS Connector
 
 1. Obtain the connector's installer from [http://www.numbersbelieve.com/deploy](http://www.numbersbelieve.com/deploy).
