@@ -1,6 +1,6 @@
 ## Introduction
 
-This tutorial is designed to model a very simple interaction in the myMIS platform, and use the [myMIS Connector](https://github.com/numbersbelieve/myMIS-Tutorials/wiki/myMIS-Platform-Deployment-and-Configuration to register the documents created in that interaction into an external system (an SQL database).
+This tutorial is designed to model a very simple interaction in the myMIS platform, and use the [myMIS Connector](https://github.com/numbersbelieve/myMIS-Tutorials/wiki/myMIS-Platform-Deployment-and-Configuration) to register the documents created in that interaction into an external system (an SQL database).
 
 ## Prerequisites 
 
