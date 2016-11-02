@@ -7,10 +7,10 @@ In order to execute the tutorials, you will need an account on a subscription of
 
 Most tutorials also require the myMIS Connector, which is available from [our site](http://www.numbersbelieve.com).
 
-To begin, we suggest you start with the [Modeling Tutorial](./wiki/Modeling-Tutorial), and read up on [the concepts driving the platform](./wiki/Platform-Introduction) before you start executing it.
+To begin, we suggest you start with the [Modeling Tutorial](./Modeling-Tutorial), and read up on [the concepts driving the platform](./Platform-Introduction) before you start executing it.
 
 ### Full Documentation
 
 Complete documentation for the platform's different components is available throughout this wiki.
 
-Manuals in .pdf format are available [here](./wiki/Platform-Manuals).
+Manuals in .pdf format are available [here](./Platform-Manuals).
