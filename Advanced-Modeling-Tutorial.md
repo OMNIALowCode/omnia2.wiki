@@ -56,7 +56,9 @@ It is necessary to have completed the steps in the [Modeling tutorial](Modeling-
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/23.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/23.png)
 
-9. Access the application again, and submit a new **Purchase Request** for approval. Verify that it is seen in the **Dashboard** you just created by accessing the homepage or **Dashboards > Homepage**.
+9. Save the dashboard
+
+10. Access the application again, and submit a new **Purchase Request** for approval. Verify that it is seen in the **Dashboard** you just created by accessing the homepage or **Dashboards > Homepage**.
 
 ## Security configurations
 1. In the application, access **Administration > Security Configurations > Roles > Create**, to create a role, named **SubmittingUser**. 
