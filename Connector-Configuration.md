@@ -31,6 +31,6 @@ There are two ways of executing the connector:
 
 - via the Windows service automatically installed. 
 
-The first case is ideal for development, but for production applications the service is a better option. Logs in the console mode are seen directly in the console, and in the service they go to the Event Viewer.
+The first case is ideal for development, but for production applications the service is a better option. <br/>Logs in the Comand Line mode are seen directly in the console, and in the service they go to the Event Viewer.
 
   [![](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/DeploymentTutorial/3.png)](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/DeploymentTutorial/3.png)
