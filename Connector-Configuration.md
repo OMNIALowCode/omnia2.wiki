@@ -23,6 +23,7 @@ There, give a name to it, and save it.
 1. After installing, you may need to edit the configuration file of the connector. It may be necessary to configure the Plugin section to add the path to folders with DLLs - for example, you may want to add a folder with the DLLs to connect to a specific system that you then reference in scripts that communicate with that system.
 
 ## Run the connector
-1. The connector is ready to use. There are two ways of executing it: via console, by running the MyMis.Connector.exe, and via the Windows service automatically installed. The first case is ideal for development, but for production applications the service is a better option. Logs in the console mode are seen directly in the console, and in the service they go to the Event Viewer.
+1. There are two ways of executing the connecto: via Command Line by running the MyMis.Connector.Service.exe, and via the Windows service automatically installed. 
+<br/>The first case is ideal for development, but for production applications the service is a better option. Logs in the console mode are seen directly in the console, and in the service they go to the Event Viewer.
 
   [![](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/DeploymentTutorial/3.png)](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/DeploymentTutorial/3.png)
