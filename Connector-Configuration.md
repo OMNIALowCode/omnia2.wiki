@@ -17,7 +17,7 @@ There, give a name to it, and save it.
 
   [![](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/DeploymentTutorial/2.png)](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/DeploymentTutorial//2.png)
 
-4. In the installer, locate the path to the downloaded license.lic file, as well as the code you copied, and input the URL of the subscription's api (e.g. https://wsmymis<random string>.azurewebsites.net/api/)
+4. In the installer, locate the path to the downloaded license.lic file, as well as the code you copied, and input the URL of the subscription's api (e.g. https://wsmymis<random string>.azurewebsites.net/api)
 
 5. The connector is instaled in **C:\Program Files (x86)\MyMIS** and the service is **stopped** and with **Manual** startup type by default
 
