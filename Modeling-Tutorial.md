@@ -101,28 +101,30 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/17.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/17.png)
 
-8. Access **Administration > Security Configurations > Users > List**, and edit your current user to be associated with the Employee (If you are using the platform's administrator account, you will need to create a new user for this step).
+8. Save the changes
+
+9. Access **Administration > Security Configurations > Users > List**, and edit your current user to be associated with the Employee (If you are using the platform's administrator account, you will need to create a new user for this step).
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/14.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/14.png)
 
-9. Go back to the modeler and through the top navigation menu access **Processes and Interactions**. Using the context menu to **PurchaseRequest** interaction, select the **Configure Approval Stages** option. 
+10. Go back to the modeler and through the top navigation menu access **Processes and Interactions**. Using the context menu to **PurchaseRequest** interaction, select the **Configure Approval Stages** option. 
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/15.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/15.png)
 
   We are going to add a flow of approvals consisting of three distinct approval stages.
 
-10. Add an Approval Stage with Code and Name **"Pending"** and click the option Add.
+11. Add an Approval Stage with Code and Name **"Pending"** and click the option Add.
 
-11. Add an Approval Stage with Code and Name **"ManagerApprove"** and click the option Add.
+12. Add an Approval Stage with Code and Name **"ManagerApprove"** and click the option Add.
 
-12. Add an Approval Stage with Code and Name **"Completed"** and click the option Add.
+13. Add an Approval Stage with Code and Name **"Completed"** and click the option Add.
 
-13. Configure the "Pending" approval stage:
+14. Configure the "Pending" approval stage:
   * Set it as the **Start Stage**;
 
   * Set its Next Stage When Approved to **"ManagerApprove"**.
 
-14. Configure the "ManagerApprove" approval stage:
+15. Configure the "ManagerApprove" approval stage:
   * Define an approval rule here, with the **Assign To** to *Company.Manager.User*;
 <br/>With the field selector, use the following path: *PurchaseRequest > CompanyCode > Manager > User*
 
@@ -132,14 +134,14 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/16.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/16.png)
 
-15. Configure the "Completed" approval stage:
+16. Configure the "Completed" approval stage:
   * Set it as an **End Stage**.
 
-16. Save the approval flow configuration
+17. Save the approval flow configuration
 
-17. Go back to the application, and create a new Purchase Request (Purchase Management > Purchase Request > Create). Here, the button **Submit for Approval** will appear. Submit an interaction for approval.
+18. Go back to the application, and create a new Purchase Request (Purchase Management > Purchase Request > Create). Here, the button **Submit for Approval** will appear. Submit an interaction for approval.
 
-18. Access the **Manager Approve** option under the Purchase Request (Purchase Management > Purchase Request > ManagerApprove) and select the request you just submitted.
+19. Access the **Manager Approve** option under the Purchase Request (Purchase Management > Purchase Request > ManagerApprove) and select the request you just submitted.
 <br/>Mark all lines as *Approved* and save.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/18.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/18.png)
