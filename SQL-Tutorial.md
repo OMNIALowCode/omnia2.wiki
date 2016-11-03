@@ -4,6 +4,12 @@ This tutorial is designed to model a very simple interaction in the myMIS platfo
 
 ## Prerequisites 
 
+The system requirements are:
+
+1. Operating System: Microsoft Windows (any version)
+2. SQL Server Express 2014
+
+
 Prepare your database by executing both _.sql_ files found in this tutorial's folder:
 
 1. [TutorialDatabase.sql](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/SQLTutorial/Scripts/TutorialDatabase.sql)
