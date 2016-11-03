@@ -6,7 +6,7 @@ myMIS Connector runs as Windows service. The system requirements are:
 
 ## Installing and configuring the myMIS Connector
 
-1. Obtain the connector's installer from [http://www.numbersbelieve.com/deploy](http://www.numbersbelieve.com/deploy).
+1. Obtain the connector's installer from [http://www.numbersbelieve.com/deploy](http://www.numbersbelieve.com/deploy#downloads).
 
 2. In a tenant of the platform, create a connector by accessing **Administration > Connectors > Create**. 
 There, give a name to it, and save it.
