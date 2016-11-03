@@ -165,6 +165,8 @@ Now that we have a connection to the SQL Database ready, we can test the connect
 
 Now, we are going to add the script that integrates the Task in the SQL database, when it is created. 
 
+1. Go back to the Modeler using the side bar accessible when you click in your username, and select the option **Modeler**.
+
 1. Access **Scripting** in the menu and create an **ExtensibilityScript** called **IntegrateTask**.
 
 2. Set the Entity Kind to **Interaction**, the Process Type to **TaskManagement**, and the Entity Type to **Task**.
