@@ -1,4 +1,4 @@
-1. Access the Windows Azure Marketplace.
+1. On the Azure Portal, access the Windows Azure Marketplace.
 
 2. Search for **SendGrid Email Delivery**. Click the Create button and a tab will open to configure the installation.
 
