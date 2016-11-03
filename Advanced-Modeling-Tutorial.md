@@ -20,7 +20,7 @@ It is necessary to have completed the steps in the [Modeling tutorial](Modeling-
 
 3. **Save** the Interaction.
 
-4. Go back to the modeler and through the top navigation menu access Processes and Interactions. Using the context menu to GoodsPurchaseReceipt interaction, select the **Configure Fulfillments** option.
+4. Go back to the modeler and through the top navigation menu access **Processes and Interactions**. Using the context menu to **GoodsPurchaseReceipt** interaction, select the **Configure Fulfillments** option.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/20.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/20.png)
 
