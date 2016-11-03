@@ -31,21 +31,17 @@ _If you are performing this tutorial on top of a tenant that was already used to
 5.  Access **External > Systems** in the menu, and create an external system called **ExternalSystem**. This will not be used directly, but is necessary for script creation.
 
 6.  Access **Scripting** in the menu, and create an **Extensibility Script** named **Validate IBAN** with the following configuration:
-  * **External System:**
+    * **External System:** *ExternalSystem*
 
-      ExternalSystem
+    * **Entity Kind:** *Agent*
 
-  * **Entity:**
+    * **Entity Type:** *Customer*
 
-      Agent -> Customer
+    * **Action:** *Create* -> After
 
-  * **Action:** 
+    * **Moment:** *After*
 
-      UI Trigger -> Request
-
-  * **Files:**
-   
-      Upload the [ValidateIBAN.cs](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/ExtensibilityTutorial/Scripts/Validate_IBAN.cs) file, set to Local execution.
+    * **Files:** Upload the [ValidateIBAN.cs](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/ExtensibilityTutorial/Scripts/Validate_IBAN.cs) file, set to Local execution.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/3.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/3.png)
 
