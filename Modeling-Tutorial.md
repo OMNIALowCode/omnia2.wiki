@@ -37,7 +37,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
 7. Leave the modeler by entering the application, clicking at your username at the navigation bar and then option **Application**. We will now proceed to add some data.
   
-8. Create a **myCompany**, in **Configurations > myCompany**.
+8. Create a **myCompany**, in **Configurations > myCompany > Create**.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/5.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/5.png) 
 
