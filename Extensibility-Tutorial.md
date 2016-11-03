@@ -62,15 +62,17 @@ _If you are performing this tutorial on top of a tenant that was already used to
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/4.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/4.png)
 
-9. Save the changes.
+9. Confirm the changes to the attribute using the Accept button
 
-10. Access the application. Go to **Configurations > Customer > Create** and access the customer creation form.
+10. Save the changes.
 
-11. Place an invalid IBAN. Verify the platform gives you a warning.
+11. Access the application. Go to **Configurations > Customer > Create** and access the customer creation form.
+
+12. Place an invalid IBAN. Verify the platform gives you a warning.
  
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/5.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/5.png)
 
-12. Place a valid IBAN (for example, you can try one of the following: PT50123443211234567890172, GB29NWBK60161331926819, ES9121000418450200051332, FR1420041010050500013M02606). The platform lets you save as normal.
+13. Place a valid IBAN (for example, you can try one of the following: PT50123443211234567890172, GB29NWBK60161331926819, ES9121000418450200051332, FR1420041010050500013M02606). The platform lets you save as normal.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/6.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/6.png)
 
