@@ -165,7 +165,7 @@ Now, we are going to add the script that integrates the Task in the SQL database
 
 1. Access **Scripting** in the menu and create an **ExtensibilityScript** called **IntegrateTask**.
 
-2. Set the Entity Kind to **Interaction** and select the Entity Type **Task**.
+2. Set the Entity Kind to **Interaction**, the Process Type to **TaskManagement**, and the Entity Type to **Task**.
 
 3. Set the **Action** to **Create**. 
 
