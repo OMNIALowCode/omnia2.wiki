@@ -67,7 +67,5 @@ _If you are performing this tutorial on top of a tenant that was already used to
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/6.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/6.png)
 
 ## Next Steps
-There are a set of exercises associated with this tutorial you can follow to improve the produced application and your knowledge of the platform. See [the exercises page](Extensibility-Tutorial-Exercises).
-
 This is the last tutorial in our current proposed order. If you skipped any of the others, now is a good time to go back and check them out! Otherwise, just start developing in the platform - there is no better way to learn than to start working on that project you've just gotten proposed.
 
