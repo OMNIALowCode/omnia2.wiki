@@ -2,6 +2,13 @@
 
 If you would like to try out the myMIS Platform, we have developed an Azure Resource Manager template that allows you to deploy to your own Azure subscription a version of our platform for you to use.
 
+## Prerequisites
+A Microsoft Azure subscription.
+
+In case you do not have access to an Azure subscription, you can utilize a [Free Trial](https://azure.microsoft.com/en-us/free/free-account-faq/) which does not require a credit card, or one of Microsoft's credit offers (such as for having a [Visual Studio subscription](https://azure.microsoft.com/en-us/pricing/member-offers/msdn-benefits-details/).
+
+Optionally, a SendGrid account. The platform can use SendGrid to send emails - we recommend this configuration, as there are a number of platform features that only work with it configured (notification emails, password recovery, creating users without passwords...). We do not deploy SendGrid automatically, follow [this tutorial](Configuring-SendGrid) to do so, entirely for free.
+
 ## Steps
 
 1. Access the [deployment page](http://www.numbersbelieve.com/deploy.html) on the NumbersBelieve website.
@@ -16,9 +23,13 @@ If you would like to try out the myMIS Platform, we have developed an Azure Reso
 
   * The **SQL Server Admin Password** will be used for creating the SQL server the platform uses. It will also be used as the default password of any SQL users created. Ensure it is compliant with [SQL Server Guidelines](https://support.microsoft.com/en-us/kb/965823).
 
-  * The **SendGrid** Email, User and Password are related to the platform's email configurations. The platform can optionally use SendGrid to send emails - we recommend this, as there are a number of platform features that only work with it configured (notification emails, password recovery, creating users without passwords...). We do not deploy SendGrid automatically, follow [this tutorial](Configuring-SendGrid) to do so.
+  * The **SendGrid** Email, User and Password are related to the platform's email configurations. See [this tutorial](Configuring-SendGrid) for help configuring.
 
-  * The **Administration Email** is the email that is used to log onto the platform. The default email is master@mymis.biz, but if it is changed, the new administration user will be automatically created and have 'master' privileges over all the subscription - please ensure, in this case, you deactivate the old master user. Users are always created with the default password 'adminadmin'.
+  * The **Administration Email** is the email that is used to log onto the platform. The default email is master@mymis.biz. 
+
+    If you submit a different email, the new administration user will be automatically created and have 'master' privileges over all the subscription - please ensure, in this case, you deactivate the old master user, or at least change their password. 
+
+    New administration users are always created with the default password 'adminadmin'.
 
   * The **Customer ID** and **License Key** are sent to the email you provide when you click the Deploy to Azure button on the platform, and uniquely identify you.
 
