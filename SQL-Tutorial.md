@@ -23,29 +23,31 @@ _If you are performing this tutorial on top of a tenant that was already used to
 
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/15.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/15.png)
 
-3. Access **Processes and Interactions**, click the **Add new Process** button and create a process with the code **"TaskManagement"** and the name **"Task Management"**. 
+3. Access **Entities > Resources**. Create a Resource (**Add new** button), and set its Code and Name to **"Hours"**. Click the **Save** button.
 
-4. When the process is created, create an interaction under the process you just created using the option **Add Interaction**
+4. Access **Processes and Interactions**, click the **Add new Process** button and create a process with the code **"TaskManagement"** and the name **"Task Management"**. 
+
+5. When the process is created, create an interaction under the process you just created using the option **Add Interaction**
 
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/22.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/22.png)
 
-5. Set the Code and Name of the Interaction to **"Task"**. 
+6. Set the Code and Name of the Interaction to **"Task"**. 
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/16.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/16.png)
   
-6. Add an attribute (*option Add Attribute* in the Attributes section) to this interaction, with the Code and Name **"Description"**, of **Text** type.
+7. Add an attribute (*option Add Attribute* in the Attributes section) to this interaction, with the Code and Name **"Description"**, of **Text** type.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/17.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/17.png)
 
-7. Confirm the changes to the attribute using the **Accept** button.
+8. Confirm the changes to the attribute using the **Accept** button.
   
-8. Add an attribute, with code and name equal to **"Completed"**, of **True/False** (boolean) type.
+9. Add an attribute, with code and name equal to **"Completed"**, of **True/False** (boolean) type.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/1.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/1.png)
 
-9. Confirm the changes to the attribute using the **Accept** button.
+10. Confirm the changes to the attribute using the **Accept** button.
 
-10. Save the interaction.
+11. Save the interaction.
 
 ## Model the SQL Server system
 
