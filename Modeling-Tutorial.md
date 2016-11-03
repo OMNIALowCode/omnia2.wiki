@@ -24,7 +24,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
 3. Through the top navigation menu, access **Processes and Interactions**, click the **Add new Process** button and create a process with the code **"PurchasesManagement"** and the name **"Purchases Management"**. 
   
-4. When the process is created, create an interaction under it, with the code **PurchaseRequest** and name **Purchase Request**.
+4. When the process is created, using the option **Add Interaction** create an interaction under it, with the code **PurchaseRequest** and name **Purchase Request**.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/3.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/3.png)
 
