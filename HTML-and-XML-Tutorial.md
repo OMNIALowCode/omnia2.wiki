@@ -84,7 +84,7 @@ _If you are performing this tutorial on top of a tenant that was already used to
 
     * **Entity Type:** *Customer*
 
-    * **Action:** *Create* -> After
+    * **Action:** *Create*
 
     * **Moment:** *After*
 
