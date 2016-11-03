@@ -126,7 +126,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
   * Define an approval rule here, with the **Assign To** to *Company.Manager.User*;
 <br/>With the field selector, use the following path: *PurchaseRequest > CompanyCode > Manager > User*
 
-  * In To Approve, mark Goods Purchase Request as the commitment to approve;
+  * In **To Approve**, mark **Goods Purchase Request** as the commitment to approve;
 
   * Set its Next Stage When Approved to **Completed**.
 
