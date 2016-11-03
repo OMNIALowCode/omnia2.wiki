@@ -35,7 +35,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
 6. Save the interaction.
 
-7. Leave the modeler by entering the application. We will now proceed to add some data.
+7. Leave the modeler by entering the application, clicking at your username at the navigation bar and then option **Application**. We will now proceed to add some data.
   
 8. Create a **myCompany**, in **Configurations > myCompany**.
 
