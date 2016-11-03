@@ -33,7 +33,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/4.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/4.png)
 
-6. Save the interaction.
+6. **Save** the interaction.
 
 7. Leave the modeler by entering the application, clicking at your username at the navigation bar and then option **Application**. We will now proceed to add some data.
   
@@ -71,7 +71,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/10.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/10.png)
 
-5. Save the changes to the interaction.
+5. **Save** the changes to the interaction.
   
 6. Go back to the application and verify that it looks much more readable _(click to expand)_.
 
