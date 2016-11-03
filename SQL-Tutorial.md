@@ -149,6 +149,16 @@ Now that we have a connection to the SQL Database ready, we can test the connect
 
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/7.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/7.png)
 
+10. Now, we will add a Project field to the interaction, that references the external entity we created in the last step. Access the modeler, and click **Processes and Interactions** in the menu. Edit the **Task** interaction.
+
+11. Add an attribute (option Add Attribute in the Attributes section) to this interaction, with the Code and Name **"Project"**, of **Other Entity** type. It should refer the kind **External Entity** and type **ExternalProject**.
+  
+  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/25.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/25.png)
+
+12. **Save** the Task interaction. 
+
+13. Go back to the application and access **Task Management > Task > Create**. Verify the new Project field is available, and that you can select all the projects that show up in step 9.
+
 ## Writing data to the SQL Server
 
 Now, we are going to add the script that integrates the Task in the SQL database, when it is created. 
@@ -166,10 +176,6 @@ Now, we are going to add the script that integrates the Task in the SQL database
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/11.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/11.png)
 
 6. **Save** the script. 
-
-7. Now, we will add a Project field that uses the external entity we created in the last step. Access the Interaction Task, and add an Other Entity attribute, with Code and Name Project, of kind External Entity and type ExternalProject.
-
-TODO: Add image
 
 8. Go back to the application. 
 
