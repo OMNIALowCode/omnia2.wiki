@@ -46,7 +46,7 @@ It is necessary to have completed the steps in the [Modeling tutorial](Modeling-
 2. Add a new list, named **Pending Purchase Requests**, with the following settings:
 
    2.1. Add the **NumberSerieCode**, **Number**, **DateCreated**, **Supplier** _(Agent:#Supplier.Code)_, **CompanyCode** _(Agent:Company.Code)_ and **ApproverEmail** fields to the list. 
-<br/>The ApproverEmail field will have to be entered manually (in the dropdown, select the option **Other**, and type in the value), but the others are available from the selector
+<br/>The ApproverEmail field will have to be entered manually (in the dropdown, select the option **Other field**, and type in the value), but the others are available from the selector
 
    2.2. Add labels to identify these fields.
 
