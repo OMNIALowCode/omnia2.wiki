@@ -28,8 +28,8 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/3.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/3.png)
 
-5.  Create a **Commitment** in the Details section with the code **GoodsPurchaseRequest**. 
-  It should be of **Increment** kind, representing a transaction of the **resource Item** between the **provider Supplier** and the **receiver myCompany**.
+5.  Under the **Details** section, use the options *Add new* to create a **Commitment** with code **GoodsPurchaseRequest** and name **Goods Purchase Request**. 
+<br/>  It should be of **Increment** kind, representing a transaction of the **resource Item** between the **provider Supplier** and the **receiver myCompany**.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/4.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/4.png)
 
