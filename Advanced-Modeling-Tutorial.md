@@ -33,7 +33,7 @@ Save the changes.
 
 5. Go back to the application. Access the **Purchase Management > Goods Purchase Receipt > Create** option and submit a new **Goods Purchase Receipt** interaction. 
 
-Note the Import option. 
+  Note the Import option. 
 
   Use it to satisfy the commitment you approved in the last section. If you create a new Goods Purchase Receipt afterwards and access the Import button again, the previous commitment will not show up, because it was already fulfilled.
 
