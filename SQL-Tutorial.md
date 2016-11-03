@@ -15,9 +15,9 @@ _If you are performing this tutorial on top of a tenant that was already used to
 
 1. Start by accessing the Modeler.
 
-   1.1. Open the user menu (click in the user name, placed in the top-right corner)
+   1.1. Open the user menu (click in the user name, placed in the top-right corner).
 
-   1.2. Choose the option Modeler
+   1.2. Choose the option Modeler.
 
 2. Through the top navigation menu, access **Entities > Agents**. Create an **Agent** Type (**Add new** button), and set its Code and Name to **"Employee"**. Click the **Save** button.
 
@@ -149,7 +149,7 @@ Now that we have a connection to the SQL Database ready, we can test the connect
 
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/7.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/7.png)
 
-10. Now, we will add a Project field to the interaction, that references the external entity we created in the last step. Access the modeler, and click **Processes and Interactions** in the menu. Edit the **Task** interaction.
+10. Now, we will add a Project field to the interaction, that references the external entity we created in the last step. Go back to the modeler, and click **Processes and Interactions** in the menu. Edit the **Task** interaction.
 
 11. Add an attribute (option Add Attribute in the Attributes section) to this interaction, with the Code and Name **"Project"**, of **Other Entity** type. It should refer the kind **External Entity** and type **ExternalProject**.
   
