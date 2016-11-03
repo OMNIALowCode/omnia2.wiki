@@ -167,17 +167,21 @@ Now, we are going to add the script that integrates the Task in the SQL database
 
 6. **Save** the script. 
 
-7. Go back to the application. 
+7. Now, we will add a Project field that uses the external entity we created in the last step. Access the Interaction Task, and add an Other Entity attribute, with Code and Name Project, of kind External Entity and type ExternalProject.
 
-8. Create a new Task by accessing **Task Management > Task > Create**.
+TODO: Add image
 
-9. Fill the form and **Save**.
+8. Go back to the application. 
 
-10. In your SQL database, verify if it is integrated successfully.
+9. Create a new Task by accessing **Task Management > Task > Create**.
 
-11. So that it is not necessary to manually access the SQL Server to see what tasks were integrated, access the modeler again, and, in **External > Entities**, create a new external entity named **ExternalTask**.
+10. Fill the form and **Save**.
 
-12. Set the **Query** field:
+11. In your SQL database, verify if it is integrated successfully.
+
+12. So that it is not necessary to manually access the SQL Server to see what tasks were integrated, access the modeler again, and, in **External > Entities**, create a new external entity named **ExternalTask**.
+
+13. Set the **Query** field:
 
           SELECT [ID]
                 ,[ProjectID]
@@ -185,17 +189,14 @@ Now, we are going to add the script that integrates the Task in the SQL database
                 ,[Completed]
           FROM [dbo].[Task]
 
-13. Identitfy the **Query Key Parameter** with: **ID**.
+14. Identitfy the **Query Key Parameter** with: **ID**.
  
-14. In the **Script file**, upload the  *[SQLRemoteQuery_V2.cs](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/SQLTutorial/Scripts/SqlRemoteQuery_V2.cs)* file found in this tutorial's folder.
+15. In the **Script file**, upload the  *[SQLRemoteQuery_V2.cs](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/SQLTutorial/Scripts/SqlRemoteQuery_V2.cs)* file found in this tutorial's folder.
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/5.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/5.png)
 
-15. Save the External Entity.
+16. Save the External Entity.
 
-16. Go back to the application, and access the new list, through **Configurations > ExternalTask > List**, and see the task you just integrated.
+17. Go back to the application, and access the new list, through **Configurations > ExternalTask > List**, and see the task you just integrated.
 
 ## Next Steps
-There are a set of exercises associated with this tutorial you can follow to improve the produced application and your knowledge of the platform. 
-See [the exercises page](SQL-Tutorial-Exercises).
-
 You can continue the tutorials by performing [the XML tutorial](XML-Tutorial). 
