@@ -91,12 +91,12 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
 4. Also in **Entities > Agents**, edit the **myCompany** agent.
 
-5. Add a new attribute to it, of type **Other Entity** and representing an **Employee** agent. Name the attribute **Manager**.
+5. Add a new attribute to it, of type **Other Entity** and representing an **Employee** agent. Set the attribute's Code and Name to **Manager**.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/13.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/13.png)
 
-6. Save the changes
-
+6. **Save** the changes to myComapny.
+ 
 7. Go back to the application, and create an Employee, in **Configurations > Employee > Create**.
 
 8. Edit the company you are using (Configurations > myCompany > List), and make its **Manager** the Employee you just created.
@@ -113,11 +113,11 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
   We are going to add a flow of approvals consisting of three distinct approval stages.
 
-11. Add an Approval Stage with Code and Name **"Pending"** and click the option Add.
+11. Add an Approval Stage with **Code** and Name **"Pending"** and click the option Add.
 
-12. Add an Approval Stage with Code and Name **"ManagerApprove"** and click the option Add.
+12. Add an Approval Stage with **Code** and Name **"ManagerApprove"** and click the option Add.
 
-13. Add an Approval Stage with Code and Name **"Completed"** and click the option Add.
+13. Add an Approval Stage with **Code** and Name **"Completed"** and click the option Add.
 
 14. Configure the "Pending" approval stage:
   * Set it as the **Start Stage**;
@@ -137,7 +137,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
 16. Configure the "Completed" approval stage:
   * Set it as an **End Stage**.
 
-17. Save the approval flow configuration
+17. Save the approval flow configuration.
 
 18. Go back to the application, and create a new Purchase Request (Purchase Management > Purchase Request > Create). Here, the button **Submit for Approval** will appear. Submit an interaction for approval.
 
