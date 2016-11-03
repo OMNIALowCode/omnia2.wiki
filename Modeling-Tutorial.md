@@ -123,7 +123,8 @@ This tutorial also requires an understanding of the concepts driving the platfor
   * Set its Next Stage When Approved to **"ManagerApprove"**.
 
 14. Configure the "ManagerApprove" approval stage:
-  * Define an approval rule here, with the **Assign To** to Company.Manager.User;
+  * Define an approval rule here, with the **Assign To** to *Company.Manager.User*;
+<br/>Using the field selector, use the following path: *PurchaseRequest > CompanyCode > Manager > User*
 
   * In To Approve, mark Goods Purchase Request as the commitment to approve;
 
