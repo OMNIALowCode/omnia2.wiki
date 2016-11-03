@@ -11,7 +11,8 @@ This tutorial also requires an understanding of the concepts driving the platfor
 It is necessary to have completed the steps in the [Modeling tutorial](Modeling-Tutorial), as this tutorial builds upon it. 
 
 ## Request fulfillment
-1. Access the modeler. Create a new interaction (**GoodsPurchaseReceipt**) under the PurchasesManagement process. 
+
+1. Through the top navigation menu, access **Processes and Interactions** and under the **PurchasesManagement** process, click in the option **Add Interaction** to create a new interaction with code **GoodsPurchaseReceipt** and name **Goods Purchase Receipt**.
 
 2. Under the **Details** section, use the option Add new to create an **Event** with code **ItemReceipt** and name **Item Receipt**.
 <br/>It should be of **Increment** kind, between the **provider Supplier** and the **receiver myCompany**, transactioning the **resource Item**.
