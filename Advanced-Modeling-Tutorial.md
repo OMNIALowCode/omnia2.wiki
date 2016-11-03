@@ -33,9 +33,9 @@ Save the changes.
 
 5. Go back to the application. Access the **Purchase Management > Goods Purchase Receipt > Create** option and submit a new **Goods Purchase Receipt** interaction. 
 
-  Note the Import option. 
+  Note the **Import** button. Use it to satisfy the commitment you approved in the last section. After click in the Import button, a list will be shown to select the Commitments to fulfill. Select the records you want to fulfill and save the interaction.
 
-  Use it to satisfy the commitment you approved in the last section. If you create a new Goods Purchase Receipt afterwards and access the Import button again, the previous commitment will not show up, because it was already fulfilled.
+  If you create a new Goods Purchase Receipt afterwards and access the Import button again, the previous commitment will not show up, because it was already fulfilled.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/27.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/27.png)
 
