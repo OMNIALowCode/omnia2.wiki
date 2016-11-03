@@ -7,7 +7,9 @@ A Microsoft Azure subscription.
 
 In case you do not have access to an Azure subscription, you can utilize a [Free Trial](https://azure.microsoft.com/en-us/free/free-account-faq/) which does not require a credit card, or one of Microsoft's credit offers (such as for having a [Visual Studio subscription](https://azure.microsoft.com/en-us/pricing/member-offers/msdn-benefits-details/).
 
-Optionally, a SendGrid account. The platform can use SendGrid to send emails - we recommend this configuration, as there are a number of platform features that only work with it configured (notification emails, password recovery, creating users without passwords...). We do not deploy SendGrid automatically, follow [this tutorial](Configuring-SendGrid) to do so, entirely for free.
+Optionally, a SendGrid account. The platform can use this account to send emails, and we recommend this configuration, as there are a number of platform features that only work with it configured (notification emails, password recovery, creating users without passwords...). 
+
+We do not deploy SendGrid automatically, follow [this tutorial](Configuring-SendGrid) to assist you in creating a (free) SendGrid account in your Azure subscription.
 
 ## Steps
 
