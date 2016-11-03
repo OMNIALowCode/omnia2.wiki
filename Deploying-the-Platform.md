@@ -16,7 +16,7 @@ If you would like to try out the myMIS Platform, we have developed an Azure Reso
 
   * The **SQL Server Admin Password** will be used for creating the SQL server the platform uses. It will also be used as the default password of any SQL users created. Ensure it is compliant with [SQL Server Guidelines](https://support.microsoft.com/en-us/kb/965823).
 
-  * The **SendGrid** Email, User and Password are related to the platform's email configurations. As explained in the Introduction, the platform can optionally use SendGrid to send emails - we recommend this, as there are a number of platform features that only work with it configured (notification emails, password recovery, creating users without passwords...).
+  * The **SendGrid** Email, User and Password are related to the platform's email configurations. The platform can optionally use SendGrid to send emails - we recommend this, as there are a number of platform features that only work with it configured (notification emails, password recovery, creating users without passwords...). We do not deploy SendGrid automatically, follow [this tutorial](Configuring-SendGrid) to do so.
 
   * The **Administration Email** is the email that is used to log onto the platform. The default email is master@mymis.biz, but if it is changed, the new administration user will be automatically created and have 'master' privileges over all the subscription - please ensure, in this case, you deactivate the old master user. Users are always created with the default password 'adminadmin'.
 
