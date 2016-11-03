@@ -199,4 +199,4 @@ TODO: Add image
 17. Go back to the application, and access the new list, through **Configurations > ExternalTask > List**, and see the task you just integrated.
 
 ## Next Steps
-You can continue the tutorials by performing [the XML tutorial](XML-Tutorial). 
+You can continue the tutorials by performing [the HTML/XML tutorial](HTML-and-XML-Tutorial). 
