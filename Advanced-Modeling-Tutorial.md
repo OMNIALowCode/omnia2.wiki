@@ -24,7 +24,7 @@ It is necessary to have completed the steps in the [Modeling tutorial](Modeling-
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/20.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/20.png)
 
-  Select the **ItemReceipt** event, and select the commitment **GoodsPurchaseRequest** as the one you want to fulfill. The options will be filled in by default.
+  Select the commitment **GoodsPurchaseRequest** as the one you want to fulfill and click in **Add Fulfillment** option. The configurations will be filled in by default. Save the fulfillments configuration.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/21.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/21.png)
 
