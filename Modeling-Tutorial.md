@@ -95,13 +95,13 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/13.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/13.png)
 
-6. Go back to the application, and create an Employee, in **Configurations > Employee > Create**.
+6. Save the changes
 
-7. Edit the company you are using (Configurations > myCompany > List), and make its **Manager** the Employee you just created.
+7. Go back to the application, and create an Employee, in **Configurations > Employee > Create**.
+
+8. Edit the company you are using (Configurations > myCompany > List), and make its **Manager** the Employee you just created.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/17.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/17.png)
-
-8. Save the changes
 
 9. Access **Administration > Security Configurations > Users > List**, and edit your current user to be associated with the Employee (If you are using the platform's administrator account, you will need to create a new user for this step).
 
