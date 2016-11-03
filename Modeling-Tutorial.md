@@ -57,7 +57,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/8.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/8.png)
 
-3. Make the following edits to the **GoodsPurchaseRequest**'s **ProviderAgent** field:
+3. In the side navigation, select the **GoodsPurchaseRequest**. In the **Attributes** section find the **ProviderAgent** attribute and edit it:
 
   *  In the **Behaviour** tab, define a formula in its **Formula** field to assign the value of the previously created Supplier attribute. It's possible to do that in two different ways:
       * Just type in *=[Document.Supplier]*
