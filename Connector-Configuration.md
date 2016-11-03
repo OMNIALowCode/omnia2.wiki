@@ -24,6 +24,12 @@ There, give a name to it, and save it.
 ## Advanced settings
 After installing, you may need to edit the configuration file of the connector. It may be necessary to configure the Plugin section to add the path to folders with DLLs - for example, you may want to add a folder with the DLLs to connect to a specific system that you then reference in scripts that communicate with that system.
 
+    <mymisConnectors communicationServerEndpoint="https://wsmymis.azurewebsites.net/api" pluginDirectory="Plugins\">
+    <Endpoint code="SKDHFN34HFKWJHFJK34FH3J4">
+      <Plugin code="Script" options="PATH=C:\Dev\MyDLLs" />
+    </Endpoint>
+  </mymisConnectors>
+
 ## Run the connector
 There are two ways of executing the connector: 
 
