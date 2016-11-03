@@ -37,11 +37,15 @@ _If you are performing this tutorial on top of a tenant that was already used to
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/17.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/17.png)
 
-7. Add an attribute, with code and name equal to **"Completed"**, of **True/False** (boolean) type.
+7. Confirm the changes to the attribute using the **Accept** button.
+  
+8. Add an attribute, with code and name equal to **"Completed"**, of **True/False** (boolean) type.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/1.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/1.png)
 
-8. Save the interaction.
+9. Confirm the changes to the attribute using the **Accept** button.
+
+10. Save the interaction.
 
 ## Model the SQL Server system
 
@@ -73,7 +77,9 @@ _If you are performing this tutorial on top of a tenant that was already used to
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/3.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/3.png)
 
-11. Save the External System and it will be created. 
+11. Confirm the changes to the attribute using the **Accept** button.
+
+12. Save the External System and it will be created. 
 
 ## Connect to the SQL Server
 
@@ -87,17 +93,19 @@ _If you are performing this tutorial on top of a tenant that was already used to
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/20.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/20.png)
 
-7. Create a connector, in **Administration > Connectors > Create**. 
+4. Click the **Save** button.
 
-8. Set a name to your connector (for example: *SqlTutorialConnector*) 
+5. Create a connector, in **Administration > Connectors > Create**. 
 
-9. Configure your myMIS Connector to use its endpoint and license file.
+6. Set a name to your connector (for example: *SqlTutorialConnector*) 
+
+7. Configure your myMIS Connector to use its endpoint and license file.
     
     *You can find more information about configuring the connector at [this tutorial](https://github.com/numbersbelieve/myMIS.biz/wiki/Connector-Configuration).*
 
-10. Ensure your SQL Database has a user with read and write privileges, for the platform to use.
+8. Ensure your SQL Database has a user with read and write privileges, for the platform to use.
 
-11. Create a SqlDatabase external system mapping, in **Configurations > Sql Database > Create**, connecting the company you created to your SQL Database. 
+9. Create a SqlDatabase external system mapping, in **Configurations > Sql Database > Create**, connecting the company you created to your SQL Database. 
 
   *The default Username and Password fields identify the user you want to login with, and the SqlDb and SqlServer represent the C# SQLConnection InitialCatalog and DataSource attributes, respectively.*
 
@@ -149,11 +157,11 @@ Now, we are going to add the script that integrates the Task in the SQL database
 
 2. Set the Entity Kind to **Interaction** and select the Entity Type **Task**.
 
-3. Set the **Moment** to **"After"**.
+3. Set the **Action** to **Create**. 
 
-4. Set to execute on **Create**. 
+4. Set the **Moment** to **"After"**.
 
-5. It should have the [*SQLIntegrateTask_V2.cs*](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/SQLTutorial/Scripts/SqlIntegrateTask_V2.cs) file as its only script, set to execute on **Remote**.
+5. Add the [*SQLIntegrateTask_V2.cs*](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/SQLTutorial/Scripts/SqlIntegrateTask_V2.cs) file as its only script file, with the Execution type **Remote**.
 
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/11.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/11.png)
 
