@@ -36,31 +36,34 @@ It is necessary to have completed the steps in the [Modeling tutorial](Modeling-
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/27.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/27.png)
 
 ## Customizing lists 
-1. Access the modeler. Select the **PurchaseRequest** interaction, and access its **Configure Views** screen. Create a new view, named **Pending Purchase Requests**, with the following settings:
 
-2. Add the **NumberSerieCode**, **Number**, **DateCreated**, **Supplier** _(Agent:#Supplier.Code)_, **CompanyCode** _(Agent:Company.Code)_ and **ApproverEmail** fields to the list. The ApproverEmail field will have to be entered manually, but the others are available from the selector. Add labels to identify these fields.
+1. Go back to the modeler and through the top navigation menu access **Processes and Interactions**. Using the context menu to **PurchaseRequest** interaction, select the **Configure Views** option.
 
-3. In the **Data filtering** section, add the condition **ApprovalStageCode='ManagerApprove'**
+2. Add a new list, named **Pending Purchase Requests**, with the following settings:
+
+   2.1. Add the **NumberSerieCode**, **Number**, **DateCreated**, **Supplier** _(Agent:#Supplier.Code)_, **CompanyCode** _(Agent:Company.Code)_ and **ApproverEmail** fields to the list. The ApproverEmail field will have to be entered manually, but the others are available from the selector. Add labels to identify these fields.
+
+   2.2. In the **Data filtering** section, add the condition **ApprovalStageCode='ManagerApprove'**
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/22.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/22.png)
 
-4. Access the tab **Operations**, and make all operations unavailable except for Approve.
+   2.3. Access the tab **Operations**, and make all operations unavailable except for Approve.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/24.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/24.png)
 
-5. **Save** the list.
+   2.4. **Save** the list.
 
-6. In **Data Visualisation > Dashboards**, create a Dashboard named **Homepage**.
+3. In **Data Visualisation > Dashboards**, create a Dashboard named **Homepage**.
 
-7. Mark the **Homepage dashboard** checkbox. 
+4. Mark the **Homepage dashboard** checkbox. 
 
-8. Add a **List** type element to the dashboard, identifying the list you just created, and setting it to size 12, row 1 and column 1.
+5. Add a **List** type element to the dashboard, identifying the list you just created, and setting it to size 12, row 1 and column 1.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/23.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/23.png)
 
-9. Save the dashboard
+6. Save the dashboard
 
-10. Access the application again, and submit a new **Purchase Request** for approval. Verify that it is seen in the **Dashboard** you just created by accessing the homepage or **Dashboards > Homepage**.
+7. Access the application again, and submit a new **Purchase Request** for approval. Verify that it is seen in the **Dashboard** you just created by accessing the homepage or **Dashboards > Homepage**.
 
 ## Security configurations
 1. In the application, access **Administration > Security Configurations > Roles > Create**, to create a role, named **SubmittingUser**. 
