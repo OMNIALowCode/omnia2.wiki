@@ -105,7 +105,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/14.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/14.png)
 
-9. Go back to the modeler and through the top navigation menu access Processes and Interactions. Using the context menu to **PurchaseRequest** interaction, select the **Configure Approval Stages** option. 
+9. Go back to the modeler and through the top navigation menu access **Processes and Interactions**. Using the context menu to **PurchaseRequest** interaction, select the **Configure Approval Stages** option. 
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/15.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/15.png)
 
