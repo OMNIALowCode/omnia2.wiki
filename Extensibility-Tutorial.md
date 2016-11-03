@@ -12,19 +12,25 @@ _If you are performing this tutorial on top of a tenant that was already used to
 
 ## Validating an IBAN
 
-1.  Through the top navigation menu, access **Entities > Agents**. Create an **Agent** Type (**Add new** button), and set its Code and Name to **"Customer"**.
+1. Start by accessing the Modeler.
+
+   1.1. Open the user menu (click in the user name, placed in the top-right corner)
+
+   1.2. Choose the option Modeler
+
+2.  Through the top navigation menu, access **Entities > Agents**. Create an **Agent** Type (**Add new** button), and set its Code and Name to **"Customer"**.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/1.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/1.png)
 
-2. Add an attribute to **Customer** with the Code and Name of **IBAN**, of type **Text**.
+3. Add an attribute to **Customer** with the Code and Name of **IBAN**, of type **Text**.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/2.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/2.png)
 
-3. **Save** the **Customer** **Agent**.
+4. **Save** the **Customer** **Agent**.
 
-4.  Access **External > Systems** in the menu, and create an external system called **ExternalSystem**. This will not be used directly, but is necessary for script creation.
+5.  Access **External > Systems** in the menu, and create an external system called **ExternalSystem**. This will not be used directly, but is necessary for script creation.
 
-5.  Access **Scripting** in the menu, and create an **Extensibility Script** named **Validate IBAN** with the following configuration:
+6.  Access **Scripting** in the menu, and create an **Extensibility Script** named **Validate IBAN** with the following configuration:
   * **External System:**
 
       ExternalSystem
@@ -43,7 +49,7 @@ _If you are performing this tutorial on top of a tenant that was already used to
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/3.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/3.png)
 
-6. Access **Entities > Agents**, and edit the agent Customer. Edit the **IBAN** attribute, and add to it a Triggered Action with the following configuration:
+7. Access **Entities > Agents**, and edit the agent Customer. Edit the **IBAN** attribute, and add to it a Triggered Action with the following configuration:
   * **Type:**
   
     Execute a blocking script
@@ -54,15 +60,15 @@ _If you are performing this tutorial on top of a tenant that was already used to
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/4.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/4.png)
 
-7. Save the changes.
+8. Save the changes.
 
-8. Access the application. Go to **Configurations > Customer > Create** and access the customer creation form.
+9. Access the application. Go to **Configurations > Customer > Create** and access the customer creation form.
 
-9. Place an invalid IBAN. Verify the platform gives you a warning.
+10. Place an invalid IBAN. Verify the platform gives you a warning.
  
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/5.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/5.png)
 
-10. Place a valid IBAN (for example, you can try one of the following: PT50123443211234567890172, GB29NWBK60161331926819, ES9121000418450200051332, FR1420041010050500013M02606). The platform lets you save as normal.
+11. Place a valid IBAN (for example, you can try one of the following: PT50123443211234567890172, GB29NWBK60161331926819, ES9121000418450200051332, FR1420041010050500013M02606). The platform lets you save as normal.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/6.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/6.png)
 
