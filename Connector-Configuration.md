@@ -22,8 +22,9 @@ There, give a name to it, and save it.
 5. The connector is instaled in **C:\Program Files (x86)\MyMIS** and the service is **stopped** and with **Manual** startup type by default
 
 ## Advanced settings
-After installing, you may need to edit the configuration file of the connector. 
-<br/>It may be necessary to configure the Plugin section to add the path to folders with DLLs - for example, you may want to add a folder with the DLLs to connect to a specific system that you then reference in scripts that communicate with that system.
+After installing, you may need to edit the configuration file of the connector.
+<br/> This is useful if you want to use your own DLLs, for example, to encapsulate the logic to communicate to another system or do some complex calculations.
+<br/>In order to do that, you need to add the Path when the DLLs are placed to **MyMis.Connector.Service.exe.config** file, like the example bellow.
 
     <mymisConnectors communicationServerEndpoint="https://wsmymis.azurewebsites.net/api" pluginDirectory="Plugins\">
         <Endpoint code="SKDHFN34HFKWJHFJK34FH3J4">
