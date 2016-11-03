@@ -23,8 +23,10 @@ There, give a name to it, and save it.
 
 ## Advanced settings
 After installing, you may need to edit the configuration file of the connector.
-<br/> This is useful if you want to use your own DLLs, for example, to encapsulate the logic to communicate to another system or do some complex calculations.
-<br/>In order to do that, you need to add the Path when the DLLs are placed to **MyMis.Connector.Service.exe.config** file, like the example bellow.
+<br/><br/> 
+This is useful if you want to use your own DLLs, for example, to encapsulate the logic to communicate to another system or do some complex calculations.
+<br/><br/>
+In order to do that, you need to add the Path when the DLLs are placed to **MyMis.Connector.Service.exe.config** file, like the example bellow.
 
     <mymisConnectors communicationServerEndpoint="https://wsmymis.azurewebsites.net/api" pluginDirectory="Plugins\">
         <Endpoint code="SKDHFN34HFKWJHFJK34FH3J4">
