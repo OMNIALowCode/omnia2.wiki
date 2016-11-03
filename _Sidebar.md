@@ -12,5 +12,5 @@
     * [1.1. Advanced Modeling](Advanced-Modeling-Tutorial)
     * [1.2. Primavera ERP](Primavera-ERP-Tutorial)
   * [2. SQL](SQL-Tutorial)
-  * [3. HTML\XML](HTML-\-XML-Tutorial)
+  * [3. HTML and XML](HTML-and-XML-Tutorial)
   * [4. Cloud Extensibility](Cloud-Extensibility-Tutorial)
