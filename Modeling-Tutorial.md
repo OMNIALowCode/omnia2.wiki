@@ -18,7 +18,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
   1.2. Choose the option **Modeler**.
 
-2. Follow the prompts to create an **Agent** called **Supplier**, and a **Resource** called **Item**, using the option **Create now** under *Agents* and *Resources*. You do not need to customize them for now.
+2. Follow the prompts to create an **Agent** called **Supplier**, and a **Resource** called **Item**, using the option **Create now** to *Agents* and *Resources*. You do not need to customize them for now.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/1.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/1.png)
 
