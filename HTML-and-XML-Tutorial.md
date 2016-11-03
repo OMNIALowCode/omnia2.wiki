@@ -108,4 +108,4 @@ _If you are performing this tutorial on top of a tenant that was already used to
 
 ## Next Steps
 
-To continue the tutorials, execute [the Extensiblility tutorial](Extensibility-Tutorial) next.
+To continue the tutorials, execute [the Extensiblility tutorial](Cloud-Extensibility-Tutorial) next.
