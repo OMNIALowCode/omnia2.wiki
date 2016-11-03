@@ -72,21 +72,6 @@ Save the changes.
 
 7. Access the application again, and submit a new **Purchase Request** for approval. Verify that it is seen in the **Dashboard** you just created by accessing the homepage or **Dashboards > Homepage**.
 
-## Security configurations
-1. In the application, access **Administration > Security Configurations > Roles > Create**, to create a role, named **SubmittingUser**. 
-
-2. Set access to **Data Access** and **List** on every entity and interaction. 
-
-3. For the Purchase Request and Goods Purchase Receipt interactions, they should also have access to **Create** and **Edit**, as well as the default view for those operations.
-
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/25.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/25.png)
-
-4. **Save** the created role.
-
-5. Create a new user, accessing **Administration > Security Configurations > Users > Create**, utilizing this role. Login with them (preferrably on a separate browser) and verify what options they have access to. Submit a **PurchaseOrder** and approve it with your modeling user.
-
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/26.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/26.png)
-
 ## Next Steps
 Continue learning about the platform by following through to the next tutorial, [the SQL tutorial](SQL-Tutorial). 
 
