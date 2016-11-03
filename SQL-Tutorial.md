@@ -27,7 +27,7 @@ _If you are performing this tutorial on top of a tenant that was already used to
 
 4. Access **Processes and Interactions**, click the **Add new Process** button and create a process with the code **"TaskManagement"** and the name **"Task Management"**. 
 
-5. When the process is created, create an interaction under the process you just created using the option **Add Interaction**
+5. When the process is created, create an interaction under the process you just created using the option **Add Interaction**.
 
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/22.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/22.png)
 
