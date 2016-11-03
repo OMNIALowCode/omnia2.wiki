@@ -27,7 +27,7 @@ It is necessary to have completed the steps in the [Modeling tutorial](Modeling-
   Select the commitment **GoodsPurchaseRequest** as the one you want to fulfill and click in **Add Fulfillment** option. The configurations will be filled in by default. 
 <br/>Save the changes.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/21.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/21.png)
+  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/21.PNG)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/21.PNG)
 
 5. Go back to the application. Submit a new **Goods Purchase Receipt** interaction, and note the Import option. 
 
