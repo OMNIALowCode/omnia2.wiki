@@ -139,7 +139,8 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
 17. Go back to the application, and create a new Purchase Request. Here, the button **Submit for Approval** will appear. Submit an interaction for approval.
 
-18. Access the **Manager Approve** option under the Purchase Request, and approve the request you just submitted.
+18. Access the **Manager Approve** option under the Purchase Request and select the request you just submitted.
+<br/>Mark all lines as *Approved* and save.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/18.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/18.png)
 
