@@ -95,7 +95,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/13.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/13.png)
 
-6. Go back to the application, and create an Employee, in **Configurations > Employee**.
+6. Go back to the application, and create an Employee, in **Configurations > Employee > Create**.
 
 7. Edit the company you are using, and make its **Manager** the Employee you just created.
 
