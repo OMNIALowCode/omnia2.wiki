@@ -46,13 +46,17 @@ _If you are performing this tutorial on top of a tenant that was already used to
 
     5.3 Accept the changes.
 
+    5.4. Edit the **Username** attribute and make it not **Visible**, in the **Interface** Tab.
+
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/5.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/5.png)
 
-    5.4. Make the **Username** and **Password** fields also **not Visible** (we won't need them for this example)
+    5.5. Edit the **Password** attribute and make it not **Visible**, in the **Interface** Tab.
 
-    5.5. Add a new attribute, **FilePath**, of type **Text**
+    5.6. Add a new attribute, **FilePath**, of type **Text**.
 
-    5.6. **Save** the External System
+    5.7. **Accept** the changes to the **FilePath** attribute.
+
+    5.7. **Save** the External System.
 
 6. Access the application. 
 
