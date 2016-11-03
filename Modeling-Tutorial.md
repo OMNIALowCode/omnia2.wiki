@@ -65,7 +65,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
  
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/9.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/9.png)
 
-  * Make it **not visible**.
+  * In the **Interface** tab, make it **not visible**.
   
 4. Set the **ReceiverAgent** field also to be **not visible**.
 
