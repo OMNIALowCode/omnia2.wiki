@@ -87,5 +87,3 @@ It is necessary to have completed the steps in the [Modeling tutorial](Modeling-
 Continue learning about the platform by following through to the next tutorial, [the SQL tutorial](SQL-Tutorial). 
 
 See [the Primavera tutorial](Primavera-ERP-Tutorial) if you want to add integration into a Primavera ERP external system to this tutorial.
-
-There are a set of exercises associated with this tutorial you can follow to improve the produced application and your knowledge of the platform. See [the exercises page](Modeling-Tutorial-Exercises).
