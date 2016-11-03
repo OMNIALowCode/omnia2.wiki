@@ -69,7 +69,7 @@ _If you are performing this tutorial on top of a tenant that was already used to
 
 7. Add an attribute to this system, with the Code and Name **"SqlDb"**, of **Text** type. 
 
-8. You can set its default value to *TutorialDatabase*, if you didn't change the database name in the scripts from the prerequisites.
+8. You can set, in the **Behaviour** tab, the **Default Value** to *TutorialDatabase*, if you didn't change the database name in the provided prerequisite scripts.
 
 9. Confirm the changes to the attribute using the **Accept** button.
 
