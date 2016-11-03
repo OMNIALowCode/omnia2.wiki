@@ -13,7 +13,7 @@ It is necessary to have completed the steps in the [Modeling tutorial](Modeling-
 ## Request fulfillment
 1. Access the modeler. Create a new interaction (**GoodsPurchaseReceipt**) under the PurchasesManagement process. 
 
-2. Under the **Details** section, use the option Add new to create an **Event** with code **ItemReceipt** and name *Item Receipt*.
+2. Under the **Details** section, use the option Add new to create an **Event** with code **ItemReceipt** and name **Item Receipt**.
 <br/>It should be of **Increment** kind, between the **provider Supplier** and the **receiver myCompany**, transactioning the **resource Item**.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/19.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/19.png)
