@@ -46,13 +46,9 @@ _If you are performing this tutorial on top of a tenant that was already used to
 7. Save the Extensibility Script
 
 8. Access **Entities > Agents**, and edit the agent Customer. Edit the **IBAN** attribute, and add to it a Triggered Action with the following configuration:
-  * **Type:**
-  
-    Execute a blocking script
+  * **Type:** *Execute a blocking script*
 
-  * **Script:**
-  
-    ValidateIBAN
+  * **Script:** *ValidateIBAN*
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/4.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ExtensibilityTutorial/Images/4.png)
 
