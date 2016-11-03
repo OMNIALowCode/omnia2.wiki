@@ -107,6 +107,5 @@ _If you are performing this tutorial on top of a tenant that was already used to
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/9.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/9.png)
 
 ## Next Steps
-There are a set of exercises associated with this tutorial you can follow to improve the produced application and your knowledge of the platform. See [the exercises page](XML-Tutorial-Exercises).
 
 To continue the tutorials, execute [the Extensiblility tutorial](Extensibility-Tutorial) next.
