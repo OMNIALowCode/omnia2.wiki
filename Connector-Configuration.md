@@ -26,7 +26,7 @@ After installing, you may need to edit the configuration file of the connector. 
 
     <mymisConnectors communicationServerEndpoint="https://wsmymis.azurewebsites.net/api" pluginDirectory="Plugins\">
         <Endpoint code="SKDHFN34HFKWJHFJK34FH3J4">
-            <Plugin code="Script" options="PATH=C:\Dev\MyDLLs" />
+            **<Plugin code="Script" options="PATH=C:\Dev\MyDLLs" />**
         </Endpoint>
     </mymisConnectors>
 
