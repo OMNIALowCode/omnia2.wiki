@@ -37,9 +37,7 @@ _If you are performing this tutorial on top of a tenant that was already used to
 
     * **Entity Type:** *Customer*
 
-    * **Action:** *Create* -> After
-
-    * **Moment:** *After*
+    * **Action:** *UI Trigger*
 
     * **Files:** Upload the [ValidateIBAN.cs](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/ExtensibilityTutorial/Scripts/Validate_IBAN.cs) file, set to Local execution.
 
