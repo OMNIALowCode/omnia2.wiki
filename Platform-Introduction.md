@@ -34,8 +34,8 @@ The platform handles communication through an asynchronous system, where changes
 Users can see this through the notifications system, that represents the status of each submitted request through different colors.
  * __Blue__: The platform is __processing__ the request
  * __Green__: The request was been processed __successfuly__
- * __Red__: An __error__ has occurred in the processing and the execution was aborted
  * __Yellow__: The request was been __processed, but not completely__ (e.g.: the entity was saved, but failed to send some email notification)
+ * __Red__: An __error__ has occurred in the processing and the execution was aborted
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notifications.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notifications.png)
 
