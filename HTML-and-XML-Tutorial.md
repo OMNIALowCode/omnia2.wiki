@@ -33,7 +33,7 @@ _We would like to invite you to open the C# Scripts and see that this is simple 
 
 3. Before saving the entity, add the following attributes to it:
 
-    3.1. Add an attribute (option Add Attribute in the Attributes section) to this entity, with the Code and Name "ContractStart", of type **Date**
+    3.1. Add an attribute (option _Add Attribute_ in the Attributes section) to this entity, with the Code and Name "ContractStart", of type **Date**
     
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/2.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/2.png)
 
