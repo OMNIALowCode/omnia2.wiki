@@ -79,17 +79,17 @@ _We would like to invite you to open the C# Scripts and see that this is simple 
   
 9. Access **Configurations > ExternalSystem > Create** and create an instance of the external system that uses this connector. 
 
-10. Define the external machine's path where you want your documents to be saved to in the **FilePath** attribute.
+  Define the external machine's path where you want your documents to be saved to in the **FilePath** attribute.
 
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/6.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/6.png)
 
-11. Access the modeler again.
+10. Access the modeler again.
 
-    11.1. Open the user menu (click in the user name, placed in the top-right corner)
+    10.1. Open the user menu (click in the user name, placed in the top-right corner)
 
-    11.2. Choose the option Modeler 
+    10.2. Choose the option Modeler 
 
-12. Access **Scripting** in the menu, and create an **Extensibility Script** named **Create Customer File** with the following configuration:
+11. Access **Scripting** in the menu, and create an **Extensibility Script** named **Create Customer File** with the following configuration:
 
     * **External System:** *ExternalSystem*
 
@@ -105,13 +105,13 @@ _We would like to invite you to open the C# Scripts and see that this is simple 
 
         [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/7.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/7.png)
 
-13. Access the application.
+12. Access the application.
 
-14. Create a new **Customer**.
+13. Create a new **Customer**.
 
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/8.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/8.png)
 
-15. Verify that the HTML file is exported to the folder you defined in *step 10*.
+14. Verify that the HTML file is exported to the folder you defined in *step 10*.
 
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/9.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/9.png)
 
