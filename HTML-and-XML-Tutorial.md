@@ -111,7 +111,7 @@ _We would like to invite you to open the C# Scripts and see that this is simple 
 
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/8.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/8.png)
 
-14. Verify that the HTML file is exported to the folder you defined in *step 10*.
+14. Verify that the HTML file is exported to the folder you defined in *step 9*.
 
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/9.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/9.png)
 
