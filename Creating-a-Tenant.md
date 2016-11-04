@@ -20,7 +20,9 @@ Cannot be deleted unless its type is changed.
 A tenant can have its type changed at any moment.
 
 ##How do I create a tenant?
-There are a set of parameters that can be configured:
+Access the Subscription Management and, through the menu, access **Tenant Accounts > Create**.
+
+Tenant creation has a set of parameters that can be configured:
 
 General info
   *	**Account short code:** Code of the tenant. Shows up in URLs.
