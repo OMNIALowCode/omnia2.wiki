@@ -47,7 +47,3 @@ To see more details about a notification, just open the notifications zone (allo
 After clicking in one of them, will be shown the details of the request processing.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notification_detail.PNG)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notification_detail.PNG)
-
-Any case of a notification display being red means something the user attempted to do failed. As such, this happening should lead the user to pause doing what they were doing, click the notifications button, and read the details of what caused the error. 
-
-The error message will guide users towards making any necessary corrections so that the command succeeds the next time it is submitted and processed.
