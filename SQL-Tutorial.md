@@ -19,6 +19,12 @@ Prepare your database by executing both _.sql_ files found in this tutorial's fo
 
 _If you are performing this tutorial on top of a tenant that was already used to execute a previous tutorial, when there is an instruction to create an Entity and then perform further operations on that entity, if you already created one with the given name, you can reuse the one that already exists._
 
+Download the C# Scripts files that can be found in this tutorial's folder:
+
+1. [SQL Remote Query](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/SQLTutorial/Scripts/SqlRemoteQuery_V2.cs) that will be used to Read data from a SQL Database.
+2. [SQL Integrate Task](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/SQLTutorial/Scripts/SqlIntegrateTask_V2.cs) that will be used to Write data in a SQL Database.
+
+
 ## Modeling Entities
 
 1. Start by accessing the Modeler.
