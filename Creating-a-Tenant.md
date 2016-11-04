@@ -19,45 +19,57 @@ Cannot be deleted unless its type is changed.
 
 A tenant can have its type changed at any moment.
 
-##How do I create a tenant?
-Access the Subscription Management and, through the menu, access **Tenant Accounts > Create**.
-
+##What can I configure when creating a tenant?
 Tenant creation has a set of parameters that can be configured:
 
-General info
+### General info
   *	**Account short code:** Code of the tenant. Shows up in URLs.
+
   *	**Code:** Globally unique identifier (GUID) that identifies the tenant.
+
   *	**Name:** Name of the account to create, visible on all screens of the application. 
+
   *	**Type:** Tenant type (see What types of tenant are there?)
+
   *	**Description:** Auxiliary text to describe the tenant’s function. 
+
   *	**Max No. of users:** Maximum number of users that can be created.
+
   *	**Image:** Image to associate to the account, visible on all screens of the application and in the tenant selection menu.
 
-Administrator user account
-  *	**Email:** Login email for the administration user.
-  *	**Contact email:** Contact email for the administration user. Can be the same as the login email.
-  *	**Password:** Password for the administration user. If they already exist in the platform, value is ignored unless needed for a script execution.
-  *	**Language:** Default application language for the administration user.
+### Administrator user account
+  *	**Email:** Login email for the tenant's administration user.
 
-Categorization
+  *	**Contact email:** Contact email for the tenant's administration user. Can be the same as the login email.
+
+  *	**Password:** Password for the tenant's administration user. If they already exist in the platform, value is ignored unless needed for a script execution.
+       
+  _If you have a [SendGrid](Configuring-SendGrid) configuration, it is possible to create new users without passwords, and the password will be sent to them. If SendGrid configuration is invalid, the user will still be created, which will force a user with administrative privileges to have to manually set their password._
+
+  *	**Language:** Default application language for the tenant's administration user.
+
+### Categorization
   *	**Group and Subgroup:** Used for organization purposes in the platform.
+
   *	**OEM:** Configuration element in the platform, which can be used to determine various graphical settings (login page logos, etc.). Also visible in the URL.
 
-Script execution 
+### Script execution 
   *	**Parameters:** If the template the account is being created from has a script set to execute on “Account Creation”, you can use this option to pass parameters to the script – for example, if you want to load different demonstration data onto the account depending on the country it is being used in.
 
 ## How should I create a tenant for the tutorials?
 If you want to try one of the tutorials, these are the steps you should follow:
 
-1. Access the Subscription Management and, through the menu, access **Tenant Accounts > Create**.
+1. Open the user menu (click in the user name, placed in the top-right corner), and access the Subscription Management area. 
 
-2. Fill the tenant in with the information you need. It should have the Modeling Template as the template it's based on, and be of Demonstration type. We recommend to create the tenant with a new administrator user (different from the subscription manager).
+2. Through the menu, access **Tenant Accounts > Create**.
 
-The administration user of the tenant will be created if they do not exist yet, but they must be edited if you want them to have modeling access to this new tenant.
+3. Fill the tenant in with the information you need. It should have the Modeling Template as the template it's based on, and be of Demonstration type. We recommend to create the tenant with a new administrator user (different from the subscription manager).
 
-1. Through the menu, access **Users > List**.
+  _The administration user of the tenant will be created if they do not exist yet, but they must be edited if you want them to have modeling access to this new tenant._
 
-2. Edit the user you want, mark the system role **Modeler** and select the new tenant in the list.
+4. Through the menu, access **Users > List**.
+
+5. Edit the user you want, mark the system role **Modeler** and select the new tenant in the list.
 
 When the tenant is created, access it with the platform's administration account or the new administration user, if you gave them modeling permissions. You are now ready to begin the tutorials! We suggest you begin with [the modeling tutorial](Modeling-Tutorial).
 
