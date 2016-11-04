@@ -27,3 +27,12 @@ These REA framework concepts are joined by some additional concepts brought by t
   * **Interaction:** allows you to represent all the different resource exchanged as a document. An interaction is composed of three different areas: Header, Details and Summary;
 
   * **Process:** allows you to group several interactions into business processes. This way, it is possible to create a logical organization of interactions of similar nature. 
+
+##Notifications and asynchronous commands
+The platform handles communication through an asynchronous system, where changes made or documents submitted are first placed into a queue of **commands**, and then a separate component of the platform processes those commands.
+
+Users can see this through the notifications system. Whenever you place a command, it is shown as a **blue** notification. While the command is in the **Created** or **Processing** status, it will be shown in this color. After the command is processed, if successful, it will display as **green**, and if unsuccessful, as **red**.
+
+  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notifications.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notifications.png)
+
+Any case of a notification display being red means something the user attempted to do failed. As such, this happening should lead the user to pause doing what they were doing, click the notifications button, and read the details of what caused the error, making any necessary corrections so that the command succeeds the next time it is submitted and processed.
