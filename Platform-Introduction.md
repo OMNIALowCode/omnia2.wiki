@@ -40,9 +40,13 @@ Users can see this through the notifications system, that represents the status 
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notifications.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notifications.png)
 
-To see more details about a notification, just open the notifications zone and click in one of the notifications.
+To see more details about a notification, just open the notifications zone (allows to see the last submitted requests) and click in one of the notifications.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notification_zone.PNG)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notification_zone.PNG)
+
+After clicking in one of them, will be shown the details of the request processing.
+
+  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notification_detail.PNG)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notification_detail.PNG)
 
 Any case of a notification display being red means something the user attempted to do failed. As such, this happening should lead the user to pause doing what they were doing, click the notifications button, and read the details of what caused the error. 
 
