@@ -1,1 +1,1 @@
-Visit [myMIS.biz](http://myMIS.biz) or [numbersbelieve.com](http://www.numbersbelieve.com) to learn more.
+If you have any questions, or if you encounter any problems at all along the way, just contact our [support team](mailto:support@numbersbelieve.com).
