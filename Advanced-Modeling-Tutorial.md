@@ -51,7 +51,7 @@ It is necessary to have completed the steps in the [Modeling tutorial](Modeling-
    2.2. Add labels to identify these fields.
 
    2.3. In the **Data filtering** section, add the condition **ApprovalStageCode='ManagerApprove'**
-  *If in the previous tutorial you change the Approval Stage code, the condition should be **ApprovalStageCode='YourApprovalStageCode'** *
+  *If in the previous tutorial you change the Approval Stage code, the condition should be ApprovalStageCode='YourApprovalStageCode' *
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/22.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/22.png)
 
