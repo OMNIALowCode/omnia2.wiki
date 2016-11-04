@@ -13,7 +13,7 @@ We do not deploy SendGrid automatically, follow [this tutorial](Configuring-Send
 
 ## Steps
 
-1. Access the [deployment page](http://www.numbersbelieve.com/deploy/) on the NumbersBelieve website.
+1. Access the [deployment page](http://www.numbersbelieve.com/deploy) on the NumbersBelieve website.
 
   This page describes what will happen throughout the deployment, such as the resources which will be created and points of interest the user should pay attention to.
 
