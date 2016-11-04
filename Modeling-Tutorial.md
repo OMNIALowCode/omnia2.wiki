@@ -95,7 +95,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/13.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/13.png)
 
-6. **Save** the changes to myComapny.
+6. **Save** the changes to myCompany.
  
 7. Go back to the application, and create an Employee, in **Configurations > Employee > Create**.
 
