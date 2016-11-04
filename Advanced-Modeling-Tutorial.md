@@ -35,7 +35,7 @@ It is necessary to have completed the steps in the [Modeling tutorial](Modeling-
 
   Note the **Import** button. First, fill in the Company you used, then click Import. After clicking it, a list will be shown to select the Commitments to fulfill. Select the records you want to fulfill and save the interaction.
 
-  If you create a new Goods Purchase Receipt afterwards and access the Import button again, you will see that the commitments you already fulfilled display as having been fulfilled.
+  If you create a new Goods Purchase Receipt afterwards and access the Import button again, the previously fulfilled commitments will not be showed.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/27.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/27.png)
 
