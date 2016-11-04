@@ -35,4 +35,6 @@ Users can see this through the notifications system. Whenever you place a comman
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notifications.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notifications.png)
 
-Any case of a notification display being red means something the user attempted to do failed. As such, this happening should lead the user to pause doing what they were doing, click the notifications button, and read the details of what caused the error, making any necessary corrections so that the command succeeds the next time it is submitted and processed.
+Any case of a notification display being red means something the user attempted to do failed. As such, this happening should lead the user to pause doing what they were doing, click the notifications button, and read the details of what caused the error. 
+
+The error message will guide users towards making any necessary corrections so that the command succeeds the next time it is submitted and processed.
