@@ -27,6 +27,8 @@ We do not deploy SendGrid automatically, follow [this tutorial](Configuring-Send
 
   * The **SendGrid** Email, User and Password are related to the platform's email configurations. See [this tutorial](Configuring-SendGrid) for help configuring.
 
+  _A limitation of the Azure Portal is that you cannot leave these fields empty. If you choose not to use SendGrid, you can fill these with any text._
+
   * The **Administration Email** is the email that is used to log onto the platform. The default email is master@mymis.biz. 
 
     If you submit a different email, the new administration user will be automatically created and have 'master' privileges over all the subscription - please ensure, in this case, you deactivate the old master user, or at least change their password. 
