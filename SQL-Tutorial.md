@@ -2,6 +2,8 @@
 
 This tutorial is designed to model a very simple interaction in the myMIS platform, and use the [myMIS Connector](https://github.com/numbersbelieve/myMIS.biz/wiki/Connector-Configuration) to register the documents created in that interaction into an external system (an SQL database).
 
+In this tutorial we will see how to Read and Write data from any on-premise system (the SQL Database is just an example). 
+
 ## Prerequisites 
 
 The system requirements are:
