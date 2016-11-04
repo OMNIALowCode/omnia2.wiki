@@ -33,13 +33,15 @@ _We would like to invite you to open the C# Scripts and see that this is simple 
 
 3. Before saving the entity, add the following attributes to it:
 
-    3.1. **ContractStart** and **ContractEnd**, of type **Date**
+    3.1. Add an attribute (option Add Attribute in the Attributes section) to this entity, with the Code and Name "ContractStart", of type **Date**
     
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/2.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Images/2.png)
+
+    3.2. **ContractEnd**, of type **Date**
     
-    3.2. **Address**, of type **Text**
+    3.3. **Address**, of type **Text**
         
-    3.3. **FinancialID**, of type **Text**
+    3.4. **FinancialID**, of type **Text**
 
 4. **Save** the **Customer** entity.
 
