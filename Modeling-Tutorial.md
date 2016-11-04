@@ -140,6 +140,8 @@ This tutorial also requires an understanding of the concepts driving the platfor
 17. **Save** the approval flow configuration.
 
 18. Go back to the application, and create a new Purchase Request (**Purchase Management > Purchase Request > Create**). Here, the button **Submit for Approval** will appear. Submit an interaction for approval.
+   
+ *If SendGrid was not correctly configured, the operation will result in a warning (yellow) notification. That means the email to notificate the approver can't be sended.*
 
 19. Access the **Manager Approve** option under the Purchase Request (Purchase Management > Purchase Request > ManagerApprove) and select the request you just submitted.
 <br/>Mark all lines as *Approved* and save.
