@@ -65,7 +65,7 @@ If you want to try one of the tutorials, these are the steps you should follow:
 
 3. Fill the tenant in with the information you need. It should have the Modeling Template as the template it's based on, and be of Demonstration type. We recommend to create the tenant with a new administrator user (different from the subscription manager).
 
-  _The administration user of the tenant will be created if they do not exist yet, but they must be edited if you want them to have modeling access to this new tenant._
+  _The administration user of the tenant will be created if they do not exist yet. In this case, they must be edited if you want them to have modeling access to this new tenant._
 
 4. Through the menu, access **Users > List**.
 
