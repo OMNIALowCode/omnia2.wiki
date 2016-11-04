@@ -28,10 +28,14 @@ These REA framework concepts are joined by some additional concepts brought by t
 
   * **Process:** allows you to group several interactions into business processes. This way, it is possible to create a logical organization of interactions of similar nature. 
 
-##Notifications and asynchronous commands
-The platform handles communication through an asynchronous system, where changes made or documents submitted are first placed into a queue of **commands**, and then a separate component of the platform processes those commands.
+##Notifications and asynchronous requests
+The platform handles communication through an asynchronous system, where changes made or documents submitted are first placed into a queue of **requests**, and then a separate component of the platform processes those requests.
 
-Users can see this through the notifications system. Whenever you place a command, it is shown as a **blue** notification. While the command is in the **Created** or **Processing** status, it will be shown in this color. After the command is processed, if successful, it will display as **green**, and if unsuccessful, as **red**.
+Users can see this through the notifications system, that represents the status of each submitted request through different colors.
+ * __Blue__: The platform is __Processing__ the request
+ * __Green__: The request was been processed successfuly
+ * __Red__: An error has occurred in the processing and the execution was aborted
+ * __Yellow__: The request was been processed, but not completely (e.g.: the entity was saved, but failed to send some email notification).
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notifications.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notifications.png)
 
