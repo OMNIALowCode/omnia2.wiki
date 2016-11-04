@@ -12,6 +12,13 @@ You will also need an installation of the myMIS Connector. The installation and 
 
 _If you are performing this tutorial on top of a tenant that was already used to execute a previous tutorial, when there is an instruction to create an Entity and then perform further operations on that entity, if you already created one with the given name, you can reuse the one that already exists._
 
+
+Download the C# Scripts files that can be found in this tutorial's folder:
+
+1. [Customer HTML](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/XMLTutorial/Scripts/CustomerHTML_V2.cs) that will be used to create the HTML file in the on-premise system.
+
+_We would like to invite you to open the C# Scripts and see that this is simple C#, that you can adjust to meet your needs. If you want to know more about myMIS Scripting Extensibility and how you can use Visual Studio to script development, please take a look at **External system integration scripts** chapter from the [Modeling Manual](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Manuals/Modeling Manual.pdf)._
+
 ## Exporting an entity to HTML
 
 1. Start by accessing the **Modeler**.
