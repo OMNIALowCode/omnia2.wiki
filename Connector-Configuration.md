@@ -30,11 +30,13 @@ This is useful if you want to use your own DLLs, for example, to encapsulate the
 <br/><br/>
 In order to do that, you need to add the Path where the DLLs are placed to **MyMis.Connector.Service.exe.config** file, like the example bellow.
 
-    <mymisConnectors communicationServerEndpoint="https://wsmymisabc123.azurewebsites.net/api" pluginDirectory="Plugins\">
-        <Endpoint code="SKDHFN34HFKWJHFJK34FH3J4">
-            <Plugin code="Script" options="PATH=C:\Dev\MyDLLs" />
-        </Endpoint>
-    </mymisConnectors>
+    <Configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+        <Server Endpoint="https://wsmymisabc123.azurewebsites.net/api" />
+        <Connector Code="SKDHFN34HFKWJHFJK34FH3J4" />
+        <References>
+            <Reference Path="C:\PathToMyDlls\" />
+        </References>
+    </Configuration>
 
 ## Run the connector
 There are two ways of executing the connector: 
