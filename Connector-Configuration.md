@@ -35,6 +35,7 @@ In order to do that, you need to add the Path where the DLLs are placed to **Con
         <Connector Code="SKDHFN34HFKWJHFJK34FH3J4" />
         <References>
             <Reference Path="C:\PathToMyDlls\" />
+            <Reference Path="C:\Dev\AnotherPath\" />
         </References>
     </Configuration>
 
