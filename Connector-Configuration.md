@@ -28,7 +28,7 @@ After installing, you may need to edit the configuration file of the connector.
 <br/><br/> 
 This is useful if you want to use your own DLLs, for example, to encapsulate the logic to communicate to another system or do some complex calculations.
 <br/><br/>
-In order to do that, you need to add the Path where the DLLs are placed to **MyMis.Connector.Service.exe.config** file, like the example bellow.
+In order to do that, you need to add the Path where the DLLs are placed to **Configurations.xml** file, like the example bellow.
 
     <Configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
         <Server Endpoint="https://wsmymisabc123.azurewebsites.net/api" />
