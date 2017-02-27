@@ -41,7 +41,7 @@ It is necessary to have completed the steps in the [Modeling tutorial](Modeling-
 
 ## Customizing lists 
 
-1. Go back to the modeler and through the top navigation menu access **Processes and Interactions**. Using the context menu to **PurchaseRequest** interaction, select the **Configure Views** option.
+1. Go back to the modeler and through the top navigation menu access **Processes and Interactions**. Using the context menu to **PurchaseRequest** interaction, select the **Configure Lists** option.
 
 2. Add a new list, named **Pending Purchase Requests**, with the following settings:
 
