@@ -156,7 +156,7 @@ Now that we have a connection to the SQL Database ready, we can test the connect
  
     *If the connection to the database fails (for example, you did not connect the connector yet), you will see a Warning (yellow) notification (at the navigation bar), informing you that the default view for this external entity was not created.* 
 
-    *Even after correcting the problem that caused the connection failure, creation of the list is necessary, otherwise the application will not reflect all the data in the SELECT. To create this view, access the Configure Views option on the external entity, and add the Code, Name and BeginDate fields to the list you create. It should end up looking like the (default) list below.*
+    *Even after correcting the problem that caused the connection failure, creation of the list is necessary, otherwise the application will not reflect all the data in the SELECT. To create this view, access the Configure Lists option on the external entity, and add the Code, Name and BeginDate fields to the list you create. It should end up looking like the (default) list below.*
 
     [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/6.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/6.png)
 
