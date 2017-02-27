@@ -43,6 +43,10 @@ Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchas
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/PrimaveraTutorial/Images/2.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/PrimaveraTutorial/Images/2.png)
 
+    _If the connection to the database fails (for example, you did not connect the connector yet), you will see a Warning (yellow) notification (at the navigation bar), informing you that the default view for this external entity was not created._
+
+    _Even after correcting the problem that caused the connection failure, creation of the list is necessary, otherwise the application will not reflect all the data in the SELECT. To create this view, access the Configure Lists option on the external entity, and add the Artigo and Descricao fields to the list you create._
+
 5. Test the connector by accessing the external entity you just created and verifying if the list of articles shows up.
 
 6. Access the modeler again. Now we are going to write to the ERP instead of just reading. Access **Scripting** in the menu, and create an Extensibility Script named **PurchaseOrder** with the following configuration:
