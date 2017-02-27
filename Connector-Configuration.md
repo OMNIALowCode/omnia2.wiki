@@ -19,7 +19,7 @@ There, give a name to it, and save it.
 
 4. Begin installing from the .msi file you downloaded. If SmartScreen warns you, allow the installation by clicking More info, and then Allow anyway.
 
-5. In the installer, locate the path to the downloaded license.lic file, as well as the code you copied, and input the URL of the subscription's api (e.g. https://wsmymisabc123.azurewebsites.net/api)
+5. In the installer, locate the path to the downloaded license.lic file, as well as the code you copied, and input the URL of the subscription's api (e.g. https://wsmymisabc123.azurewebsites.net/api/)
 
 6. The connector is instaled in **C:\Program Files (x86)\MyMIS** and the service is **stopped** and with **Manual** startup type by default
 
@@ -46,6 +46,6 @@ There are two ways of executing the connector:
 
 - via the Windows service automatically installed. 
 
-The first case is ideal for development, but for production applications the service is a better option. <br/>Logs in the Comand Line mode are seen directly in the console, and in the service they go to the Event Viewer.
+The first case is ideal for development, but for production applications the service is a better option. <br/>Logs in the Command Line mode are seen directly in the console, and in the service they go to the Event Viewer.
 
   [![](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/DeploymentTutorial/3.png)](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/DeploymentTutorial/3.png)
