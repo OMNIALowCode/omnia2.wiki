@@ -39,10 +39,10 @@ Users can see this through the notifications system, that represents the status 
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notifications.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notifications.png)
 
-To see more details about a notification, just open the notifications zone (allows user to see the last submitted requests) and click in one of the notifications. Another option is to see a list of all submitted requests, accessing the option _View all operations_.
+To see more details about a notification, just open the notifications zone (allows user to see the last submitted requests) and click one of the notifications. Another option is to see a list of all submitted requests, accessing the option _View all operations_.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notification_zone.PNG)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notification_zone.PNG)
 
-After clicking in one of them, will be shown the details of the request processing.
+After clicking one of them, the details of the request selected will be shown.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notification_detail.PNG)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notification_detail.PNG)
