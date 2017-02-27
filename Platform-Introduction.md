@@ -32,15 +32,14 @@ These REA framework concepts are joined by some additional concepts brought by t
 The platform handles communication through an asynchronous system, where changes made or documents submitted are first placed into a queue of **requests**, and then a separate component of the platform processes those requests.
 
 Users can see this through the notifications system, that represents the status of each submitted request through different colors:
- * __Blue__: The platform is __processing__ the request
- * __Green__: The request was been processed __successfuly__
- * __Yellow__: The request was been __processed, but not completely__ (e.g.: the entity was saved, but failed to send some email notification)
- * __Red__: An __error__ has occurred in the processing and the execution was aborted
-
+ * __Blue__: The platform is __processing__ the request;
+ * __Green__: The request was processed __successfully__;
+ * __Yellow__: The request was __processed, but not completely successfully__ (e.g.: the entity was saved, but failed to send some email notification);
+ * __Red__: An __error__ has occurred in the processing and the execution was aborted.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notifications.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notifications.png)
 
-To see more details about a notification, just open the notifications zone (allows to see the last submitted requests) and click in one of the notifications. Another option is to see a list of all submitted requests, accessing the option _View all operations_.
+To see more details about a notification, just open the notifications zone (allows user to see the last submitted requests) and click in one of the notifications. Another option is to see a list of all submitted requests, accessing the option _View all operations_.
 
   [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notification_zone.PNG)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notification_zone.PNG)
 
