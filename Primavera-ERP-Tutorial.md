@@ -67,7 +67,7 @@ Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchas
 
    * **Files:**
    
-    Upload the [PurchaseOrder.cs](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/PrimaveraTutorial/Scripts/PurchaseOrder_V2.cs) file, set to Remote execution.
+    Upload the [PurchaseOrder.cs](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/PrimaveraTutorial/Scripts/PurchaseOrder_V2.cs) file, set to **On-premise** execution.
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/PrimaveraTutorial/Images/3.png)](https://github.com/numbersbelieve/omnia/raw/master/media/PrimaveraTutorial/Images/3.png)
 
