@@ -49,7 +49,9 @@ Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchas
 
 5. Test the connector by accessing the external entity you just created and verifying if the list of articles shows up.
 
-6. Access the modeler again. Now we are going to write to the ERP instead of just reading. Access **Scripting** in the menu, and create an Extensibility Script named **PurchaseOrder** with the following configuration:
+6. Access the modeler again. Now we are going to write to the ERP instead of just reading. Access the interaction list, via Menu -> Process and Interactions, and open the context menu for the PurchaseRequest interaction. 
+
+7. Access **Configure Scripts** in the menu, and create an Extensibility Script named **PurchaseOrder** with the following configuration:
 
   * **External System:**
 
@@ -69,7 +71,7 @@ Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchas
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/PrimaveraTutorial/Images/3.png)](https://github.com/numbersbelieve/omnia/raw/master/media/PrimaveraTutorial/Images/3.png)
 
-7. Access the application, and create and approve a new **PurchaseOrder** document, using an **Item** resource that has the same code as an ERP article, and a **Supplier** that has the same code as an ERP supplier. Verify in the ERP that the document is integrated successfully.
+8. Access the application, and create and approve a new **PurchaseOrder** document, using an **Item** resource that has the same code as an ERP article, and a **Supplier** that has the same code as an ERP supplier. Verify in the ERP that the document is integrated successfully.
 
 ## Next Steps
 You can continue the tutorials by performing [the SQL tutorial](SQL-Tutorial). 
