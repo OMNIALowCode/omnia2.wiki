@@ -6,7 +6,7 @@
 
 4. When the deployment is complete, access the created resource. Make a note of the password you submitted in step 3, and the username that is displayed when you access **Keys** on the Azure portal.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/DeploymentTutorial/10.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/DeploymentTutorial/10.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/DeploymentTutorial/10.png)](https://github.com/numbersbelieve/omnia/raw/master/media/DeploymentTutorial/10.png)
 
 5. If you are performing your deployment, insert the displayed username into the **Sendgrid Username** parameter, and the password you designated into the **Sendgrid Password** parameter. The **Sendgrid Email** parameter can be defined by you - we suggest an email such as noreply@companyname.tld.
 

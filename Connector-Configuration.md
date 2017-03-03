@@ -11,11 +11,11 @@ myMIS Connector runs as Windows service. The system requirements are:
 2. In a tenant of the platform, create a connector by accessing **Administration > Connectors > Create**. 
 There, give a name to it, and save it.
 
-  [![](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/DeploymentTutorial/1.png)](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/DeploymentTutorial/1.png)
+  [![](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/DeploymentTutorial/1.png)](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/DeploymentTutorial/1.png)
 
 3. Access the connectors' list and download the license file (License.lic, see red highlight in image), and copy the code.
 
-  [![](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/DeploymentTutorial/2.png)](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/DeploymentTutorial//2.png)
+  [![](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/DeploymentTutorial/2.png)](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/DeploymentTutorial//2.png)
 
 4. Begin installing from the .msi file you downloaded. If SmartScreen warns you, allow the installation by clicking More info, and then Allow anyway.
 
@@ -48,4 +48,4 @@ There are two ways of executing the connector:
 
 The first case is ideal for development, but for production applications the service is a better option. <br/>Logs in the Command Line mode are seen directly in the console, and in the service they go to the Event Viewer.
 
-  [![](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/DeploymentTutorial/3.png)](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/DeploymentTutorial/3.png)
+  [![](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/DeploymentTutorial/3.png)](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/DeploymentTutorial/3.png)

@@ -4,7 +4,7 @@ After you complete the first tutorial's steps, and create a basic purchases mana
 
 ## Prerequisites
 
-This tutorial assumes that you have created a tenant based on the myMIS **Modeling Template**, and are using a user with modeling privileges (preferably not the subscription's master account) to access this tenant. See [this page](Creating-A-Tenant) to assist in tenant creation.
+This tutorial assumes that you have created a tenant based on the OMNIA **Modeling Template**, and are using a user with modeling privileges (preferably not the subscription's master account) to access this tenant. See [this page](Creating-A-Tenant) to assist in tenant creation.
 
 This tutorial also requires an understanding of the concepts driving the platform, which are described in [this page](Platform-Introduction).
 
@@ -17,19 +17,19 @@ It is necessary to have completed the steps in the [Modeling tutorial](Modeling-
 2. Under the **Details** section, use the option **Add new** to create an **Event** with code **ItemReceipt** and name **Item Receipt**.
 <br/>It should be of **Increment** kind, between the **provider Supplier** and the **receiver myCompany**, transactioning the **resource Item**.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/19.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/19.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/19.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/19.png)
 
 3. **Save** the Interaction.
 
 4. Through the top navigation menu access **Processes and Interactions**. Using the context menu to **GoodsPurchaseReceipt** interaction, select the **Configure Fulfillments** option.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/20.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/20.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/20.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/20.png)
 
   Select the commitment **GoodsPurchaseRequest** as the one you want to fulfill and click in **Add Fulfillment** option. The configurations will be filled in by default. 
 
   Save the changes.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/21.PNG)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/21.PNG)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/21.PNG)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/21.PNG)
 
 5. Go back to the application. Access the **Purchase Management > Goods Purchase Receipt > Create** option and submit a new **Goods Purchase Receipt** interaction. 
 
@@ -37,7 +37,7 @@ It is necessary to have completed the steps in the [Modeling tutorial](Modeling-
 
   If you create a new Goods Purchase Receipt afterwards and access the Import button again, the previously fulfilled commitments will not be showed.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/27.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/27.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/27.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/27.png)
 
 ## Customizing lists 
 
@@ -54,11 +54,11 @@ It is necessary to have completed the steps in the [Modeling tutorial](Modeling-
 
    _If in the previous tutorial you typed an Approval Stage code different from the suggested one, the condition should be ApprovalStageCode='YourApprovalStageCode'_
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/22.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/22.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/22.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/22.png)
 
    2.4. Access the tab **Operations**, and make all operations unavailable except for Approve.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/24.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/24.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/24.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/24.png)
 
    2.5. **Save** the list.
 
@@ -68,7 +68,7 @@ It is necessary to have completed the steps in the [Modeling tutorial](Modeling-
 
 5. Add a **List** type element to the dashboard, identifying the list you just created, and setting it to size 12, row 1 and column 1.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/23.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/23.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/23.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/23.png)
 
 6. Save the dashboard
 

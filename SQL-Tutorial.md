@@ -1,6 +1,6 @@
 ## Introduction
 
-This tutorial is designed to model a very simple interaction in the myMIS platform, and use the [myMIS Connector](https://github.com/numbersbelieve/myMIS.biz/wiki/Connector-Configuration) to register the documents created in that interaction into an external system (an SQL database).
+This tutorial is designed to model a very simple interaction in the OMNIA platform, and use the [OMNIA Connector](https://github.com/numbersbelieve/omnia/wiki/Connector-Configuration) to register the documents created in that interaction into an external system (an SQL database).
 
 In this tutorial we will see how to Read and Write data from any on-premise system (the SQL Database is just an example). 
 
@@ -14,17 +14,17 @@ The system requirements are:
 
 Prepare your database by executing both _.sql_ files found in this tutorial's folder:
 
-1. [TutorialDatabase.sql](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/SQLTutorial/Scripts/TutorialDatabase.sql)
-2. [TutorialDatabase - Sample Data.sql](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/SQLTutorial/Scripts/TutorialDatabase%20-%20Sample%20Data.sql)
+1. [TutorialDatabase.sql](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/SQLTutorial/Scripts/TutorialDatabase.sql)
+2. [TutorialDatabase - Sample Data.sql](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/SQLTutorial/Scripts/TutorialDatabase%20-%20Sample%20Data.sql)
 
 _If you are performing this tutorial on top of a tenant that was already used to execute a previous tutorial, when there is an instruction to create an Entity and then perform further operations on that entity, if you already created one with the given name, you can reuse the one that already exists._
 
 Download the C# Scripts files that can be found in this tutorial's folder:
 
-1. [SQL Remote Query](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/SQLTutorial/Scripts/SqlRemoteQuery_V2.cs) that will be used to Read data from a SQL Database.
-2. [SQL Integrate Task](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/SQLTutorial/Scripts/SqlIntegrateTask_V2.cs) that will be used to Write data in a SQL Database.
+1. [SQL Remote Query](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/SQLTutorial/Scripts/SqlRemoteQuery_V2.cs) that will be used to Read data from a SQL Database.
+2. [SQL Integrate Task](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/SQLTutorial/Scripts/SqlIntegrateTask_V2.cs) that will be used to Write data in a SQL Database.
 
-_We would like to invite you to open the C# Scripts and see that this is simple C#, that you can adjust to meet your needs. If you want to know more about myMIS Scripting Extensibility and how you can use Visual Studio to script development, please take a look at **External system integration scripts** chapter from the [Modeling Manual](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Manuals/Modeling Manual.pdf)._
+_We would like to invite you to open the C# Scripts and see that this is simple C#, that you can adjust to meet your needs. If you want to know more about OMNIA Scripting Extensibility and how you can use Visual Studio to script development, please take a look at **External system integration scripts** chapter from the [Modeling Manual](https://github.com/numbersbelieve/omnia/raw/master/media/Manuals/Modeling Manual.pdf)._
 
 ## Modeling Entities
 
@@ -36,7 +36,7 @@ _We would like to invite you to open the C# Scripts and see that this is simple 
 
 2. Through the top navigation menu, access **Entities > Agents**. Create an **Agent** Type (**Add new** button), and set its Code and Name to **"Employee"**. Click the **Save** button.
 
-    [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/15.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/15.png)
+    [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/15.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/15.png)
 
 3. Access **Entities > Resources**. Create a Resource (**Add new** button), and set its Code and Name to **"Hours"**. Click the **Save** button.
 
@@ -44,21 +44,21 @@ _We would like to invite you to open the C# Scripts and see that this is simple 
 
 5. When the process is created, create an interaction under the process you just created using the option **Add Interaction**.
 
-    [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/22.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/22.png)
+    [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/22.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/22.png)
 
 6. Set the Code and Name of the Interaction to **"Task"**. 
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/16.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/16.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/16.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/16.png)
   
 7. Add an attribute (*option Add Attribute* in the Attributes section) to this interaction, with the Code and Name **"Description"**, of **Text** type.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/17.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/17.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/17.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/17.png)
 
 8. Confirm the changes to the attribute using the **Accept** button.
   
 9. Add an attribute, with code and name equal to **"Completed"**, of **True/False** (boolean) type.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/1.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/1.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/1.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/1.png)
 
 10. Confirm the changes to the attribute using the **Accept** button.
 
@@ -72,15 +72,15 @@ _We would like to invite you to open the C# Scripts and see that this is simple 
 
 3. Edit the **"SystemVersion"** attribute.
 
-    [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/23.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/23.png)
+    [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/23.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/23.png)
 
 4. In the **Behaviour** Tab, set the Default Value to *1*.
 
-    [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/2.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/2.png)
+    [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/2.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/2.png)
 
 5. Hide the **"SystemVersion"** attribute unchecking the **Visible** flag in the **Interface** tab.
   
-    [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/18.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/18.png)
+    [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/18.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/18.png)
 
 6. Confirm the changes to the attribute using the **Accept** button.
 
@@ -92,7 +92,7 @@ _We would like to invite you to open the C# Scripts and see that this is simple 
 
 10. Add an attribute to this system, with code and name equal to **"SqlServer"**, of **Text** type.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/3.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/3.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/3.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/3.png)
 
 11. Confirm the changes to the attribute using the **Accept** button.
 
@@ -104,11 +104,11 @@ _We would like to invite you to open the C# Scripts and see that this is simple 
 
 2. Create a Company, in **Configurations > myCompany > Create**.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/19.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/19.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/19.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/19.png)
 
 3. Set the **Code** and **Name** to **"myCompany"**
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/20.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/20.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/20.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/20.png)
 
 4. Click the **Save** button.
 
@@ -116,9 +116,9 @@ _We would like to invite you to open the C# Scripts and see that this is simple 
 
 6. Set a name to your connector (for example: *SqlTutorialConnector*) 
 
-7. Configure your myMIS Connector to use its endpoint and license file.
+7. Configure your OMNIA Connector to use its endpoint and license file.
     
-    *You can find more information about configuring the connector at [this tutorial](https://github.com/numbersbelieve/myMIS.biz/wiki/Connector-Configuration).*
+    *You can find more information about configuring the connector at [this tutorial](https://github.com/numbersbelieve/omnia/wiki/Connector-Configuration).*
 
 8. Ensure your SQL Database has a user with read and write privileges, for the platform to use.
 
@@ -126,7 +126,7 @@ _We would like to invite you to open the C# Scripts and see that this is simple 
 
   *The default Username and Password fields identify the user you want to login with, and the SqlDb and SqlServer represent the C# SQLConnection InitialCatalog and DataSource attributes, respectively.*
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/4.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/4.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/4.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/4.png)
 
 ## Reading data from the SQL Server
 
@@ -148,9 +148,9 @@ Now that we have a connection to the SQL Database ready, we can test the connect
         
 5. Identify the **Query Key Parameter** with: **Code**
 
-6. In the **Script file**, upload the *[SQLRemoteQuery_V2.cs](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/SQLTutorial/Scripts/SqlRemoteQuery_V2.cs)* file found in this tutorial's folder.
+6. In the **Script file**, upload the *[SQLRemoteQuery_V2.cs](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/SQLTutorial/Scripts/SqlRemoteQuery_V2.cs)* file found in this tutorial's folder.
 
-    [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/5.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/5.png)
+    [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/5.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/5.png)
 
 7. Save the External Entity.
  
@@ -158,19 +158,19 @@ Now that we have a connection to the SQL Database ready, we can test the connect
 
     *Even after correcting the problem that caused the connection failure, creation of the list is necessary, otherwise the application will not reflect all the data in the SELECT. To create this view, access the Configure Lists option on the external entity, and add the Code, Name and BeginDate fields to the list you create. It should end up looking like the (default) list below.*
 
-    [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/6.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/6.png)
+    [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/6.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/6.png)
 
 8. In order to test the Sql Query and the Connection, go back to the Application and access the list of the ExternalProject, through **Configurations > External Project > List**. 
 
 9. Verify the projects that show up are those you created in the initial setup.
 
-    [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/7.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/7.png)
+    [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/7.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/7.png)
 
 10. Now, we will add a Project field to the interaction, that references the external entity we created in the last step. Go back to the modeler, and click **Processes and Interactions** in the menu. Edit the **Task** interaction.
 
 11. Add an attribute (option Add Attribute in the Attributes section) to this interaction, with the Code and Name **"Project"**, of **Other Entity** type. It should refer the kind **External Entity** and type **ExternalProject**.
   
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/25.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/25.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/25.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/25.png)
 
 12. **Save** the Task interaction. 
 
@@ -190,9 +190,9 @@ Now, we are going to add the script that integrates the Task in the SQL database
 
 4. Set the **Moment** to **"After"**.
 
-5. Add the [*SQLIntegrateTask_V2.cs*](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/SQLTutorial/Scripts/SqlIntegrateTask_V2.cs) file as its only script file, with the Execution type **Remote**.
+5. Add the [*SQLIntegrateTask_V2.cs*](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/SQLTutorial/Scripts/SqlIntegrateTask_V2.cs) file as its only script file, with the Execution type **Remote**.
 
-    [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/11.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/11.png)
+    [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/11.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/11.png)
 
 6. **Save** the script. 
 
@@ -216,8 +216,8 @@ Now, we are going to add the script that integrates the Task in the SQL database
 
 14. Identitfy the **Query Key Parameter** with: **ID**.
  
-15. In the **Script file**, upload the  *[SQLRemoteQuery_V2.cs](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/SQLTutorial/Scripts/SqlRemoteQuery_V2.cs)* file found in this tutorial's folder.
-    [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/5.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/SQLTutorial/Images/5.png)
+15. In the **Script file**, upload the  *[SQLRemoteQuery_V2.cs](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/SQLTutorial/Scripts/SqlRemoteQuery_V2.cs)* file found in this tutorial's folder.
+    [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/5.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/5.png)
 
 16. Save the External Entity.
 

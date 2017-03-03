@@ -4,7 +4,7 @@ This tutorial is designed to build an application to perform order management fo
 
 ## Prerequisites
 
-This tutorial assumes that you have created a tenant based on the myMIS **Modeling Template**, and are using a user with modeling privileges (preferably not the subscription's master account) to access this tenant. See [this page](Creating-A-Tenant) to assist in tenant creation.
+This tutorial assumes that you have created a tenant based on the OMNIA **Modeling Template**, and are using a user with modeling privileges (preferably not the subscription's master account) to access this tenant. See [this page](Creating-A-Tenant) to assist in tenant creation.
 
 Furthermore, the platform's new installations come with a demonstration template that contains a completed version of this tutorial. Follow [the tenant creation](Creating-A-Tenant) documentation to create a new tenant based off the template **ModelingTutorial_Completed** in order to see this.
 
@@ -20,18 +20,18 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
 2. Follow the prompts to create an **Agent** with Code and Name **Supplier**, and a **Resource** with Code and Name **Item**, using the option **Create now** to *Agents* and *Resources*. You do not need to customize them for now.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/1.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/1.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/1.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/1.png)
 
 3. Through the top navigation menu, access **Processes and Interactions**, click the **Add new Process** button and create a process with the code **"PurchasesManagement"** and the name **"Purchases Management"**. 
   
 4. When the process is created, using the option **Add Interaction** create an interaction under it, with the code **PurchaseRequest** and name **Purchase Request**.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/3.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/3.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/3.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/3.png)
 
 5.  Under the **Details** section, use the option **Add new** to create a **Commitment**, with code **GoodsPurchaseRequest** and name **Goods Purchase Request**. 
 <br/>  It should be of **Increment** kind, representing a transaction of the **resource Item** between the **provider Supplier** and the **receiver myCompany**.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/4.PNG)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/4.PNG)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/4.PNG)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/4.PNG)
 
 6. **Save** the interaction.
 
@@ -39,15 +39,15 @@ This tutorial also requires an understanding of the concepts driving the platfor
   
 8. Create a **myCompany**, in **Configurations > myCompany > Create**.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/5.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/5.png) 
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/5.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/5.png) 
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/6.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/6.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/6.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/6.png)
 
 9. Follow the same process to also create an **Item** (Configurations > Item) and a **Supplier** (Configurations > Supplier).
 
 10. After creating the company, the **Purchase Management** section will show up in the menu. Access the **Purchase Management > Purchase Request > Create** option. Verify that the entities you just created are possible to select in the relevant fields (click to expand).
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/7.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/7.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/7.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/7.png)
 
 ## Improving usability
 
@@ -55,7 +55,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
 2. Add a new attribute (*option Add Attribute* in the Attributes section) to this interaction, with the Code and Name **Supplier**. This attribute should be of type **Other Entity**, with the entity kind being **Agent** and type being **Supplier**.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/8.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/8.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/8.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/8.png)
 
 3. In the side navigation, select **GoodsPurchaseRequest**. In the **Attributes** section find the attribute **ProviderAgent** and edit it:
 
@@ -63,19 +63,19 @@ This tutorial also requires an understanding of the concepts driving the platfor
       * Just type in *=[Document.Supplier]*
       * Use the field selector, by clicking in the **Add Attribute** button and navigate to the field (*PurchaseRequest > Supplier*)
  
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/9.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/9.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/9.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/9.png)
 
   * In the **Interface** tab, make it **not visible**.
   
 4. Set the **ReceiverAgent** field also to be **not visible**.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/10.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/10.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/10.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/10.png)
 
 5. **Save** the changes to the interaction.
   
 6. Go back to the application and verify that it looks much more readable _(click to expand)_.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/11.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/11.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/11.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/11.png)
 
 ## Adding an approval flow
 
@@ -85,7 +85,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
   _This will allow a user's account on the platform to be automatically mapped to an instance of this entity._
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/12.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/12.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/12.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/12.png)
 
 3. **Save** the Employee entity.
 
@@ -93,7 +93,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
 5. Add a new attribute to it, of type **Other Entity** and representing an **Employee** agent. Set the attribute's Code and Name to **Manager**.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/13.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/13.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/13.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/13.png)
 
 6. **Save** the changes to myCompany.
  
@@ -101,15 +101,15 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
 8. Edit the company you are using (Configurations > myCompany > List), and make its **Manager** the Employee you just created.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/17.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/17.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/17.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/17.png)
 
 9. Access **Administration > Security Configurations > Users > List**, and edit your current user to be associated with the Employee (If you are using the platform's administrator account, you will need to create a new user for this step).
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/14.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/14.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/14.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/14.png)
 
 10. Go back to the modeler and through the top navigation menu access **Processes and Interactions**. Using the context menu to **PurchaseRequest** interaction, select the **Configure Approval Stages** option. 
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/15.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/15.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/15.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/15.png)
 
   We are going to add a flow of approvals consisting of three distinct approval stages.
 
@@ -132,7 +132,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
   * Set its Next Stage When Approved to **Completed**.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/16.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/16.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/16.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/16.png)
 
 16. Configure the "Completed" approval stage:
   * Set it as an **End Stage**.
@@ -146,7 +146,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
 19. Access the **Manager Approve** option under the Purchase Request (Purchase Management > Purchase Request > ManagerApprove) and select the request you just submitted.
 <br/>Mark all lines as *Approved* and save.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/18.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/ModelingTutorial/Images/18.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/18.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/18.png)
 
 ## Next Steps
 You can continue this tutorial into the advanced modeling elements, through [the Advanced Modeling tutorial](Advanced-Modeling-Tutorial), or follow to the next one, [the SQL tutorial](SQL-Tutorial). 

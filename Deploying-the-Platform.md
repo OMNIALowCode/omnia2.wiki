@@ -1,6 +1,6 @@
 ## Introduction
 
-If you would like to try out the **myMIS Platform**, we have developed an **Azure Resource Manager** template that allows you to deploy to your own Azure subscription a version of our platform for you to use.
+If you would like to try out the **OMNIA Platform**, we have developed an **Azure Resource Manager** template that allows you to deploy to your own Azure subscription a version of our platform for you to use.
 
 ## Prerequisites
 A **Microsoft Azure** subscription.
@@ -41,17 +41,17 @@ We do not deploy SendGrid automatically, follow [this tutorial](Configuring-Send
 
 5. In five to ten minutes, the deployment will finish. You can follow its progress through accessing the Resource Group and clicking the "Last Deployment" option, or through the notification feature on the Azure Portal.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/DeploymentTutorial/4.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/DeploymentTutorial/4.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/DeploymentTutorial/4.png)](https://github.com/numbersbelieve/omnia/raw/master/media/DeploymentTutorial/4.png)
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/DeploymentTutorial/6.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/DeploymentTutorial/6.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/DeploymentTutorial/6.png)](https://github.com/numbersbelieve/omnia/raw/master/media/DeploymentTutorial/6.png)
 
 6. When the deployment finishes, the progress may not be updated automatically. To verify it is done, even if the notification does not yet say "deployment was successful", the Operation Details when you click through to the deployment will show all the steps as completed, with a green checkmark.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/DeploymentTutorial/8.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/DeploymentTutorial/8.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/DeploymentTutorial/8.png)](https://github.com/numbersbelieve/omnia/raw/master/media/DeploymentTutorial/8.png)
  
 7. Now, you can access the deployed website. Select the resource group and verify that it informs you the deployment was successful. Open the website (it is named wsmymis followed by a random string). Click the Browse button to open it, and you should be ready to start using the platform!
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/DeploymentTutorial/9.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/DeploymentTutorial/9.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/DeploymentTutorial/9.png)](https://github.com/numbersbelieve/omnia/raw/master/media/DeploymentTutorial/9.png)
   
 ## Next Steps
 Begin by [creating a tenant](Creating-A-Tenant). After you complete that process, you can start modeling. We recommend you begin with [the modeling tutorial](Modeling-Tutorial).

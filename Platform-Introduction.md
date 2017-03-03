@@ -1,4 +1,4 @@
-##What is the myMIS platform?
+##What is the OMNIA platform?
 The platform consists of a cloud-hosted application whose purpose is to allow anyone to model business-oriented computer applications without the need to write code.
 
 It allows you to quickly create prototypes of solutions to solve several problems, as well as an agile delivery of different versions of a solution to address the changes in requirements that may arise during the project development.
@@ -37,12 +37,12 @@ Users can see this through the notifications system, that represents the status 
  * __Yellow__: The request was __processed, but not completely successfully__ (e.g.: the entity was saved, but failed to send some email notification);
  * __Red__: An __error__ has occurred in the processing and the execution was aborted.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notifications.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notifications.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/Documentation/Images/notifications.png)](https://github.com/numbersbelieve/omnia/raw/master/media/Documentation/Images/notifications.png)
 
 To see more details about a notification, just open the notifications zone (allows user to see the last submitted requests) and click one of the notifications. Another option is to see a list of all submitted requests, accessing the option _View all operations_.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notification_zone.PNG)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notification_zone.PNG)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/Documentation/Images/notification_zone.PNG)](https://github.com/numbersbelieve/omnia/raw/master/media/Documentation/Images/notification_zone.PNG)
 
 After clicking one of them, the details of the request selected will be shown.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notification_detail.PNG)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/Documentation/Images/notification_detail.PNG)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/Documentation/Images/notification_detail.PNG)](https://github.com/numbersbelieve/omnia/raw/master/media/Documentation/Images/notification_detail.PNG)

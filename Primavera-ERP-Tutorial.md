@@ -4,11 +4,11 @@ This tutorial is designed to build an application to perform order management fo
 
 ## Prerequisites
 
-This tutorial assumes that you have created a tenant based on the myMIS **Modeling Template**, and are using a user with modeling privileges (preferably not the subscription's master account) to access this tenant. See [this page](Creating-A-Tenant) to assist in tenant creation.
+This tutorial assumes that you have created a tenant based on the OMNIA **Modeling Template**, and are using a user with modeling privileges (preferably not the subscription's master account) to access this tenant. See [this page](Creating-A-Tenant) to assist in tenant creation.
 
 This tutorial also requires an understanding of the concepts driving the platform, which are described in [this page](Platform-Introduction).
 
-You will also need an installation of the myMIS Connector. The installation and configuration process is described in [this tutorial](Connector-Configuration).
+You will also need an installation of the OMNIA Connector. The installation and configuration process is described in [this tutorial](Connector-Configuration).
 
 It assumes you have access to a template which includes the configurations for the Primavera ERP. If you do not have access to one, but you have an installation of the ERP, please contact us.
 
@@ -16,13 +16,13 @@ It assumes you have access to a template which includes the configurations for t
 
 Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchase Management application from that tutorial is complete, here we will add integration into an external system to its orders:
 
-1. Access the application. Create a connector, in **Administration > Connectors**, and configure your myMIS Connector to use its endpoint and license file.
+1. Access the application. Create a connector, in **Administration > Connectors**, and configure your OMNIA Connector to use its endpoint and license file.
 
   _For help with configuring the connector, see [this tutorial](Connector-Configuration)._
 
 2. Access **Configurations > Primavera > Create** and configure a **Primavera** external entity to access your ERP using this connector.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/PrimaveraTutorial/Images/1.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/PrimaveraTutorial/Images/1.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/PrimaveraTutorial/Images/1.png)](https://github.com/numbersbelieve/omnia/raw/master/media/PrimaveraTutorial/Images/1.png)
 
 3. Create at least one **Item** and **Supplier** whose codes in the platform match to codes that exist in the Primavera ERP system.
 
@@ -39,9 +39,9 @@ Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchas
 
   * **Script:**
 
-     Upload the [RemoteQuery.cs](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/PrimaveraTutorial/Scripts/RemoteQuery_V2.cs) file.
+     Upload the [RemoteQuery.cs](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/PrimaveraTutorial/Scripts/RemoteQuery_V2.cs) file.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/PrimaveraTutorial/Images/2.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/PrimaveraTutorial/Images/2.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/PrimaveraTutorial/Images/2.png)](https://github.com/numbersbelieve/omnia/raw/master/media/PrimaveraTutorial/Images/2.png)
 
     _If the connection to the database fails (for example, you did not connect the connector yet), you will see a Warning (yellow) notification (at the navigation bar), informing you that the default view for this external entity was not created._
 
@@ -65,9 +65,9 @@ Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchas
 
    * **Files:**
    
-    Upload the [PurchaseOrder.cs](https://raw.githubusercontent.com/numbersbelieve/myMIS.biz/master/media/PrimaveraTutorial/Scripts/PurchaseOrder_V2.cs) file, set to Remote execution.
+    Upload the [PurchaseOrder.cs](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/PrimaveraTutorial/Scripts/PurchaseOrder_V2.cs) file, set to Remote execution.
 
-  [![](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/PrimaveraTutorial/Images/3.png)](https://github.com/numbersbelieve/myMIS.biz/raw/master/media/PrimaveraTutorial/Images/3.png)
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/PrimaveraTutorial/Images/3.png)](https://github.com/numbersbelieve/omnia/raw/master/media/PrimaveraTutorial/Images/3.png)
 
 7. Access the application, and create and approve a new **PurchaseOrder** document, using an **Item** resource that has the same code as an ERP article, and a **Supplier** that has the same code as an ERP supplier. Verify in the ERP that the document is integrated successfully.
 
