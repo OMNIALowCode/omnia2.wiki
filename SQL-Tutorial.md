@@ -182,19 +182,19 @@ Now, we are going to add the script that integrates the Task in the SQL database
 
 1. Go back to the Modeler using the side bar accessible when you click in your username, and select the option **Modeler**.
 
-1. Access **Scripting** in the menu and create an **ExtensibilityScript** called **IntegrateTask**.
+2. Access **Processes and Interactions** in the menu.
 
-2. Set the Entity Kind to **Interaction**, the Process Type to **TaskManagement**, and the Entity Type to **Task**.
+3. Select the Task interaction, and use the context menu to access **Configure Scripts**.
 
-3. Set the **Action** to **Create**. 
+4. Access **Scripting** in the menu and press add new, to create an **ExtensibilityScript** called **IntegrateTask**.
 
-4. Set the **Moment** to **"After"**.
+5. Set the **Execution Moment** to **Create -> After**. 
 
-5. Add the [*SQLIntegrateTask_V2.cs*](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/SQLTutorial/Scripts/SqlIntegrateTask_V2.cs) file as its only script file, with the Execution type **Remote**.
+6. Add the [*SQLIntegrateTask_V2.cs*](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/SQLTutorial/Scripts/SqlIntegrateTask_V2.cs) file as its only script file, with the Execution type **On-Premise System**.
 
     [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/11.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/11.png)
 
-6. **Save** the script. 
+7. **Save** the script. 
 
 8. Go back to the application. 
 
