@@ -89,7 +89,7 @@ _We would like to invite you to open the C# Scripts and see that this is simple 
 
     10.2. Choose the option Modeler 
 
-11. Access **Scripting** in the menu, and create an **Extensibility Script** named **Create Customer File** with the following configuration:
+11. Access **Entities -> Agents** in the menu. Select the Customer agent, and access the **Configure Scripts** button. Press Add new, and create an **Extensibility Script** named **Create Customer File** with the following configuration:
 
     * **External System:** *ExternalSystem*
 
@@ -97,11 +97,9 @@ _We would like to invite you to open the C# Scripts and see that this is simple 
 
     * **Entity Type:** *Customer*
 
-    * **Action:** *Create*
+    * **Execution Moment:** *Create -> After*
 
-    * **Moment:** *After*
-
-    * **Files:** Upload the [CustomerHTML.cs](https://github.com/numbersbelieve/omnia/raw/master/media/XMLTutorial/Scripts/CustomerHTML_V2.cs) file, set to **Remote** execution.
+    * **Files:** Upload the [CustomerHTML.cs](https://github.com/numbersbelieve/omnia/raw/master/media/XMLTutorial/Scripts/CustomerHTML_V2.cs) file, set to **On-premise** execution.
 
         [![](https://github.com/numbersbelieve/omnia/raw/master/media/XMLTutorial/Images/7.png)](https://github.com/numbersbelieve/omnia/raw/master/media/XMLTutorial/Images/7.png)
 
