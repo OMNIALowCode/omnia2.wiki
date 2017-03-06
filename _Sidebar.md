@@ -8,6 +8,7 @@
 * Documentation
   * [Introduction to the Platform](Platform-Introduction)
   * [Platform Manuals](Platform-Manuals)
+  * [Changelog](Changelog)
 * Tutorials
   * [1. Modeling](Modeling-Tutorial)
     * [1.1. Advanced Modeling](Advanced-Modeling-Tutorial)
