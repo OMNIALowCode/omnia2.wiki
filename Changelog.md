@@ -15,4 +15,7 @@
 - Added a way to define customized From emails in the notifications:
     - Each specific notification can have an email and, optionally, a display name for that email to define where the user receives their emails from.
     - If omitted, uses the default, subscription-wide, From email.
-
+- Completely reviewed the logic behind list filters in roles:
+    - The Data Access option no longer exists.
+    - If you want a user to be able to access (e.g. Other Entity, Fulfillments) an entity, you should define a List privilege without identifying any specific list.
+    - Any other cases covered by the Data Access filter should be handled by creating more lists, with filters for the cases you want to model.
