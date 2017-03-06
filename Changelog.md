@@ -1,4 +1,6 @@
-## [1.200.235](#1-200-235) 2017-03-06
+## [1.200.235](#1200235) 
+Release Date: 2017-03-06
+
 ### Fixes
 - Fixed error with filters in modal windows not being applicable.
 - Fixed non-translated Boolean filters.
