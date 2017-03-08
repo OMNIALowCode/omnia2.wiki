@@ -1,10 +1,12 @@
-## [1.200.238](#1200238) 
-Release Date: 2017-03-06
+## [1.200.244](#1200244) 
+Release Date: 2017-03-08
 
 ### Fixes
 - Fixed error with filters in modal windows not being applicable.
 - Fixed non-translated Boolean filters.
 - Fixed login and account changing in tenants that contain '.' in their short code.
+- Fixed error querying a list of Entity Items from a dashboard.
+- Fixed issue which made it so that a default list was not created when external entity list creation failed.
 
 ### Features
 - Add Configure Lists button to external entities modeling, both in their list and while editing.
@@ -21,3 +23,4 @@ Release Date: 2017-03-06
     - The Data Access option no longer exists.
     - If you want a user to be able to access (e.g. Other Entity, Fulfillments) an entity, you should define a List privilege without identifying any specific list.
     - Any other cases covered by the Data Access filter should be handled by creating more lists, with filters for the cases you want to model.
+- Automatically created list for any entity or interaction without any. Deletion of the last list is now impossible in any entity or interaction.
