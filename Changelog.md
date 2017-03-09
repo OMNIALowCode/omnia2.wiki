@@ -1,3 +1,9 @@
+## [1.200.246](#1200246)
+Release Date: 2017-03-09
+
+### Fixes
+- Fixed issue with database migration clearing List privileges when a previous model had values for List but none for Data Access.
+
 ## [1.200.245](#1200245)
 Release Date: 2017-03-08
 
