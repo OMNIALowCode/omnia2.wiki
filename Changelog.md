@@ -1,16 +1,19 @@
-## [1.200.247](#1200247)
-Release Date: 2017-03-13
+## [1.200.251](#1200251)
+Release Date: 2017-03-14
 
 ### Fixes
 - Fix issues when the default name for a commitment or event already existed in the interaction the user was editing.
 - Fix issues on exporting lists to CSV.
-- Remove the ability to define a Required If formula for base attributes that are set to Required.
 - Review case where a list was defined without the fields that are necessary for editing (Code in entities, ID in interactions), and threw an error when you attempted to open Edit.
 - Fix list Where conditions not applying in external entities used in an Other Entity attribute.
+- Fix issue where Lock Conditions were not blocking Text Area type fields.
 
 ### Features
 - Review Fulfillment UI in the modeler, for consistency with the rest of the application.
 - Editing lists created before version 1.200.224 (adding list metadata) will now load the Data Type fields as empty, forcing the user to make a decision, instead of automatically setting the fields to Text.
+- List privileges review: 
+    - Users that do not have access to any list in an interaction or entity will be blocked from accessing that entity, instead of a "default" being returned.
+    - Users with AccountAdmin privileges have access to every list, instead of their privileges needing to be calculated.
 
 ## [1.200.246](#1200246)
 Release Date: 2017-03-09
