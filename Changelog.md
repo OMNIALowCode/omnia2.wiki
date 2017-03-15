@@ -1,3 +1,13 @@
+## [1.200.252](#1200252)
+Release Date: 2017-03-15
+### Fixes
+- No longer allows defining a RequiredIf conditions for base attributes that are set as Required.
+- Fix CSV exports in dashboard lists, and lists without any labels.
+- Fix process removal. 
+- Transactional entities now have their default lists created, even when users add them in an edit of the interaction.
+- Fixed the Process Edit interaction buttons to show the same content as in the main Processes and Interactions list.
+- Fix issue with selecting multiple entries in entity lists with cardinality N, where the only entries saved were the ones in the current page.
+
 ## [1.200.251](#1200251)
 Release Date: 2017-03-14
 
