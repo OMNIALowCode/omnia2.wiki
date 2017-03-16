@@ -1,3 +1,9 @@
+## [1.200.253](#1200253)
+Release Data: 2017-03-16
+### Fixes
+- Fix issues for users with multiple profiles having trouble accessing their options.
+- Fix issues with translations in the default menu.
+
 ## [1.200.252](#1200252)
 Release Date: 2017-03-15
 ### Fixes
