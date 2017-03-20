@@ -1,3 +1,10 @@
+## [1.200.255](#1200255)
+Release Data: 2017-03-20
+### Fixes
+- Fix issue preventing new tenant creation
+- Fix issue on privileges evaluation when roles have same code
+- Fix issue on removing processes which had had documents created before
+
 ## [1.200.253](#1200253)
 Release Data: 2017-03-16
 ### Fixes
