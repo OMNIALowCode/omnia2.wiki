@@ -16,7 +16,7 @@ Download the C# Scripts files that can be found in this tutorial's folder:
 
 1. [Validate IBAN](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/ExtensibilityTutorial/Scripts/Validate_IBAN.cs) that will be used to validate the input data provided by the user.
 
-_We would like to invite you to open the C# Scripts and see that this is simple C#, that you can adjust to meet your needs. If you want to know more about OMNIA Scripting Extensibility and how you can use Visual Studio to script development, please take a look at **External system integration scripts** chapter from the [Modeling Manual](https://github.com/numbersbelieve/omnia/raw/master/media/Manuals/Modeling%20Manual.pdf)._
+_We would like to invite you to open the C# Scripts and see that this is simple C#, that you can adjust to meet your needs. If you want to know more about OMNIA Scripting Extensibility and how you can use Visual Studio to script development, please take a look at the **Scripting** chapter from the [Modeling Manual](https://github.com/numbersbelieve/omnia/raw/master/media/Manuals/Modeling%20Manual.pdf)._
 
 
 ## Validating an IBAN
