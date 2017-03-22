@@ -24,7 +24,7 @@ Download the C# Scripts files that can be found in this tutorial's folder:
 1. [SQL Remote Query](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/SQLTutorial/Scripts/SqlRemoteQuery_V2.cs) that will be used to Read data from a SQL Database.
 2. [SQL Integrate Task](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/SQLTutorial/Scripts/SqlIntegrateTask_V2.cs) that will be used to Write data in a SQL Database.
 
-_We would like to invite you to open the C# Scripts and see that this is simple C#, that you can adjust to meet your needs. If you want to know more about OMNIA Scripting Extensibility and how you can use Visual Studio to script development, please take a look at **External system integration scripts** chapter from the [Modeling Manual](https://github.com/numbersbelieve/omnia/raw/master/media/Manuals/Modeling Manual.pdf)._
+_We would like to invite you to open the C# Scripts and see that this is simple C#, that you can adjust to meet your needs. If you want to know more about OMNIA Scripting Extensibility and how you can use Visual Studio to script development, please take a look at **External system integration scripts** chapter from the [Modeling Manual](https://github.com/numbersbelieve/omnia/raw/master/media/Manuals/Modeling%20Manual.pdf)._
 
 ## Modeling Entities
 
