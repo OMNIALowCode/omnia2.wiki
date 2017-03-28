@@ -51,6 +51,9 @@ Finally, the modeler has been reviewed, to simplify complex screen such as the i
 
 [![](https://github.com/numbersbelieve/omnia/raw/master/media/ReleaseNotes/Images/20-interactionmodeling.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ReleaseNotes/Images/20-interactionmodeling.png)
 
+### Features
+- Add the ability to define **Web Components** to the platform.
+
 ### Fixes
 - Fix landing page removal.
 - Fix Associate Users button not allowing for user creation, when used from the Management area's Home section.
