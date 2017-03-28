@@ -1,12 +1,73 @@
+## [2.0.5](#205)
+Release Date: 2017-03-23
+### UI Review
+
+* **Context switching:**
+Tenant switching is now done in a context menu, on the left side of the screen.
+
+  This menu is also where a user can switch between the application, modeler and management area, if they have access to them.
+
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ReleaseNotes/Images/20-tenantswitch.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ReleaseNotes/Images/20-tenantswitch.png)
+
+
+* **User menu:**
+On the right side of the screen, users can access options related to their account.
+
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ReleaseNotes/Images/20-useraccess.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ReleaseNotes/Images/20-useraccess.png)
+
+* **Operations:** The operations button preserves the same logic (red for failed, green for success, yellow for success with a warning, and blue for in-progress), but has been reviewed to be more intuitive.
+
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ReleaseNotes/Images/20-operations.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ReleaseNotes/Images/20-operations.png)
+
+* **Context buttons:** The application as a whole now utilizes context buttons in its footers, for consistency.
+
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ReleaseNotes/Images/20-listdetails.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ReleaseNotes/Images/20-listdetails.png)
+
+* **Reviewed menu:** The menu has also been reviewed, to allow for pinning.
+
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ReleaseNotes/Images/20-menudetail.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ReleaseNotes/Images/20-menudetail.png)
+
+#### Application UI
+ The look of the application as a whole has been reviewed, following a few common design goals. We include a few samples of different screens:
+
+These three samples show different dashboards and interactions in the application area of the platform.
+
+* **Calendar in an interaction**
+[![](https://github.com/numbersbelieve/omnia/raw/master/media/ReleaseNotes/Images/20-calendar.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ReleaseNotes/Images/20-calendar.png)
+
+* **Interaction with events and groups**
+[![](https://github.com/numbersbelieve/omnia/raw/master/media/ReleaseNotes/Images/20-expensesform.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ReleaseNotes/Images/20-expensesform.png)
+
+* **Homepage dashboard**
+[![](https://github.com/numbersbelieve/omnia/raw/master/media/ReleaseNotes/Images/20-homepage.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ReleaseNotes/Images/20-homepage.png)
+
+#### Management UI
+The management area has also been reviewed to follow the design goals. It now also has breadcrumbs throughout its options, facilitating navigation.
+
+[![](https://github.com/numbersbelieve/omnia/raw/master/media/ReleaseNotes/Images/20-manage.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ReleaseNotes/Images/20-manage.png)
+
+#### Modeler UI
+Finally, the modeler has been reviewed, to simplify complex screen such as the interaction edit screen and avoid UX inconsistencies between different screens (such as adding an attribute to a list or adding an attribute to an interaction having a completely different look).
+
+[![](https://github.com/numbersbelieve/omnia/raw/master/media/ReleaseNotes/Images/20-interactionmodeling.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ReleaseNotes/Images/20-interactionmodeling.png)
+
+### Fixes
+- Fix landing page removal.
+- Fix Associate Users button not allowing for user creation, when used from the Management area's Home section.
+- Fix translations being limited to 1024 characters (e.g. making it impossible to define long notifications).
+- Fix issue where some translations were never loaded, causing errors to not be shown in screens such as editing a connector or numerator.
+- Fix issue that allowed users to edit the starting date of a numerator that had created documents in it, which would always cause an error when processing the command.
+- Do not allow users to create tenants with short codes that contain invalid characters, which would cause errors when redirecting within that tenant.
+
 ## [1.200.255](#1200255)
-Release Data: 2017-03-20
+Release Date: 2017-03-20
 ### Fixes
 - Fix issue preventing new tenant creation
 - Fix issue on privileges evaluation when roles have same code
 - Fix issue on removing processes which had had documents created before
 
 ## [1.200.253](#1200253)
-Release Data: 2017-03-16
+Release Date: 2017-03-16
 ### Fixes
 - Fix issues for users with multiple profiles having trouble accessing their options.
 - Fix issues with translations in the default menu.
@@ -16,7 +77,7 @@ Release Date: 2017-03-15
 ### Fixes
 - No longer allows defining a RequiredIf conditions for base attributes that are set as Required.
 - Fix CSV exports in dashboard lists, and lists without any labels.
-- Fix process removal. 
+- Fix process removal.
 - Transactional entities now have their default lists created, even when users add them in an edit of the interaction.
 - Fixed the Process Edit interaction buttons to show the same content as in the main Processes and Interactions list.
 - Fix issue with selecting multiple entries in entity lists with cardinality N, where the only entries saved were the ones in the current page.
@@ -34,7 +95,7 @@ Release Date: 2017-03-14
 ### Features
 - Review Fulfillment UI in the modeler, for consistency with the rest of the application.
 - Editing lists created before version 1.200.224 (adding list metadata) will now load the Data Type fields as empty, forcing the user to make a decision, instead of automatically setting the fields to Text.
-- List privileges review: 
+- List privileges review:
     - Users that do not have access to any list in an interaction or entity will be blocked from accessing that entity, instead of a "default" being returned.
     - Users with AccountAdmin privileges have access to every list, instead of their privileges needing to be calculated.
 
