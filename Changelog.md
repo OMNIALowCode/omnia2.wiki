@@ -1,4 +1,4 @@
-## [2.0.17](#2018)
+## [2.0.18](#2018)
 Release Date: 2017-03-30
 ### Fixes
 - Fix issue stopping users from uploading a Tenant Image.
