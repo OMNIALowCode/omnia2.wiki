@@ -1,3 +1,11 @@
+## [2.0.17](#2018)
+Release Date: 2017-03-30
+### Fixes
+- Fix issue stopping users from uploading a Tenant Image.
+- Fix issue stopping users from uploading a Printing Report.
+- Fix issue stopping the F9 button from selecting an entity in a picker.
+- Automatically expand the Details row when it exists and a user selects a line.
+
 ## [2.0.17](#2017)
 Release Date: 2017-03-28
 ### UI Review
