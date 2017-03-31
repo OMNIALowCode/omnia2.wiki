@@ -1,5 +1,5 @@
 ## [2.0.20](#2020)
-Release Date: 2017-03-30
+Release Date: 2017-03-31
 ### Fixes
 - Fixed issue with event/commitment calendars not showing icons for the approval status.
 - Fixed button still showing for Other Entity attributes if they were set to readonly.
