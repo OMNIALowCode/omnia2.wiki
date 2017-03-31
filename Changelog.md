@@ -1,3 +1,16 @@
+## [2.0.20](#2020)
+Release Date: 2017-03-30
+### Fixes
+- Fixed issue with event/commitment calendars not showing icons for the approval status.
+- Fixed button still showing for Other Entity attributes if they were set to readonly.
+- Fixed approval buttons being displayed in a grid when the grid wasn't configured in the To Approve.
+- Review dashboard screen so that new elements get automatically set to full size and in the next row after those that exist.
+- Fix issue loading Web Components in Internet Explorer.
+- Review calendar styles in interactions.
+- Fix issues with redirection to open a list with filters:
+    - Redirection now assumes equals by default if no condition is passed
+    - Filters were not being applied correctly
+
 ## [2.0.18](#2018)
 Release Date: 2017-03-30
 ### Fixes
