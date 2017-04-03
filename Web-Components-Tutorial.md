@@ -1,8 +1,8 @@
 ## Introduction
 
-This tutorial is designed to add an IBAN (International Bank Account Number) field to an Agent entity on the platform, and provide a different way for the input of that number than what the platform natively supports, as well as performing validation on that IBAN, all using a Web Component.
+This tutorial is designed to add an IBAN (International Bank Account Number) field to an Agent entity on the platform, and provide a different way for the input of that number than what the platform natively supports, as well as performing validation on that IBAN, all using a HTML/JavaScript Web Component.
 
-This tutorial will drive you to explore the possibilities in the OMNIA platform to extend the default behaviour of the user interface.
+This tutorial will drive you to explore the possibilities in the OMNIA platform to extend the default behavior of the user interface.
 
 ## Prerequisites
 
