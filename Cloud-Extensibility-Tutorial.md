@@ -76,5 +76,4 @@ _We would like to invite you to open the C# Scripts and see that this is simple 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/ExtensibilityTutorial/Images/6.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ExtensibilityTutorial/Images/6.png)
 
 ## Next Steps
-This is the last tutorial in our current proposed order. If you skipped any of the others, now is a good time to go back and check them out! Otherwise, just start developing in the platform - there is no better way to learn than to start working on that project you've just gotten proposed.
-
+The next tutorial in our order is the [Web Components Tutorial](Web-Components-Tutorial), which covers the same case, of validating an IBAN, but also shows how to alter the UI in order for the input of that IBAN to be more natural to users.
