@@ -2,6 +2,8 @@
 
 This tutorial is designed to add an IBAN (International Bank Account Number) field to an Agent entity on the platform, and provide a different way for the input of that number than what the platform natively supports, as well as performing validation on that IBAN, all using a HTML/JavaScript Web Component.
 
+Furthermore, we will add a map to the platform, to explore a common extensibility scenario.
+
 This tutorial will drive you to explore the possibilities in the OMNIA platform to extend the default behavior of the user interface.
 
 ## Prerequisites
@@ -15,6 +17,10 @@ _If you are performing this tutorial on top of a tenant that was already used to
 Download the JavaScript files that can be found in this tutorial's folder:
 
 1. [Validate IBAN](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/WebComponentsTutorial/WebComponents/IBANValidator.js) that will be used to validate the input data provided by the user, and compose a differently-styled form.
+
+2. [Map](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/WebComponentsTutorial/WebComponents/Map.js) 
+
+**Obtain a Google API Key** and replace it in the Map.js file. Follow the [guide](https://developers.google.com/maps/documentation/embed/guide#api_key) Google provides.
 
 ## Adding an IBAN
 
@@ -59,6 +65,26 @@ Download the JavaScript files that can be found in this tutorial's folder:
 10. Input a valid IBAN (for example, you can try one of the following: PT50 1234 4321 1234 5678 9017 2, GB29 NWBK 6016 1331 9268 19, ES91 2100 0418 4502 0005 1332). The platform lets you save as normal.
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/WebComponentsTutorial/Images/5.png)](https://github.com/numbersbelieve/omnia/raw/master/media/WebComponentsTutorial/Images/5.png)
+
+## Adding a Map
+1. Access **Entities > Agents** again, and edit the **Customer** agent.
+
+    1.1. In the **General** tab, add an **Attribute** with the Code and Name **ShippingAddress**, of type **Text area**.
+
+2. **Save** the **Customer** **Agent**.
+
+3. Access **Other > Web Components** in the menu. Create a Web Component (**Add new** button in the context options in the bottom of the screen) with the name **Map**, and upload Map.js that you downloaded at the start of this tutorial. _Do not forget to include your API key!_
+
+4. Access **Entities > Agents** again, and edit the **Customer** agent.
+    4.1. In the **General** tab, add a **UIElement** with the Code and Name **ShippingMap**, of type **WebComponent**. Identify **IBANValidator** when selecting the Component.
+
+    4.2. Make sure that the **Map** element, in **Interface**, is set to a Size of 10, so that it has its own row.
+
+5. Access the application. Go to **Configurations > Customer > Create** and access the customer creation form.
+
+6. Verify that the map is shown, and that it is responsive to the values in **ShippingAddress**.
+
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/WebComponentsTutorial/Images/6.png)](https://github.com/numbersbelieve/omnia/raw/master/media/WebComponentsTutorial/Images/6.png)
 
 ## Next Steps
 This is the last tutorial in our current proposed order. If you skipped any of the others, now is a good time to go back and check them out! Otherwise, just start developing in the platform - there is no better way to learn than to start working on that project you've just gotten proposed.
