@@ -38,9 +38,9 @@ Download the JavaScript files that can be found in this tutorial's folder:
 
 6. Access **Entities > Agents** again, and edit the **Customer** agent.
 
-  6.1. In the **General** tab, add a **UIElement** with the Code and Name **PaymentType**, of type **WebComponent**. Identify **IBANValidator** when selecting the Component.
+    6.1. In the **General** tab, add a **UIElement** with the Code and Name **PaymentType**, of type **WebComponent**. Identify **IBANValidator** when selecting the Component.
 
-  6.2. Make sure that the **PaymentType** element, in **Interface**, is set to a Size of 10, so that it has its own row.
+    6.2. Make sure that the **PaymentType** element, in **Interface**, is set to a Size of 10, so that it has its own row.
 
 7. **Save** the **Customer** **Agent**.
 
