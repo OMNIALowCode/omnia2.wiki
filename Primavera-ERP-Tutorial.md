@@ -12,6 +12,8 @@ You will also need an installation of the OMNIA Connector. The installation and 
 
 It assumes you have access to a template which includes the configurations for the Primavera ERP. If you do not have access to one, but you have an installation of the ERP, please contact us.
 
+_This tutorial is undergoing updates for version 2.0 of the OMNIA Platform. The screenshots may not match what you see on the screen._
+
 ## Steps
 
 Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchase Management application from that tutorial is complete, here we will add integration into an external system to its orders:
