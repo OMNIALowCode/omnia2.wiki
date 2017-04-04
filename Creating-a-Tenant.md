@@ -1,9 +1,9 @@
-##Management Area
+## Management Area
 Each subscription of the platform has a section that allows users with administrative privileges to perform a large set of operations on it. Essentially, this area allows for account creation and management, as well as user creation and management.
 
 You can access it by logging in with a user with enough privileges and pressing the **Subscription Management** option in the menu.
 
-##What are tenants?
+## What are tenants?
 One of the core principles of the platform is that data is isolated. A user can only access data he has privileges to access. This mechanic is ensured by dividing each solution in the platform in Tenants. This wiki article describes tenants and their creation - skip to the last section if you just want to create a tenant to execute the tutorials.
 
 Each tenant has its own definition, and can be an application with a different model. An user can have access to multiple Tenants, and its privileges are defined in the context of each one.
@@ -19,7 +19,7 @@ Cannot be deleted unless its type is changed.
 
 A tenant can have its type changed at any moment.
 
-##What can I configure when creating a tenant?
+## What can I configure when creating a tenant?
 Tenant creation has a set of parameters that can be configured:
 
 ### General info
