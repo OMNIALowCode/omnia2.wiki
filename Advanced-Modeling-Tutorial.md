@@ -8,7 +8,7 @@ This tutorial assumes that you have created a tenant based on the OMNIA **Modeli
 
 This tutorial also requires an understanding of the concepts driving the platform, which are described in [this page](Platform-Introduction).
 
-It is necessary to have completed the steps in the [Modeling tutorial](Modeling-Tutorial), as this tutorial builds upon it. 
+It is necessary to have completed the steps in the [Modeling tutorial](Modeling-Tutorial), as this tutorial builds upon it.
 
 ## Request fulfillment
 
@@ -25,32 +25,34 @@ It is necessary to have completed the steps in the [Modeling tutorial](Modeling-
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/20.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/20.png)
 
-  Select the commitment **GoodsPurchaseRequest** as the one you want to fulfill and click in **Add Fulfillment** option. The configurations will be filled in by default. 
+ 4.1. Click **Add New** to add a new fulfillment. Select the commitment **GoodsPurchaseRequest** as the one you want to fulfill. The configurations will be filled in by default.
 
   Save the changes.
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/21.PNG)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/21.PNG)
 
-5. Go back to the application. Access the **Purchase Management > Goods Purchase Receipt > Create** option and submit a new **Goods Purchase Receipt** interaction. 
+5. Go back to the application. Access the **Purchase Management > Goods Purchase Receipt > Create** option and submit a new **Goods Purchase Receipt** interaction.
 
   Note the **Import** button. First, fill in the Company you used, then click Import. After clicking it, a list will be shown to select the Commitments to fulfill. Select the records you want to fulfill and save the interaction.
 
-  If you create a new Goods Purchase Receipt afterwards and access the Import button again, the previously fulfilled commitments will not be showed.
+  If you create a new Goods Purchase Receipt afterwards and access the Import button again, the previously fulfilled commitments will not be shown.
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/27.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/27.png)
 
-## Customizing lists 
+## Customizing lists
 
 1. Go back to the modeler and through the top navigation menu access **Processes and Interactions**. Using the context menu to **PurchaseRequest** interaction, select the **Configure Lists** option.
 
 2. Add a new list, named **Pending Purchase Requests**, with the following settings:
 
-   2.1. Add the **NumberSerieCode**, **Number**, **DateCreated**, **Supplier**, **CompanyCode** and **ApproverEmail** fields to the list. 
+   2.1. Add the **NumberSerieCode**, **Number**, **DateCreated**, **Supplier**, **CompanyCode** and **ApproverEmail** fields to the list.
 <br/>The ApproverEmail field will have to be entered manually (in the dropdown, select the option **Other field**, and type in the value), but the others are available from the selector
 
    2.2. Add labels to identify these fields.
 
-   2.3. In the **Data filtering** section, add the condition **ApprovalStageCode='ManagerApprove'**
+   2.3. Ensure you set a Type in each of these fields. They all should be Text except for DateCreated.
+
+   2.4. In the **Data filtering** section, add the condition **ApprovalStageCode='ManagerApprove'**
 
    _If in the previous tutorial you typed an Approval Stage code different from the suggested one, the condition should be ApprovalStageCode='YourApprovalStageCode'_
 
@@ -64,17 +66,17 @@ It is necessary to have completed the steps in the [Modeling tutorial](Modeling-
 
 3. In **Data Visualisation > Dashboards**, create a Dashboard named **Homepage**.
 
-4. Mark the **Homepage dashboard** checkbox. 
+4. Mark the **Homepage dashboard** checkbox.
 
-5. Add a **List** type element to the dashboard, identifying the list you just created, and setting it to size 12, row 1 and column 1.
+5. Using the **Add List** button on the bottom bar, add a **List** type element to the dashboard, identifying the list you just created, and setting it to size 12, row 1 and column 1.
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/23.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/23.png)
 
-6. Save the dashboard
+6. Save the dashboard.
 
-7. Access the application again, and submit a new **Purchase Request** for approval. Verify that it is seen in the **Dashboard** you just created by accessing the homepage or **Dashboards > Homepage**.
+7. Access the application again, and submit a new **Purchase Request** for approval. Verify that it is seen in the **Dashboard** you just created by accessing the homepage or **Dashboards > Homepage**, and that you can enter there to approve it.
 
 ## Next Steps
-Continue learning about the platform by following through to the next tutorial, [the SQL tutorial](SQL-Tutorial). 
+Continue learning about the platform by following through to the next tutorial, [the SQL tutorial](SQL-Tutorial).
 
 See [the Primavera tutorial](Primavera-ERP-Tutorial) if you want to add integration into a Primavera ERP external system to this tutorial.
