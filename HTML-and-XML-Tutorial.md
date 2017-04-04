@@ -79,7 +79,7 @@ _This tutorial is undergoing updates for version 2.0 of the OMNIA Platform. The 
 
   Define the external machine's path where you want your documents to be saved to in the **FilePath** attribute.
 
-    [![](https://github.com/numbersbelieve/omnia/raw/master/media/XMLTutorial/Images/6.png)](https://github.com/numbersbelieve/omnia/raw/master/media/XMLTutorial/Images/6.png)
+   [![](https://github.com/numbersbelieve/omnia/raw/master/media/XMLTutorial/Images/6.png)](https://github.com/numbersbelieve/omnia/raw/master/media/XMLTutorial/Images/6.png)
 
 10. Access the modeler again, via the left-side context menu.
 
@@ -111,4 +111,4 @@ _This tutorial is undergoing updates for version 2.0 of the OMNIA Platform. The 
 
 ## Next Steps
 
-To continue the tutorials, execute [the Extensiblility tutorial](Cloud-Extensibility-Tutorial) next.
+To continue the tutorials, execute [the Extensibility tutorial](Cloud-Extensibility-Tutorial) next.
