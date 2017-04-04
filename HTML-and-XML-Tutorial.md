@@ -23,11 +23,11 @@ _This tutorial is undergoing updates for version 2.0 of the OMNIA Platform. The 
 
 ## Exporting an entity to HTML
 
-1. Start by accessing the **Modeler**.
+1. Start by accessing the Modeler.
 
-    1.1. Open the user menu (click in the user name, placed in the top-right corner)
+   1.1. Open the left-side context menu (click in arrow next to the name of the tenant you are currently on).
 
-    1.2. Choose the option **Modeler**
+   1.2. Choose the option Modeler.
 
 2. Through the top navigation menu, access **Entities > Agents**. Create an **Agent** Type (**Add new** button), and set its Code and Name to **"Customer"**.
 
@@ -55,21 +55,17 @@ _This tutorial is undergoing updates for version 2.0 of the OMNIA Platform. The 
 
     5.2 Make the **SystemVersion** attribute **not Visible**, in the **Interface** Tab, because it's not necessary for this example.
 
-    5.3 Accept the changes.
-
-    5.4. Edit the **Username** attribute and make it not **Visible**, in the **Interface** Tab.
+    5.3. Edit the **Username** attribute and make it not **Visible**, in the **Interface** Tab.
 
     [![](https://github.com/numbersbelieve/omnia/raw/master/media/XMLTutorial/Images/5.png)](https://github.com/numbersbelieve/omnia/raw/master/media/XMLTutorial/Images/5.png)
 
-    5.5. Edit the **Password** attribute and make it not **Visible**, in the **Interface** Tab.
+    5.4. Edit the **Password** attribute and make it not **Visible**, in the **Interface** Tab.
 
-    5.6. Add a new attribute, **FilePath**, of type **Text**.
+    5.5. Add a new attribute, **FilePath**, of type **Text**.
 
-    5.7. **Accept** the changes to the **FilePath** attribute.
+    5.6. **Save** the External System.
 
-    5.7. **Save** the External System.
-
-6. Access the application. 
+6. Access the application, via the left-side context menu. 
 
 7. Create a connector, in **Administration > Connectors**, and configure your **OMNIA Connector** to use its endpoint and license file.
 
@@ -85,13 +81,11 @@ _This tutorial is undergoing updates for version 2.0 of the OMNIA Platform. The 
 
     [![](https://github.com/numbersbelieve/omnia/raw/master/media/XMLTutorial/Images/6.png)](https://github.com/numbersbelieve/omnia/raw/master/media/XMLTutorial/Images/6.png)
 
-10. Access the modeler again.
+10. Access the modeler again, via the left-side context menu.
 
-    10.1. Open the user menu (click in the user name, placed in the top-right corner)
+11. Access **Entities -> Agents** in the menu. Select the Customer agent, and access the **Configure Scripts** button in its context menu. 
 
-    10.2. Choose the option Modeler 
-
-11. Access **Entities -> Agents** in the menu. Select the Customer agent, and access the **Configure Scripts** button. Press Add new, and create an **Extensibility Script** named **Create Customer File** with the following configuration:
+11. Press Add new, and create an **Extensibility Script** named **Create Customer File** with the following configuration:
 
     * **External System:** *ExternalSystem*
 
@@ -105,7 +99,7 @@ _This tutorial is undergoing updates for version 2.0 of the OMNIA Platform. The 
 
         [![](https://github.com/numbersbelieve/omnia/raw/master/media/XMLTutorial/Images/7.png)](https://github.com/numbersbelieve/omnia/raw/master/media/XMLTutorial/Images/7.png)
 
-12. Access the application.
+12. Access the application again, via the left-side context menu.
 
 13. Create a new **Customer**.
 
