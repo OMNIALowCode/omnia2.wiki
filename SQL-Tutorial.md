@@ -26,6 +26,8 @@ Download the C# Scripts files that can be found in this tutorial's folder:
 
 _We would like to invite you to open the C# Scripts and see that this is simple C#, that you can adjust to meet your needs. If you want to know more about OMNIA Scripting Extensibility and how you can use Visual Studio to script development, please take a look at the **Scripting** chapter from the [Modeling Manual](https://github.com/numbersbelieve/omnia/raw/master/media/Manuals/Modeling%20Manual.pdf)._
 
+_This tutorial is undergoing updates for version 2.0 of the OMNIA Platform. The screenshots may not match what you see on the screen._
+
 ## Modeling Entities
 
 1. Start by accessing the Modeler.
