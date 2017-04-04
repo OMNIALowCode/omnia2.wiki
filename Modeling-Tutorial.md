@@ -12,48 +12,54 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
 ## Modeling the problem
 
-1. Start by accessing the **Modeler**.
+1. Start by accessing the Modeler.
 
-  1.1. Open the user menu (click in the user name, placed in the top-right corner);
+   1.1. Open the left-side context menu (click in arrow next to the name of the tenant you are currently on).
 
-  1.2. Choose the option **Modeler**.
+   1.2. Choose the option Modeler.
 
-2. Follow the prompts to create an **Agent** with Code and Name **Supplier**, and a **Resource** with Code and Name **Item**, using the option **Create now** to *Agents* and *Resources*. You do not need to customize them for now.
+2. Through the top navigation menu, access **Entities > Agents**. Create an **Agent** Type (**Add new** button in the context options in the bottom of the screen), and set its Code and Name to **"Supplier"**.
+
+3. Through the top navigation menu, access **Entities > Resources**. Create a **Resource** Type (**Add new** button in the context options in the bottom of the screen), and set its Code and Name to **"Item"**.
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/1.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/1.png)
 
-3. Through the top navigation menu, access **Processes and Interactions**, click the **Add new Process** button and create a process with the code **"PurchasesManagement"** and the name **"Purchases Management"**. 
-  
-4. When the process is created, using the option **Add Interaction** create an interaction under it, with the code **PurchaseRequest** and name **Purchase Request**.
+4. Through the top navigation menu, access **Processes and Interactions**, and create a process (**Add new** button in the context options in the bottom of the screen) with the code **"PurchasesManagement"** and the name **"Purchases Management"**.
+
+5. When the process is created, using the option **Add Interaction**, create an interaction under it, with the code **PurchaseRequest** and name **Purchase Request**.
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/3.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/3.png)
 
-5.  Under the **Details** section, use the option **Add new** to create a **Commitment**, with code **GoodsPurchaseRequest** and name **Goods Purchase Request**. 
+6.  Under the **Details** section, use the option **Add new** to create a **Commitment**, with code **GoodsPurchaseRequest** and name **Goods Purchase Request**.
 <br/>  It should be of **Increment** kind, representing a transaction of the **resource Item** between the **provider Supplier** and the **receiver myCompany**.
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/4.PNG)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/4.PNG)
 
-6. **Save** the interaction.
+7. **Save** the interaction.
 
-7. Leave the modeler by entering the application, clicking at your username at the navigation bar and then option **Application**. We will now proceed to add some data.
-  
-8. Create a **myCompany**, in **Configurations > myCompany > Create**.
+8. Leave the modeler and enter the **Application**.
 
-  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/5.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/5.png) 
+    8.1. Open the left-side context menu (click in arrow next to the name of the tenant you are currently on).
+
+    8.2. Choose the option Application. We will now proceed to add some data.
+
+9. Create a **myCompany**, in **Configurations > myCompany > Create**.
+
+  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/5.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/5.png)
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/6.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/6.png)
 
-9. Follow the same process to also create an **Item** (Configurations > Item) and a **Supplier** (Configurations > Supplier).
+10. Follow the same process to also create an **Item** (Configurations > Item) and a **Supplier** (Configurations > Supplier).
 
-10. After creating the company, the **Purchase Management** section will show up in the menu. Access the **Purchase Management > Purchase Request > Create** option. Verify that the entities you just created are possible to select in the relevant fields (click to expand).
+11. After creating the company, the **Purchase Management** section will show up in the menu. Access the **Purchase Management > Purchase Request > Create** option. Verify that the entities you just created are possible to select in the relevant fields (click to expand).
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/7.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/7.png)
 
 ## Improving usability
 
-1. Next, we will improve the application's usability. Go back to the modeler, and edit the **PurchaseRequest** interaction, through **Processes and Interactions** in the menu. 
+1. Next, we will improve the application's usability. Go back to the modeler, and edit the **PurchaseRequest** interaction, through **Processes and Interactions** in the menu.
 
-2. Add a new attribute (*option Add Attribute* in the Attributes section) to this interaction, with the Code and Name **Supplier**. This attribute should be of type **Other Entity**, with the entity kind being **Agent** and type being **Supplier**.
+2. Add a new attribute (option *Add New* in the Attributes section) to this interaction, with the Code and Name **Supplier**. This attribute should be of type **Other Entity**, with the entity kind being **Agent** and type being **Supplier**.
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/8.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/8.png)
 
@@ -62,24 +68,24 @@ This tutorial also requires an understanding of the concepts driving the platfor
   *  In the **Behaviour** tab, define a formula in its **Formula** field to assign the value of the previously created Supplier attribute. It's possible to do that in two different ways:
       * Just type in *=[Document.Supplier]*
       * Use the field selector, by clicking in the **Add Attribute** button and navigate to the field (*PurchaseRequest > Supplier*)
- 
+
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/9.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/9.png)
 
   * In the **Interface** tab, make it **not visible**.
-  
+
+    [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/10.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/10.png)
+
 4. Set the **ReceiverAgent** field also to be **not visible**.
 
-  [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/10.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/10.png)
-
 5. **Save** the changes to the interaction.
-  
+
 6. Go back to the application and verify that it looks much more readable _(click to expand)_.
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/11.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/11.png)
 
 ## Adding an approval flow
 
-1. Go back to the modeler, and start by creating a new Agent, **Employee**, through **Entities > Agents**. 
+1. Go back to the modeler, and start by creating a new Agent, **Employee**, through **Entities > Agents**.
 
 2. Prepare it for approvals, by marking the **Allow Users** checkbox at the **Other configurations** tab.
 
@@ -96,7 +102,7 @@ This tutorial also requires an understanding of the concepts driving the platfor
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/13.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/13.png)
 
 6. **Save** the changes to myCompany.
- 
+
 7. Go back to the application, and create an Employee, in **Configurations > Employee > Create**.
 
 8. Edit the company you are using (Configurations > myCompany > List), and make its **Manager** the Employee you just created.
@@ -107,22 +113,22 @@ This tutorial also requires an understanding of the concepts driving the platfor
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/14.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/14.png)
 
-10. Go back to the modeler and through the top navigation menu access **Processes and Interactions**. Using the context menu to **PurchaseRequest** interaction, select the **Configure Approval Stages** option. 
+10. Go back to the modeler and through the top navigation menu access **Processes and Interactions**. Using the context menu to **PurchaseRequest** interaction, select the **Configure Approval Stages** option.
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/15.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/15.png)
 
   We are going to add a flow of approvals consisting of three distinct approval stages.
 
-11. Add an Approval Stage with **Code** and Name **"Pending"** and click the option Add.
+11. Use the Add New button to add an Approval Stage, and set its **Code** and Name to **"Pending"**.
 
-12. Add an Approval Stage with **Code** and Name **"ManagerApprove"** and click the option Add.
+12. Add an Approval Stage with **Code** and Name **"ManagerApprove"**.
 
-13. Add an Approval Stage with **Code** and Name **"Completed"** and click the option Add.
+13. Add an Approval Stage with **Code** and Name **"Completed"**.
 
 14. Configure the "Pending" approval stage:
-  * Set it as the **Start Stage**;
+  * Ensure it is the **Start Stage**;
 
-  * Set its Next Stage When Approved to **"ManagerApprove"**.
+  * Set its Next Stage to **"ManagerApprove"**.
 
 15. Configure the "ManagerApprove" approval stage:
   * Define an approval rule here, with the **Assign To** to *Company.Manager.User*;
@@ -140,15 +146,17 @@ This tutorial also requires an understanding of the concepts driving the platfor
 17. **Save** the approval flow configuration.
 
 18. Go back to the application, and create a new Purchase Request (**Purchase Management > Purchase Request > Create**). Here, the button **Submit for Approval** will appear. Submit an interaction for approval.
-   
+
  *If SendGrid was not correctly configured, the operation will result in a warning (yellow) notification. That means the email to notificate the approver can't be sended.*
 
-19. Access the **Manager Approve** option under the Purchase Request (Purchase Management > Purchase Request > ManagerApprove) and select the request you just submitted.
+19. Login (in a new browser, preferrably), with the account you created for approvals in steps 7 through 9.
+
+20. Access the **Manager Approve** option under the Purchase Request (Purchase Management > Purchase Request > ManagerApprove) and select the request you just submitted.
 <br/>Mark all lines as *Approved* and save.
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/18.png)](https://github.com/numbersbelieve/omnia/raw/master/media/ModelingTutorial/Images/18.png)
 
 ## Next Steps
-You can continue this tutorial into the advanced modeling elements, through [the Advanced Modeling tutorial](Advanced-Modeling-Tutorial), or follow to the next one, [the SQL tutorial](SQL-Tutorial). 
+You can continue this tutorial into the advanced modeling elements, through [the Advanced Modeling tutorial](Advanced-Modeling-Tutorial), or follow to the next one, [the SQL tutorial](SQL-Tutorial).
 
 See [the Primavera tutorial](Primavera-ERP-Tutorial) if you want to add integration into a Primavera ERP external system to this tutorial.
