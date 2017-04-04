@@ -12,8 +12,6 @@ You will also need an installation of the OMNIA Connector. The installation and 
 
 It assumes you have access to a template which includes the configurations for the Primavera ERP. If you do not have access to one, but you have an installation of the ERP, please contact us.
 
-_This tutorial is undergoing updates for version 2.0 of the OMNIA Platform. The screenshots may not match what you see on the screen._
-
 ## Steps
 
 Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchase Management application from that tutorial is complete, here we will add integration into an external system to its orders:
@@ -45,9 +43,9 @@ Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchas
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/PrimaveraTutorial/Images/2.png)](https://github.com/numbersbelieve/omnia/raw/master/media/PrimaveraTutorial/Images/2.png)
 
-    _If the connection to the database fails (for example, you did not connect the connector yet), you will see a Warning (yellow) notification (at the navigation bar), informing you that the default view for this external entity was not created._
+  _If the connection to the database fails (for example, you did not connect the connector yet), you will see a Warning (yellow) notification (at the navigation bar), informing you that the default view for this external entity was not created._
 
-    _Even after correcting the problem that caused the connection failure, creation of the list is necessary, otherwise the application will not reflect all the data in the SELECT. To create this view, access the Configure Lists option on the external entity, and add the Artigo and Descricao fields to the list you create._
+  _Even after correcting the problem that caused the connection failure, creation of the list is necessary, otherwise the application will not reflect all the data in the SELECT. To create this view, access the Configure Lists option on the external entity, and add the Artigo and Descricao fields to the list you create._
 
 5. Test the connector by accessing the external entity you just created and verifying if the list of articles shows up.
 
@@ -65,7 +63,7 @@ Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchas
 
     State transition -> After -> ManagerApprove to Completed
 
-   * **Files:**
+  * **Files:**
 
     Upload the [PurchaseOrder.cs](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/PrimaveraTutorial/Scripts/PurchaseOrder_V2.cs) file, set to **On-premise** execution.
 
