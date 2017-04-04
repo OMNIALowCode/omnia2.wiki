@@ -32,7 +32,7 @@ _This tutorial is undergoing updates for version 2.0 of the OMNIA Platform. The 
 
 1. Start by accessing the Modeler.
 
-   1.1. Open the user menu (click in the user name, placed in the top-right corner).
+   1.1. Open the left-side context menu (click in arrow next to the name of the tenant you are currently on).
 
    1.2. Choose the option Modeler.
 
@@ -52,19 +52,15 @@ _This tutorial is undergoing updates for version 2.0 of the OMNIA Platform. The 
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/16.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/16.png)
   
-7. Add an attribute (*option Add Attribute* in the Attributes section) to this interaction, with the Code and Name **"Description"**, of **Text** type.
+7. In the General tab, add an attribute (*option Add Attribute* in the Attributes section) to this interaction, with the Code and Name **"Description"**, of **Text** type.
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/17.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/17.png)
-
-8. Confirm the changes to the attribute using the **Accept** button.
   
-9. Add an attribute, with code and name equal to **"Completed"**, of **True/False** (boolean) type.
+8. Add another attribute, with code and name equal to **"Completed"**, of **True/False** (boolean) type.
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/1.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/1.png)
 
-10. Confirm the changes to the attribute using the **Accept** button.
-
-11. Save the interaction.
+9. **Save** the interaction.
 
 ## Model the SQL Server system
 
@@ -84,21 +80,15 @@ _This tutorial is undergoing updates for version 2.0 of the OMNIA Platform. The 
   
     [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/18.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/18.png)
 
-6. Confirm the changes to the attribute using the **Accept** button.
+6. Add an attribute to this system, with the Code and Name **"SqlDb"**, of **Text** type. 
 
-7. Add an attribute to this system, with the Code and Name **"SqlDb"**, of **Text** type. 
+7. You can set, in the **Behaviour** tab, the **Default Value** to *TutorialDatabase*, if you didn't change the database name in the provided prerequisite scripts.
 
-8. You can set, in the **Behaviour** tab, the **Default Value** to *TutorialDatabase*, if you didn't change the database name in the provided prerequisite scripts.
-
-9. Confirm the changes to the attribute using the **Accept** button.
-
-10. Add an attribute to this system, with code and name equal to **"SqlServer"**, of **Text** type.
+8. Add an attribute to this system, with code and name equal to **"SqlServer"**, of **Text** type.
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/3.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/3.png)
 
-11. Confirm the changes to the attribute using the **Accept** button.
-
-12. Save the External System and it will be created. 
+9. Save the External System and it will be created. 
 
 ## Connect to the SQL Server
 
@@ -182,15 +172,15 @@ Now that we have a connection to the SQL Database ready, we can test the connect
 
 Now, we are going to add the script that integrates the Task in the SQL database, when it is created. 
 
-1. Go back to the Modeler using the side bar accessible when you click in your username, and select the option **Modeler**.
+1. Go back to the Modeler using the left-side context menu.
 
 2. Access **Processes and Interactions** in the menu.
 
 3. Select the Task interaction, and use the context menu to access **Configure Scripts**.
 
-4. Access **Scripting** in the menu and press add new, to create an **ExtensibilityScript** called **IntegrateTask**.
+4. Press **Add New**, and create an **ExtensibilityScript** called **IntegrateTask**.
 
-5. Set the **Execution Moment** to **Create -> After**. 
+5. Set its **Execution Moment** to **Create -> After**. 
 
 6. Add the [*SQLIntegrateTask_V2.cs*](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/SQLTutorial/Scripts/SqlIntegrateTask_V2.cs) file as its only script file, with the Execution type **On-Premise System**.
 
