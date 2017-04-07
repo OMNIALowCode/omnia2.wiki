@@ -1,3 +1,25 @@
+## [2.0.24](#2024)
+Release Date: 2017-04-07
+### Fixes
+- Added a database migration to correct cases of recently-created tenants that had invalid labels on lists, due to an error introduced in a previous version.
+- Fix issue causing tenants to be created with invalid labels on lists.
+- Review the operations screen when modeling lists (editing translations, moving up and down, removing custom operations).
+- Fix issue making it impossible to add new elements on dashboards.
+- Update Bootstrap components.
+- Fix bug causing errors in non-visible fields to make saving impossible, and causing those errors not to be shown.
+- Fix issue making it impossible to perform approvals from the default approval list.
+- Review numerator creation so that when user creates a new default series, the old one is automatically replaced.
+- Fix issue causing numerator editing to be impossible when they had never had a "Last Value Date" set.
+- Fix issue that did not send the ApprovalNote field to scripts.
+- Fix issue executing scripts from transactional entity lists.
+- When an error in a form happens in a group that isn't being shown, show it automatically.
+- Fix issue that caused attributes in entity items or transactional entities to not be able to be modeled if they had the same code as an attribute of the 'parent' entity.
+
+### Features
+- Now allows to export external entity lists to .csv files.
+- UI in smaller devices reviewed.
+- Reviewed lists to behave responsively in mobile sizes.
+
 ## [2.0.20](#2020)
 Release Date: 2017-03-31
 ### Fixes
