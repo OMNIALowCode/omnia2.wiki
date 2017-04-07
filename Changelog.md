@@ -1,4 +1,4 @@
-## [2.0.26](#2026)
+## [2.0.27](#2027)
 Release Date: 2017-04-07
 ### Fixes
 - Fix several issues with unsupported functions in IE.
