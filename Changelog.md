@@ -1,3 +1,12 @@
+## [2.0.26](#2026)
+Release Date: 2017-04-07
+### Fixes
+- Fix several issues with unsupported functions in IE.
+- Fix issues with responsive tables.
+- Add a prefix to tabbed groups, to ensure even with legacy accounts where the group is saved with a GUID there is no issue with tab switching.
+- Fix calendar export icon not showing up.
+- Fix issue with date parsing that made copying a date between different attributes not work correctly.
+
 ## [2.0.24](#2024)
 Release Date: 2017-04-07
 ### Fixes
