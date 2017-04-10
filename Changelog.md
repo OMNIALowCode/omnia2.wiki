@@ -1,3 +1,17 @@
+## [2.0.30](#2030)
+Release Date: 2017-04-10
+### Fixes
+- Fixed issue listing entities when translations are missing.
+- Review tables and list columns in small devices.
+- Any error that throws a message at the top of the screen now scrolls to it to notify the user.
+- Fix Get Entity triggers not executing on Create even when there was a default value.
+- Fix calendar labels not being shown on hover of the events.
+- Fix issue allowing to save an interaction or entity with attributes that did not have a Code or Name.
+- Review Web Components screen to add a download button.
+- Fix issue with newly-created list calendars in dashboards causing API error.
+- Fix issue with Date/Time parsing causing dates to be saved with the wrong hour.
+- Fix "Exists If" bindings not hiding things correctly.
+
 ## [2.0.28](#2028)
 Release Date: 2017-04-07
 ### Fixes
