@@ -1,4 +1,4 @@
-## [2.0.30](#2030)
+## [2.0.32](#2032)
 Release Date: 2017-04-10
 ### Fixes
 - Fixed issue listing entities when translations are missing.
