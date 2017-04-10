@@ -12,6 +12,9 @@ Release Date: 2017-04-10
 - Fix issue with Date/Time parsing causing dates to be saved with the wrong hour.
 - Fix "Exists If" bindings not hiding things correctly.
 
+### Features
+- Add checks to the platform to validate if its connectors are responding.
+
 ## [2.0.28](#2028)
 Release Date: 2017-04-07
 ### Fixes
