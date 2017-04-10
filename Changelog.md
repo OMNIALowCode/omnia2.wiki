@@ -1,4 +1,4 @@
-## [2.0.27](#2027)
+## [2.0.28](#2028)
 Release Date: 2017-04-07
 ### Fixes
 - Fix several issues with unsupported functions in IE.
@@ -6,6 +6,7 @@ Release Date: 2017-04-07
 - Add a prefix to tabbed groups, to ensure even with legacy accounts where the group is saved with a GUID there is no issue with tab switching.
 - Fix calendar export icon not showing up.
 - Fix issue with date parsing that made copying a date between different attributes not work correctly.
+- Fix issue with dashboards of external entities not obtaining the company correctly.
 
 ## [2.0.24](#2024)
 Release Date: 2017-04-07
