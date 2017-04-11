@@ -1,5 +1,5 @@
-## [2.0.32](#2032)
-Release Date: 2017-04-10
+## [2.0.33](#2033)
+Release Date: 2017-04-11
 ### Fixes
 - Fixed issue listing entities when translations are missing.
 - Review tables and list columns in small devices.
@@ -11,9 +11,11 @@ Release Date: 2017-04-10
 - Fix issue with newly-created list calendars in dashboards causing API error.
 - Fix issue with Date/Time parsing causing dates to be saved with the wrong hour.
 - Fix "Exists If" bindings not hiding things correctly.
+- Fix date parsing in Hidden attributes.
 
 ### Features
 - Add checks to the platform to validate if its connectors are responding.
+- Review Readonly / Readonly If in Files to have same behaviour as files had in approvals (i.e., users can download any of the files, but not upload more or remove existing ones).
 
 ## [2.0.28](#2028)
 Release Date: 2017-04-07
