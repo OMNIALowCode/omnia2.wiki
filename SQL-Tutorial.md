@@ -2,9 +2,9 @@
 
 This tutorial is designed to model a very simple interaction in the OMNIA platform, and use the [OMNIA Connector](https://github.com/numbersbelieve/omnia/wiki/Connector-Configuration) to register the documents created in that interaction into an external system (an SQL database).
 
-In this tutorial we will see how to Read and Write data from any on-premise system (the SQL Database is just an example). 
+In this tutorial we will see how to Read and Write data from any on-premise system (the SQL Database is just an example).
 
-## Prerequisites 
+## Prerequisites
 
 The system requirements are:
 
@@ -42,20 +42,18 @@ _This tutorial is undergoing updates for version 2.0 of the OMNIA Platform. The 
 
 3. Access **Entities > Resources**. Create a Resource (**Add new** button), and set its Code and Name to **"Hours"**. Click the **Save** button.
 
-4. Access **Processes and Interactions**, click the **Add new Process** button and create a process with the code **"TaskManagement"** and the name **"Task Management"**. 
+4. Access **Processes and Interactions**, click the **Add new Process** button and create a process with the code **"TaskManagement"** and the name **"Task Management"**.
 
 5. When the process is created, create an interaction under the process you just created using the option **Add Interaction**.
 
     [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/22.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/22.png)
 
-6. Set the Code and Name of the Interaction to **"Task"**. 
+6. Set the Code and Name of the Interaction to **"Task"**.
 
-  [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/16.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/16.png)
-  
 7. In the General tab, add an attribute (*option Add Attribute* in the Attributes section) to this interaction, with the Code and Name **"Description"**, of **Text** type.
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/17.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/17.png)
-  
+
 8. Add another attribute, with code and name equal to **"Completed"**, of **True/False** (boolean) type.
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/1.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/1.png)
@@ -70,25 +68,21 @@ _This tutorial is undergoing updates for version 2.0 of the OMNIA Platform. The 
 
 3. Edit the **"SystemVersion"** attribute.
 
-    [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/23.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/23.png)
-
 4. In the **Behaviour** Tab, set the Default Value to *1*.
+
+5. Hide the **"SystemVersion"** attribute unchecking the **Visible** flag in the **Interface** tab.
 
     [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/2.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/2.png)
 
-5. Hide the **"SystemVersion"** attribute unchecking the **Visible** flag in the **Interface** tab.
-  
-    [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/18.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/18.png)
+6. Add an attribute to this system, with the Code and Name **"SqlDb"**, of **Text** type.
 
-6. Add an attribute to this system, with the Code and Name **"SqlDb"**, of **Text** type. 
-
-7. You can set, in the **Behaviour** tab, the **Default Value** to *TutorialDatabase*, if you didn't change the database name in the provided prerequisite scripts.
+7. You can set, in the **Behaviour** tab, SqlDb's **Default Value** to *TutorialDatabase*, if you didn't change the database name in the provided prerequisite scripts.
 
 8. Add an attribute to this system, with code and name equal to **"SqlServer"**, of **Text** type.
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/3.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/3.png)
 
-9. Save the External System and it will be created. 
+9. Save the External System and it will be created.
 
 ## Connect to the SQL Server
 
@@ -98,23 +92,23 @@ _This tutorial is undergoing updates for version 2.0 of the OMNIA Platform. The 
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/19.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/19.png)
 
-3. Set the **Code** and **Name** to **"myCompany"**
+3. Set the **Code** to **"myCompany"** and **Name** to **"My Tutorial Company"**
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/20.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/20.png)
 
 4. Click the **Save** button.
 
-5. Create a connector, in **Administration > Connectors > Create**. 
+5. Create a connector, in **Administration > Connectors > Create**.
 
-6. Set a name to your connector (for example: *SqlTutorialConnector*) 
+6. Set a name to your connector (for example: *SqlTutorialConnector*)
 
 7. Configure your OMNIA Connector to use its endpoint and license file.
-    
+
     *You can find more information about configuring the connector at [this tutorial](https://github.com/numbersbelieve/omnia/wiki/Connector-Configuration).*
 
 8. Ensure your SQL Database has a user with read and write privileges, for the platform to use.
 
-9. Create a SqlDatabase external system mapping, in **Configurations > Sql Database > Create**, connecting the company you created to your SQL Database. 
+9. Create a SqlDatabase external system mapping, in **Configurations > Sql Database > Create**, connecting the company you created to your SQL Database.
 
   *The default Username and Password fields identify the user you want to login with, and the SqlDb and SqlServer represent the C# SQLConnection InitialCatalog and DataSource attributes, respectively.*
 
@@ -126,7 +120,7 @@ Now that we have a connection to the SQL Database ready, we can test the connect
 
 1. Go back to the Modeler using the side bar accessible when you click in your username, and select the option **Modeler**.
 
-2. In the navigation bar click the **External > Entities** options 
+2. In the navigation bar click the **External > Entities** options
 
 3. With the **Add new** option create an external entity with code **"ExternalProject"** and name **"External Project"**.
 
@@ -137,7 +131,7 @@ Now that we have a connection to the SQL Database ready, we can test the connect
         ,[BeginDate]
         FROM [dbo].[Project]
         WHERE [EndDate] IS NULL
-        
+
 5. Identify the **Query Key Parameter** with: **Code**
 
 6. In the **Script file**, upload the *[SQLRemoteQuery_V2.cs](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/SQLTutorial/Scripts/SqlRemoteQuery_V2.cs)* file found in this tutorial's folder.
@@ -145,14 +139,14 @@ Now that we have a connection to the SQL Database ready, we can test the connect
     [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/5.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/5.png)
 
 7. Save the External Entity.
- 
-    *If the connection to the database fails (for example, you did not connect the connector yet), you will see a Warning (yellow) notification (at the navigation bar), informing you that the default view for this external entity was not created.* 
 
-    *Even after correcting the problem that caused the connection failure, creation of the list is necessary, otherwise the application will not reflect all the data in the SELECT. To create this view, access the Configure Lists option on the external entity, and add the Code, Name and BeginDate fields to the list you create. It should end up looking like the (default) list below.*
+    *If the connection to the database fails (for example, you did not connect the connector yet), you will see a Warning (yellow) notification (at the navigation bar), informing you that the default view for this external entity was not created.*
+
+    *Even after correcting the problem that caused the connection failure, creation of the correct list is necessary, otherwise the application will not reflect all the data in the SELECT. To create this view, access the Configure Lists option on the external entity, and add the Name and BeginDate fields to the list the platform automatically created. It should end up looking like the (default) list below.*
 
     [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/6.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/6.png)
 
-8. In order to test the Sql Query and the Connection, go back to the Application and access the list of the ExternalProject, through **Configurations > External Project > List**. 
+8. In order to test the Sql Query and the Connection, go back to the Application and access the list of the ExternalProject, through **Configurations > External Project > List**.
 
 9. Verify the projects that show up are those you created in the initial setup.
 
@@ -161,16 +155,16 @@ Now that we have a connection to the SQL Database ready, we can test the connect
 10. Now, we will add a Project field to the interaction, that references the external entity we created in the last step. Go back to the modeler, and click **Processes and Interactions** in the menu. Edit the **Task** interaction.
 
 11. Add an attribute (option Add Attribute in the Attributes section) to this interaction, with the Code and Name **"Project"**, of **Other Entity** type. It should refer the kind **External Entity** and type **ExternalProject**.
-  
+
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/25.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/25.png)
 
-12. **Save** the Task interaction. 
+12. **Save** the Task interaction.
 
 13. Go back to the application and access **Task Management > Task > Create**. Verify the new Project field is available, and that you can select all the projects that show up in step 9.
 
 ## Writing data to the SQL Server
 
-Now, we are going to add the script that integrates the Task in the SQL database, when it is created. 
+Now, we are going to add the script that integrates the Task in the SQL database, when it is created.
 
 1. Go back to the Modeler using the left-side context menu.
 
@@ -180,15 +174,15 @@ Now, we are going to add the script that integrates the Task in the SQL database
 
 4. Press **Add New**, and create an **ExtensibilityScript** called **IntegrateTask**.
 
-5. Set its **Execution Moment** to **Create -> After**. 
+5. Set its **Execution Moment** to **Create -> After**.
 
 6. Add the [*SQLIntegrateTask_V2.cs*](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/SQLTutorial/Scripts/SqlIntegrateTask_V2.cs) file as its only script file, with the Execution type **On-Premise System**.
 
     [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/11.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/11.png)
 
-7. **Save** the script. 
+7. **Save** the script.
 
-8. Go back to the application. 
+8. Go back to the application.
 
 9. Create a new Task by accessing **Task Management > Task > Create**.
 
@@ -206,14 +200,15 @@ Now, we are going to add the script that integrates the Task in the SQL database
                 ,[Completed]
           FROM [dbo].[Task]
 
-14. Identitfy the **Query Key Parameter** with: **ID**.
- 
+14. Identify the **Query Key Parameter** with: **ID**.
+
 15. In the **Script file**, upload the  *[SQLRemoteQuery_V2.cs](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/SQLTutorial/Scripts/SqlRemoteQuery_V2.cs)* file found in this tutorial's folder.
-    [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/5.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/5.png)
+
+    [![](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/26.png)](https://github.com/numbersbelieve/omnia/raw/master/media/SQLTutorial/Images/26.png)
 
 16. Save the External Entity.
 
 17. Go back to the application, and access the new list, through **Configurations > ExternalTask > List**, and see the task you just integrated.
 
 ## Next Steps
-You can continue the tutorials by performing [the HTML/XML tutorial](HTML-and-XML-Tutorial). 
+You can continue the tutorials by performing [the HTML/XML tutorial](HTML-and-XML-Tutorial).
