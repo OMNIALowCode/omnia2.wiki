@@ -1,4 +1,4 @@
-## [2.0.33](#2033)
+## [2.0.35](#2035)
 Release Date: 2017-04-11
 ### Fixes
 - Fixed issue listing entities when translations are missing.
@@ -12,6 +12,10 @@ Release Date: 2017-04-11
 - Fix issue with Date/Time parsing causing dates to be saved with the wrong hour.
 - Fix "Exists If" bindings not hiding things correctly.
 - Fix date parsing in Hidden attributes.
+- Fix issue not allowing to upload files from the context of a calendar.
+- Fix issue causing the default view always being year in a calendar.
+- Fix issue with calendars not using the correct external system.
+- Fix issue with sending invalid data to scripts when based on a dashboard.
 
 ### Features
 - Add checks to the platform to validate if its connectors are responding.
