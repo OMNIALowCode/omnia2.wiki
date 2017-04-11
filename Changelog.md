@@ -1,4 +1,4 @@
-## [2.0.35](#2035)
+## [2.0.39](#2039)
 Release Date: 2017-04-11
 ### Fixes
 - Fixed issue listing entities when translations are missing.
@@ -16,6 +16,8 @@ Release Date: 2017-04-11
 - Fix issue causing the default view always being year in a calendar.
 - Fix issue with calendars not using the correct external system.
 - Fix issue with sending invalid data to scripts when based on a dashboard.
+- Fix issue wrongly hiding dashboards.
+- Fix issue that only checked lists that did not have Dashboard Only set when verifying user privileges in the modeler.
 
 ### Features
 - Add checks to the platform to validate if its connectors are responding.
