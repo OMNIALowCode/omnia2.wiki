@@ -76,7 +76,7 @@ Download the JavaScript files that can be found in this tutorial's folder:
 3. Access **Other > Web Components** in the menu. Create a Web Component (**Add new** button in the context options in the bottom of the screen) with the name **Map**, and upload Map.js that you downloaded at the start of this tutorial. _Do not forget to include your API key!_
 
 4. Access **Entities > Agents** again, and edit the **Customer** agent.
-    4.1. In the **General** tab, add a **UIElement** with the Code and Name **ShippingMap**, of type **WebComponent**. Identify **IBANValidator** when selecting the Component.
+    4.1. In the **General** tab, add a **UIElement** with the Code and Name **ShippingMap**, of type **WebComponent**. Identify **Map** when selecting the Component.
 
     4.2. Make sure that the **Map** element, in **Interface**, is set to a Size of 10, so that it has its own row.
 
