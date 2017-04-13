@@ -1,4 +1,5 @@
 ## [2.0.42](#2042)
+Release Date: 2017-04-13
 ### Fixes
 - Review lists to have scrollable and dropup context options (to avoid situations such as where the options when editing an interaction would go 'below' the screen).
 - Review query processing to correctly disable the context options (e.g. Annul option being disabled but clickable).
