@@ -1,3 +1,17 @@
+## [2.0.40](#2040)
+Release Date: 2017-04-12
+### Fixes
+- Fix chart form not saving correctly the Date Filtering condition.
+- Review ExistsIf attributes not being hidden correctly when the formula returns false.
+- Fix "Get Entity Message" trigger.
+- Fix issue where navigating to a commitment or event in the Summary when modeling would not allow users to navigate to it again (would always stay "active").
+- Fix issue where triggers on a Date attribute would not execute when changing the date via the date picker.
+- Fix date conversion not using "strict" mode, causing certain date conversions to fail (e.g. 2011/01/01 getting parsed as 20/11/0101 in specific conditions).
+
+### Features
+- Added ability to redirect with parameters from a button UIElement.
+- The platform now evaluates Visible, ReadOnly and Exists condition in fields with Cardinality > 1
+
 ## [2.0.39](#2039)
 Release Date: 2017-04-11
 ### Fixes
