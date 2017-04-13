@@ -1,3 +1,12 @@
+## [2.0.42](#2042)
+### Fixes
+- Review lists to have scrollable and dropup context options.
+- Review query processing to correctly disable the context options (e.g. Annul option being disabled but clickable).
+
+### Features
+- Review tenant creation to allow for the tenant move tool to move tenants from older versions of the platform.
+
+
 ## [2.0.40](#2040)
 Release Date: 2017-04-12
 ### Fixes
