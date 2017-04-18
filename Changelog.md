@@ -1,9 +1,12 @@
-## [2.0.43](#2043)
-Release Date: 2017-04-17
+## [2.0.46](#2046)
+Release Date: 2017-04-18 <in development>
 ### Fixes
 - Correct cases of entities that were previously set as Hidden and, after removal of the Data Access option, were not able to be listed inside interactions.
 - Fix issue with evaluating privileges of a user with multiple roles, one of which is a Full Access role.
 - Fix tenant Get method to return a 404 "Not Found" when the tenant does not exist.
+- Fix issue with dashboard operations not being clickable.
+- Correct cases of tenants that were created with invalid translations, causing their list labels to show as empty.
+- Fix case of date conversion in formulas not allowing to set an attribute to  the same value it already has.
 
 ### Features
 - Allow for tenant creation via API to determine a Database Version. This allows the tenant move tool to move tenants from any version of the platform to any other version that has an **equal or higher** version number, as it will be able to create the destination tenant in the same version as the original one and then perform migrations on it.
