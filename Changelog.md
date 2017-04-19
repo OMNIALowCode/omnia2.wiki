@@ -1,5 +1,5 @@
 ## [2.0.46](#2046)
-Release Date: (in development)
+Release Date: 2017-04-19
 ### Fixes
 - Correct cases of entities that were previously set as Hidden and, after removal of the Data Access option, were not able to be listed inside interactions.
 - Fix issue with evaluating privileges of a user with multiple roles, one of which is a Full Access role.
