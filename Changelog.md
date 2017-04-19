@@ -1,3 +1,14 @@
+## [2.0.49](#2049)
+Release Date: 2017-04-19
+### Fixes
+- Fix usage of fields with cardinality N on Internet Explorer 11.
+- Fix issue with dashboard companies not loading on IE11.
+- Fix "Show inactive" not showing inactive entities.
+- Fix issue with buttons (i.e. calendar in Date type attributes) being hidden when an ExistsIf or VisibleIf condition is true.
+- Correct issue with executing scripts from dashboards based on interactions.
+- Fix initializing approvals from lists when an entity/interaction has multiple lists.
+- Fix "Show Dashboard" actions in triggers.
+
 ## [2.0.46](#2046)
 Release Date: 2017-04-19
 ### Fixes
