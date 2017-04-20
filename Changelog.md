@@ -1,5 +1,5 @@
 ## [2.0.50](#2050)
-Release Date: in development
+Release Date: 2017-04-20
 ### Fixes
 - Show errors that occur in modals (e.g. after using a "Show List" button).
 - Review the size of the notifications/operations dropdown in smaller browsers.
