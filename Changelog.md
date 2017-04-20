@@ -1,3 +1,11 @@
+## [2.0.50](#2050)
+Release Date: in development
+### Fixes
+- Show errors that occur in modals (e.g. after using a "Show List" button).
+- Review the size of the notifications/operations dropdown in smaller browsers.
+- Review the ability to remove/add files in approval stages so that, if the attribute is defined as Editable in that approval stage, you can change its files.
+- Fix issue with UI not respecting the column width defined in the Grid Size parameter in attributes of an event/commitment.
+
 ## [2.0.49](#2049)
 Release Date: 2017-04-19
 ### Fixes
