@@ -1,3 +1,13 @@
+## [2.0.52](#2052)
+Release Date: 2017-04-20
+### Fixes
+- Fix issue with sorting in external entities.
+- Fix issue with privileges being ignored in some cases.
+- Fix issue where a new line was not automatically added in grids.
+- Fix issue where date pickers could 'behind' the options bar in smaller screenss.
+- Fix issue where, in Internet Explorer 11, users could not input any text in filters inside a modal.
+- Fix execution of triggers via the context menu "add new" option in entity items, when editing a document.
+
 ## [2.0.50](#2050)
 Release Date: 2017-04-20
 ### Fixes
