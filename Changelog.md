@@ -4,7 +4,7 @@ Release Date: 2017-04-20
 - Fix issue with sort orders from the model not being interpreted correctly.
 - Fix issue with privileges being ignored in some cases.
 - Fix issue where a new line was not automatically added in grids.
-- Fix issue where date pickers could 'behind' the options bar in smaller screenss.
+- Fix issue where date pickers could go 'behind' the options bar in smaller screens.
 - Fix issue where, in Internet Explorer 11, users could not input any text in filters inside a modal.
 - Fix execution of triggers via the context menu "add new" option in entity items, when editing a document.
 
