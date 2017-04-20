@@ -1,7 +1,7 @@
 ## [2.0.52](#2052)
 Release Date: 2017-04-20
 ### Fixes
-- Fix issue with sorting in external entities.
+- Fix issue with sort orders from the model not being interpreted correctly.
 - Fix issue with privileges being ignored in some cases.
 - Fix issue where a new line was not automatically added in grids.
 - Fix issue where date pickers could 'behind' the options bar in smaller screenss.
