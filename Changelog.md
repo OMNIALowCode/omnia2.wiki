@@ -1,3 +1,12 @@
+## [2.0.53](#2053)
+Release Date: 2017-04-21
+### Fixes
+- Fix issue with updating menus via the Model Compare Tool where new items would not be added.
+- Fix issue where the Export CSV button was not shown in Internet Explorer.
+
+### Features
+- Review font size across application to 13px instead of 14.
+
 ## [2.0.52](#2052)
 Release Date: 2017-04-20
 ### Fixes
