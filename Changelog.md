@@ -1,8 +1,10 @@
-## [2.0.53](#2053)
+## [2.0.54](#2054)
 Release Date: 2017-04-21
 ### Fixes
 - Fix issue with updating menus via the Model Compare Tool where new items would not be added.
 - Fix issue where the Export CSV button was not shown in Internet Explorer.
+- Review table cell sizing due to an issue with Internet Explorer.
+- Fix issue where lists of Entity Items in interactions were only shown to "full access" users.
 
 ### Features
 - Review font size across application to 13px instead of 14.
