@@ -1,4 +1,4 @@
-## [2.0.56](#2056)
+## [2.0.57](#2057)
 Release Date: 2017-04-21
 ### Fixes
 - Fix issue with updating menus via the Model Compare Tool where new items would not be added.
