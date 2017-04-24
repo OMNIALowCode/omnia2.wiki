@@ -18,7 +18,7 @@ Download the JavaScript files that can be found in this tutorial's folder:
 
 1. [Validate IBAN](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/WebComponentsTutorial/WebComponents/IBANValidator.js) that will be used to validate the input data provided by the user, and compose a differently-styled form.
 
-2. [Map](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/WebComponentsTutorial/WebComponents/Map.js) 
+2. [Map](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/WebComponentsTutorial/WebComponents/Map.js) to embed a map from Google Maps. 
 
 **Obtain a Google API Key** and replace it in the Map.js file. Follow the [guide](https://developers.google.com/maps/documentation/embed/guide#api_key) Google provides.
 
@@ -73,7 +73,10 @@ Download the JavaScript files that can be found in this tutorial's folder:
 
 2. **Save** the **Customer** **Agent**.
 
-3. Access **Other > Web Components** in the menu. Create a Web Component (**Add new** button in the context options in the bottom of the screen) with the name **Map**, and upload Map.js that you downloaded at the start of this tutorial. _Do not forget to include your API key!_
+3. Access **Other > Web Components** in the menu. Create a Web Component (**Add new** button in the context options in the bottom of the screen) with the Code **Map**, and upload Map.js that you downloaded at the start of this tutorial. (if you want to use another code, you **have to** rename the WebComponents.Map object in the script to the code of your Web Component in the platform)
+
+_Do not forget to include your API key in the file before uploading!_ 
+
 
 4. Access **Entities > Agents** again, and edit the **Customer** agent.
 
