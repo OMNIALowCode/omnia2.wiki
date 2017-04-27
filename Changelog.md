@@ -13,8 +13,6 @@ Release Date: 2017-04-27
 - Hide the Schedule/Year views for interaction calendars on small devices, as they are unreadable on them.
 - Fix issue on scripts executing from interaction lists.
 - Review issues with value conversion causing boolean and numeric attributes to be sent as string to the API, causing JSON Schema validation errors.
-- Review the look of the lists displayed after using a Show List trigger action.
-- Review usage of attributes with cardinality > 1 and < N.
 
 ## [2.0.57](#2057)
 Release Date: 2017-04-21
