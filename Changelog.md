@@ -10,7 +10,7 @@ Release Date: 2017-04-27
    - "New" attributes cannot be added directly to a view, and must exist in the Default;
    - Adding an attribute in a non-default view just allows you to select which attributes from the Default view to copy over.
 - Fix issue where the lists component wasn't respecting the Take parameter defined in modeling.
-- Hide the Schedule view for interaction calendars on small devices, as it is unreadable on them.
+- Hide the Schedule/Year views for interaction calendars on small devices, as they are unreadable on them.
 - Fix issue on scripts executing from interaction lists.
 - Review issues with value conversion causing boolean and numeric attributes to be sent as string to the API, causing JSON Schema validation errors.
 - Review the look of the lists displayed after using a Show List trigger action.
