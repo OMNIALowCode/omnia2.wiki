@@ -1,3 +1,21 @@
+## [2.0.60](#2060)
+Release Date: 2017-04-27
+### Fixes
+- Review external entity list creation to respect the "CreateDefaultLists" parameter.
+- Review Reports to use the same logic as Scripts and Web Components:
+   - Physical Name represents where they are stored in the blob storage.
+   - FileName represents the name the user gave, and is what the files downloaded will be named.
+- Fix dashboard elements not displaying the Date selection buttons in some browsers.
+- Review adding attributes in non-default views to work like pre-2.0 behaviour:
+   - "New" attributes cannot be added directly to a view, and must exist in the Default;
+   - Adding an attribute in a non-default view just allows you to select which attributes from the Default view to copy over.
+- Fix issue where the lists component wasn't respecting the Take parameter defined in modeling.
+- Hide the Schedule view for calendars on small devices, as it is unreadable on them.
+- Fix issue on scripts executing from interaction lists.
+- Review issues with value conversion causing boolean and numeric attributes to be sent as string to the API, causing JSON Schema validation errors.
+- Review the look of the lists displayed after using a Show List trigger action.
+- Review attributes with cardinality > 1 and < N.
+
 ## [2.0.57](#2057)
 Release Date: 2017-04-21
 ### Fixes
