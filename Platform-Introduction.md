@@ -1,4 +1,4 @@
-##What is the OMNIA platform?
+## What is the OMNIA platform?
 The platform consists of a cloud-hosted application whose purpose is to allow anyone to model business-oriented computer applications without the need to write code.
 
 It allows you to quickly create prototypes of solutions to solve several problems, as well as an agile delivery of different versions of a solution to address the changes in requirements that may arise during the project development.
@@ -7,7 +7,7 @@ Development in the platform is done using a specific domain language, based on t
 
 By using this type of language (based on the economics and accounting theories), the platform allows modeling agents to describe solutions that are closer to the problem's domain and further from implementation issues. This ensures that it is easy to design an application if the user has limited computer science knowledge, but is highly specialized in the current problem's domain.
 
-##REA
+## REA
 The **REA (Resources, Events, Agents)** framework is focused on the development of accounting systems, centered on reporting the different economic events of an organization. It is based on the assumption of the existence of a limited number of concepts in all accounting software and that it is possible to design an easily adaptable application, without compromising the fulfillment of business rules. 
 
 The REA concepts are applied with the following interpretation in the platform:
@@ -28,7 +28,7 @@ These REA framework concepts are joined by some additional concepts brought by t
 
   * **Process:** allows you to group several interactions into business processes. This way, it is possible to create a logical organization of interactions of similar nature. 
 
-##Notifications and asynchronous requests
+## Notifications and asynchronous requests
 The platform handles communication through an asynchronous system, where changes made or documents submitted are first placed into a queue of **requests**, and then a separate component of the platform processes those requests.
 
 Users can see this through the notifications system, that represents the status of each submitted request through different colors:
