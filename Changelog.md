@@ -1,3 +1,20 @@
+## [2.0.64](#2064)
+Release Date: 2017-04-28
+### Fixes
+- Fix tenant area in Management's refresh button not working.
+- Fix Approval Trail screen not behaving correctly in mobile.
+- Show icons in Year view of event/commitment calendars.
+- Fix issue not allowing numeric values to be set as the Category of a calendar.
+- Review multi-level dropdowns to ensure the dropdown is always placed at the side of the previous level.
+- Fix filter popovers to ensure they do not open "out of the screen"
+
+### Features
+- Release Model Compare Tool v.1.0.42
+   - Supports Web Components.
+   - File comparison for Web Components, Scripts and Reports now compares contents of the files.
+   - Users are warned if lists in the source tenant have "Null" data types, as they will not be saved as "Null" in the destination.
+   - Various small bug fixes.
+
 ## [2.0.60](#2060)
 Release Date: 2017-04-27
 ### Fixes
