@@ -1,4 +1,4 @@
-Welcome to the myMIS.biz wiki!
+Welcome to the OMNIA wiki!
 
 This wiki contains a set of tutorials and documentation for the OMNIA Platform. 
 
