@@ -1,3 +1,15 @@
+## [2.0.70](#2070)
+### Fixes
+- Review DateTime conversion when exporting data to CSV.
+- Don't compose filter clauses using string replaces, to avoid failing in cases where a filter would have multiple instances of the same parameter but for different entities.
+- Avoid the username shown in top-right corner breaking tables when it was too long.
+- Ensure all cases where a picker could go 'outside' of the screen are scrollable.
+- Review translations for "Invalid Endpoint" error. 
+- Fix issue where switching between different commitments to fulfill in the same Import modal would not clear the previous commitments. 
+
+### Features
+- Add a message with legal information on Demo/Template tenants throughout the application.
+
 ## [2.0.64](#2064)
 Release Date: 2017-04-28
 ### Fixes
