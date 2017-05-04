@@ -1,4 +1,5 @@
 ## [2.0.70](#2070)
+Release Date: 2017-05-04
 ### Fixes
 - Review DateTime conversion when exporting data to CSV.
 - Don't compose filter clauses using string replaces, to avoid failing in cases where a filter would have multiple instances of the same parameter but for different entities.
