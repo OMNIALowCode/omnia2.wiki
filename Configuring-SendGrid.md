@@ -2,7 +2,7 @@
 
 2. Search for **SendGrid Email Delivery**. Click the Create button and a tab will open to configure the installation.
 
-3. Fill the available parameters. The Free tier allows to send up to 25 000 emails per month, and is what we recommend for subscriptions of our platform.
+3. Fill the available parameters. The Free tier allows to send up to 25 000 emails per month, and is what we recommend for new subscriptions of our platform, to be scaled up gradually as demand rises.
 
 4. When the deployment is complete, access the created resource. Make a note of the password you submitted in step 3, and the username that is displayed when you access **Keys** on the Azure portal.
 
