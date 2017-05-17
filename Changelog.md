@@ -1,3 +1,19 @@
+## [2.0.166](#20166)
+### Fixes
+- Reviewed the logic behind the way custom actions in lists are rendered, so that they work consistently in lists via menu, via a dashboard or via a "Show List" action.
+- Ensure that errors (e.g. required) are shown in groups that are hidden (fixed case where the error would not be shown if the entity/interaction had Tabbed Groups).
+- To ensure readable URLs and facilitate testing, the Management area now uses tenant's short codes instead of the GUID for its operations (edit/delete).
+- Code reorganization throughout the platform to improve testing functionality.
+- Fix issue where static External Links in menus were not shown.
+- Fixed issue where the modal window that opens to add new lines in small devices was not working correctly.
+- Reviewed loaders on the tenant creation screen stopping before the page was completely loaded.
+- Fixed issue where, in a scenario where a user adds approval stages / sets a new "To Approve" element where there was none, the platform would not allow old documents to be approved.
+
+### Features
+- Added a way to define the Max and Min length in any text-type attribute, to avoid situations where integrating into an external system could cause cutoffs (e.g. VARCHAR(x) in SQL).
+- Platform now allows, for External Entities, the Date Field in Dashboard Charts to be set to any attribute.
+
+
 ## [2.0.70](#2070)
 Release Date: 2017-05-04
 ### Fixes
