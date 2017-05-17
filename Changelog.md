@@ -1,4 +1,6 @@
 ## [2.0.166](#20166)
+Release Date: 2017-05-17
+
 ### Fixes
 - Reviewed the logic behind the way custom actions in lists are rendered, so that they work consistently in lists via menu, via a dashboard or via a "Show List" action.
 - Ensure that errors (e.g. required) are shown in groups that are hidden (fixed case where the error would not be shown if the entity/interaction had Tabbed Groups).
@@ -12,7 +14,6 @@
 ### Features
 - Added a way to define the Max and Min length in any text-type attribute, to avoid situations where integrating into an external system could cause cutoffs (e.g. VARCHAR(x) in SQL).
 - Platform now allows, for External Entities, the Date Field in Dashboard Charts to be set to any attribute.
-
 
 ## [2.0.70](#2070)
 Release Date: 2017-05-04
