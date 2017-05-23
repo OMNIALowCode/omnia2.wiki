@@ -5,15 +5,42 @@ Release Date: 2017-05-17
 - Reviewed the logic behind the way custom actions in lists are rendered, so that they work consistently in lists via menu, via a dashboard or via a "Show List" action.
 - Ensure that errors (e.g. required) are shown in groups that are hidden (fixed case where the error would not be shown if the entity/interaction had Tabbed Groups).
 - To ensure readable URLs and facilitate testing, the Management area now uses tenant's short codes instead of the GUID for its operations (edit/delete).
-- Code reorganization throughout the platform to improve testing functionality.
 - Fix issue where static External Links in menus were not shown.
 - Fixed issue where the modal window that opens to add new lines in small devices was not working correctly.
 - Reviewed loaders on the tenant creation screen stopping before the page was completely loaded.
 - Fixed issue where, in a scenario where a user adds approval stages / sets a new "To Approve" element where there was none, the platform would not allow old documents to be approved.
+- Avoid ability for users to add duplicated attributes in the modeler.
+- Review usage of "@Company" in Type Conditions:
+   - As @Company represents an attribute of the other entity, it was moved to the respective place;
+   - The attribute in the current entity that matches to @Company in the other is now editable outside of interactions.
+- Fix issue causing interaction lists to not allow users to edit the interaction.
+- Fixed issue causing Entity lists with the ability to perform a Contact Export to not load correctly.
+- Ensure "null" boolean values are treated as false in the UI.
+- Fix issue where, in an interaction with multiple grids in the Details, where more than one grid has Detail Elements, the first grid's detail elements would always be expanded.
+- The Management area now redirects to the users list when editing users.
+- Fix issue where the Amount and Quantity, if not changed in a connector script, would be updated to be 0 in the destination.
+- Review the dismiss notifications mechanism to clean data from the local storage.
+- Fix issue where, when removing an entity from a list, its operations were not disabled.
+- Fix issues making it impossible to model a Dashboard Chart based on an interaction or its dependents.
+- Fix issue where, if a "Required If" formula contained single quotes, the page would not load.
+- The list of the user's tenants is now refreshed on logout / login.
+- Fix issue causing the "Add new Line" condition to be wrongly evaluated when the first attribute of the line is ReadOnly.
+- Review the formula helper to allow selection of attributes from the document when in an event or commitment.
+- Fix issue introduced in 2.0.60 causing a wrongful database migration, making printing reports always print with the first RDLC file in the tenant.
+- Review tenant creation so that if an OEM brand is ommitted, does not create the tenant with a "null" OEMbrand, making the tenant impossible to use.
+- Review the way that the XSD Schema is downloaded for development of RDLCs, as it was based off a specific document instead of the interaction's schema.
+- Fix issue making it possible to add less entities than the cardinality defined, when a specific number was defined for cardinality.
+
 
 ### Features
 - Added a way to define the Max and Min length in any text-type attribute, to avoid situations where integrating into an external system could cause cutoffs (e.g. VARCHAR(x) in SQL).
 - Platform now allows, for External Entities, the Date Field in Dashboard Charts to be set to any attribute.
+- Code reorganization throughout the platform to improve testing functionality.
+- The "Get User Agent" UI Action now only displays agents that have the Allow Users property.
+- Unified the calculation of "Lock row if:" formulas on rows and "Read Only If:" formulas on columns:
+   - If either of the formulas is true, the attribute is locked.
+   - If both the formulas are false, the attribute is editable.
+- The "My Profile" screen now allows users to edit their Contact Email separately from their login email.
 
 ## [2.0.70](#2070)
 Release Date: 2017-05-04
