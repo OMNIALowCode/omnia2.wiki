@@ -10,9 +10,6 @@ Release Date: 2017-05-17
 - Reviewed loaders on the tenant creation screen stopping before the page was completely loaded.
 - Fixed issue where, in a scenario where a user adds approval stages / sets a new "To Approve" element where there was none, the platform would not allow old documents to be approved.
 - Avoid ability for users to add duplicated attributes in the modeler.
-- Review usage of "@Company" in Type Conditions:
-   - As @Company represents an attribute of the other entity, it was moved to the respective place;
-   - The attribute in the current entity that matches to @Company in the other is now editable outside of interactions.
 - Fix issue causing interaction lists to not allow users to edit the interaction.
 - Fixed issue causing Entity lists with the ability to perform a Contact Export to not load correctly.
 - Ensure "null" boolean values are treated as false in the UI.
