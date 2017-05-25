@@ -1,3 +1,13 @@
+## In Development
+### Fixes
+- Fixed issue where clicking the Submit for Approval button after submitting a previous command would allow for duplicate command submission.
+- Review conditional formatting not applying correctly in the 2.0 UI.
+- Fixed issue where it was possible to get "stuck" in the Import screen after closing it, where your choices would apply but the screen would stay dark.
+- Reviewed cases where an interaction has multiple calendars to ensure consistency.
+
+### Features
+- Reviewed the Approval Stages modeling to ensure that users always define a condition/approval user pair that has an empty condition, as a "default" option when none of the other conditions are true.
+
 ## [2.0.276](#20276)
 Release Date: 2017-05-17
 
