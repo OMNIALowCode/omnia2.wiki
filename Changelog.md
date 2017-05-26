@@ -4,9 +4,22 @@
 - Review conditional formatting not applying correctly in the 2.0 UI.
 - Fixed issue where it was possible to get "stuck" in the Import screen after closing it, where your choices would apply but the screen would stay dark.
 - Reviewed cases where an interaction has multiple calendars to ensure consistency.
+- Fix issue where script files wouldn't be deleted from the storage.
+- Fix the way type conditions for "@Company" were assigned in Other Entity attributes:
+    - If in an entity, now allows to select the attribute in the entity that corresponds to the company's code.
+    - Switched "@Company" to be in the column that represents the foreign entity.
+- Fix issues with removing connectors in the Management area from tenants that are already removed.
+- Forced the platform to ensure there is always at least one list without "Is Dashboard Only" for each entity, to avoid failure scenarios when using the lists in the Other Entity selector.
 
 ### Features
 - Reviewed the Approval Stages modeling to ensure that users always define a condition/approval user pair that has an empty condition, as a "default" option when none of the other conditions are true.
+- Reviewed the way Approval Stage codes are suggested to avoid creating duplicates (e.g. myCompany_Stage1 instead of Stage1)
+- Adjusted the modeling menu for interactions to have a more natural organization.
+- Reviewed the screen for entity items in small devices.
+- Improved error message shown when attempting to create an interaction when no company exists in the tenant.
+- Removed the "Visible If" formula in attributes where it wouldn't apply. Only applies to:
+   - Attributes in the document's header
+   - Attributes in commitments or events that are marked as "Detail Element".
 
 ## [2.0.276](#20276)
 Release Date: 2017-05-17
