@@ -1,4 +1,4 @@
-## In Development/Tests
+## [2.0.349](#20349)
 ### Fixes
 - Fixed issue where clicking the Submit for Approval button after submitting a previous command would allow for duplicate command submission.
 - Review conditional formatting not applying correctly in the 2.0 UI.
@@ -15,6 +15,8 @@
 - Forced the platform to ensure there is always at least one list without "Is Dashboard Only" for each entity, to avoid failure scenarios when using the lists in the Other Entity selector.
 - Review formula selectors to allow you to select attributes from parent/child transactional entities in subgrids.
 - Fix issue where, when refreshing a list, the loader would appear after the page had already started loading.
+- Fixed issue causing external entities to not have paging if they were in Dashboards.
+- Fix issue that made it impossible to switch between interaction lists.
 
 ### Features
 - Reviewed the Approval Stages modeling to ensure that users always define a condition/approval user pair that has an empty condition, as a "default" option when none of the other conditions are true.
