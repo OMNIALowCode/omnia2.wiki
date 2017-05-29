@@ -1,15 +1,20 @@
-## In Development
+## In Development/Tests
 ### Fixes
 - Fixed issue where clicking the Submit for Approval button after submitting a previous command would allow for duplicate command submission.
 - Review conditional formatting not applying correctly in the 2.0 UI.
 - Fixed issue where it was possible to get "stuck" in the Import screen after closing it, where your choices would apply but the screen would stay dark.
 - Reviewed cases where an interaction has multiple calendars to ensure consistency.
-- Fix issue where script files wouldn't be deleted from the storage.
+- Fix issue where script files wouldn't be deleted from the storage:
+    - When their parent scripts were deleted.
+    - When the files themselves were removed from the scripts.
+    - When their parent entity/interaction types were removed.
 - Fix the way type conditions for "@Company" were assigned in Other Entity attributes:
     - If in an entity, now allows to select the attribute in the entity that corresponds to the company's code.
     - Switched "@Company" to be in the column that represents the foreign entity.
 - Fix issues with removing connectors in the Management area from tenants that are already removed.
 - Forced the platform to ensure there is always at least one list without "Is Dashboard Only" for each entity, to avoid failure scenarios when using the lists in the Other Entity selector.
+- Review formula selectors to allow you to select attributes from parent/child transactional entities in subgrids.
+- Fix issue where, when refreshing a list, the loader would appear after the page had already started loading.
 
 ### Features
 - Reviewed the Approval Stages modeling to ensure that users always define a condition/approval user pair that has an empty condition, as a "default" option when none of the other conditions are true.
