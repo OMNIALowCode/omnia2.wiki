@@ -1,4 +1,10 @@
+## In Development
+### Fixes
+### Features
+- Reviewed the application to allow Demonstration tenants to only have a maximum of 10 users.
+
 ## [2.0.349](#20349)
+Release Date: 2017-05-29
 ### Fixes
 - Fixed issue where clicking the Submit for Approval button after submitting a previous command would allow for duplicate command submission.
 - Review conditional formatting not applying correctly in the 2.0 UI.
