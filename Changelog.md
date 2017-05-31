@@ -3,6 +3,13 @@
 ### Features
 - Reviewed the application to allow Demonstration tenants to only have a maximum of 10 users.
 
+## [2.0.369](#20369)
+Release Date: 2017-05-31
+### Fixes
+- Fixed issue where DateTime pickers could be rendered 'outside' of the screen's viewport.
+- Fix issue where boolean attributes were being overwritten by script executions even when not changed by them.
+- Fix usage of boolean filters in platform lists.
+
 ## [2.0.349](#20349)
 Release Date: 2017-05-29
 ### Fixes
