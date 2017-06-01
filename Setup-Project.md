@@ -4,7 +4,7 @@
 
 After you follow the steps above, the following window which will help you setup your scripting project will appear.
 
-[![](https://github.com/numbersbelieve/omnia/raw/master/media/OMNIAExtension/Images/SetupProject/Setup-BeforeAuthentication.png)](https://github.com/numbersbelieve/omnia/raw/master/media/OMNIAExtension/Images/SetupProject/Setup-Before Authentication.png)
+[![](https://github.com/numbersbelieve/omnia/raw/master/media/OMNIAExtension/Images/SetupProject/Setup-BeforeAuthentication.png)](https://github.com/numbersbelieve/omnia/raw/master/media/OMNIAExtension/Images/SetupProject/Setup-BeforeAuthentication.png)
 
 As it is possible to observe, there's four lists, in each you will be able to choose an item that will represent a configuration to your scripting project.
 
