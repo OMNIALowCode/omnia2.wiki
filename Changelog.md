@@ -1,7 +1,17 @@
 ## In Development
 ### Fixes
+- Corrected the previous revision to "@Company" to also work in triggered actions.
+- Reviewed the Demonstration/Template warning text.
+- Fix issues with obtaining the entity/interaction schemas in approval stages.
+- Fix issue causing conditional visibility conditions to not be applied correctly to Button UIElements.
+
 ### Features
-- Reviewed the application to allow Demonstration tenants to only have a maximum of 10 users.
+- Reviewed the application to allow Demonstration and Template tenants to only have a maximum of 10 users.
+    - All previously existing tenants under these conditions will have their excess users deactivated.
+- Reviewed the way that fields with "cannot use special characters" conditions are evaluated:
+   - Throughout the modeler, this means you must start with an alphabetic character and cannot use non-alphanumeric ones.
+   - In the management section, you are allowed to begin with a numeric character too.
+- When creating or editing a tenant, setting it to Full type will now force users to define a customer name and identification number.
 
 ## [2.0.369](#20369)
 Release Date: 2017-05-31
