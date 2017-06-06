@@ -1,4 +1,4 @@
-## In Development
+## [2.0.423](#20423)
 ### Fixes
 - Corrected the previous revision to "@Company" to also work in triggered actions.
 - Reviewed the Demonstration/Template warning text.
