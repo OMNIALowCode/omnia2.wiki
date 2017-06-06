@@ -4,6 +4,8 @@
 - Reviewed the Demonstration/Template warning text.
 - Fix issues with obtaining the entity/interaction schemas in approval stages.
 - Fix issue causing conditional visibility conditions to not be applied correctly to Button UIElements.
+- Reviewed the way errors are displayed in the UI, to ensure that the user never gets "An error has occurred" without any other details.
+- Fixed issue executing scripts from a list of Entity Items.
 
 ### Features
 - Reviewed the application to allow Demonstration and Template tenants to only have a maximum of 10 users.
