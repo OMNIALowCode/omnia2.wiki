@@ -1,3 +1,14 @@
+## In Development
+### Fixes
+- Fixed issue with Internet Explorer not allowing users to switch between calendar types.
+- Fixed issue where calendar events were not displayed in Firefox.
+- Fixed issue where the date filter button in dashboards was displaying the wrong date.
+- Fixed issue causing Unauthorized exceptions (i.e. from login having expired) to not display in the UI.
+
+### Features
+- Reviewed save buttons throughout the application to always show a loader.
+- Removed breadcrumbs throughout the application, and replaced them with a new structure that takes into account the design of the application. Manage and Modeler areas still use breadcrumbs, as their structure is static.
+
 ## [2.0.423](#20423)
 ### Fixes
 - Corrected the previous revision to "@Company" to also work in triggered actions.
