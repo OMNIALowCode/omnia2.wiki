@@ -1,7 +1,5 @@
 ## In Development
 ### Fixes
-- Fixed issue with Internet Explorer not allowing users to switch between calendar types.
-
 
 ### Features
 
@@ -12,6 +10,7 @@ Release Date: 2017-06-08
 - Fixed issue where calendar events were not displayed in Firefox.
 - Fixed issue where the date filter button in dashboards was displaying the wrong date.
 - Fixed issue causing Unauthorized exceptions (i.e. from login having expired) to not display in the UI.
+- Fixed issue with Internet Explorer not allowing users to switch between calendar types.
 
 ### Features
 - Reviewed save buttons throughout the application to always show a loader.
