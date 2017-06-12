@@ -18,6 +18,7 @@ Release Date: 2017-06-08
 - Removed breadcrumbs throughout the application, and replaced them with a new structure that takes into account the design of the application. Manage and Modeler areas still use breadcrumbs, as their structure is static.
 
 ## [2.0.423](#20423)
+Release Date: 2017-06-06
 ### Fixes
 - Corrected the previous revision to "@Company" to also work in triggered actions.
 - Reviewed the Demonstration/Template warning text.
