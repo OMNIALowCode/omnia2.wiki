@@ -1,8 +1,25 @@
 ## In Development
 ### Fixes
+- Fixed issues evaluating privileges:
+  - User could not see a document that they had submitted for approval unless they had explicit permissions for that approval stage.
+- Fixed invalid error message when attempting to reduce the maximum number of users to less than the current users.
+- Fixed issue where the "Demonstration account" warning banner was shown when switching from a Demonstration account to a Full account.
+- Reviewed the way script execution errors are displayed to add more clarity and information.
+- Fixed issue creating scripts for Agent entities.
+- Fixed bug causing validation formulas on boolean-type attributes to not work.
+- Fixed issue causing Date pickers to be able to appear "outside" of the screen on smaller screens, when in the first column of a row.
+- Reviewed scenario where multiple attempts to alter a document (i.e. annulling the same interaction in two separate tabs) would cause a "Contact Support" error to instead throw an understandable message to the user.
+- Fixed issue making it possible for the Model Comparison Tool to not be able to apply changes in interactions when the source interaction was from an older version of the platform.
+- Reviewed the User editing/creating form so as to not allow to define an empty name or contact email.
 
 ### Features
-
+- External System review:
+  - Allow Cloud-based scripts to be created without an External System type.
+- The Reporting mechanism in interactions now allows printing of information in Entity Items.
+- The tenant creation/editing screen was reviewed to make the Customer Data options more visible.
+- Updated the Model Comparison Tool to 1.0.43:
+ - Fixed issue with the available attributes in Approval Stages not being detected as a difference when they were the only difference.
+ - Now compatible with the changes to External Systems.
 
 ## [2.0.457](#20457)
 Release Date: 2017-06-08
