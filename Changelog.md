@@ -27,8 +27,8 @@ Release Date: 2017-06-14
 - The Reporting mechanism in interactions now allows printing of information in Entity Items.
 - The tenant creation/editing screen was reviewed to make the Customer Data options more visible.
 - Updated the Model Comparison Tool to 1.0.43:
- - Fixed issue with the available attributes in Approval Stages not being detected as a difference when they were the only difference.
- - Now compatible with the changes to External Systems.
+   - Fixed issue with the available attributes in Approval Stages not being detected as a difference when they were the only difference.
+   - Now compatible with the changes to External Systems.
 
 ## [2.0.457](#20457)
 Release Date: 2017-06-08
