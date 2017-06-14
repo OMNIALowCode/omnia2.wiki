@@ -11,10 +11,13 @@
 - Reviewed scenario where multiple attempts to alter a document (i.e. annulling the same interaction in two separate tabs) would cause a "Contact Support" error to instead throw an understandable message to the user.
 - Fixed issue making it possible for the Model Comparison Tool to not be able to apply changes in interactions when the source interaction was from an older version of the platform.
 - Reviewed the User editing/creating form so as to not allow to define an empty name or contact email.
+- Fixed issue causing it to be impossible to close calendar events after opening them, when editing a document that was in an approval stage (e.g. validating the status of a completed document).
+- Reviewed file download messages.
 
 ### Features
 - External System review:
   - Allow Cloud-based scripts to be created without an External System type.
+  - Reviewed the External Entity screen.
 - The Reporting mechanism in interactions now allows printing of information in Entity Items.
 - The tenant creation/editing screen was reviewed to make the Customer Data options more visible.
 - Updated the Model Comparison Tool to 1.0.43:
