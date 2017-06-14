@@ -1,4 +1,6 @@
 ## In Development
+
+## [2.0.553](#20553)
 ### Fixes
 - Fixed issues evaluating privileges:
   - User could not see a document that they had submitted for approval unless they had explicit permissions for that approval stage.
@@ -13,6 +15,9 @@
 - Reviewed the User editing/creating form so as to not allow to define an empty name or contact email.
 - Fixed issue causing it to be impossible to close calendar events after opening them, when editing a document that was in an approval stage (e.g. validating the status of a completed document).
 - Reviewed file download messages.
+- Fixed issue where a view that had no elements of an entity's entity items would not be accessible.
+- Fixed issues with reorganizing or deleting commitments/events would make their subgrids inconsistent.
+- Fixed issue where, when saving approval stages, the validation to ensure there is always a 'default' approver was overzealously denying some valid cases from being saved.
 
 ### Features
 - External System review:
