@@ -1,6 +1,7 @@
 ## In Development
 
 ## [2.0.553](#20553)
+Release Date: 2017-06-14
 ### Fixes
 - Fixed issues evaluating privileges:
   - User could not see a document that they had submitted for approval unless they had explicit permissions for that approval stage.
