@@ -1,4 +1,6 @@
-## In Development
+## [2.0.591](#20591)
+Release Date: 2017-06-20
+
 ### Fixes
 - Fixed issue causing Copy by Recurrence to fail on edits.
 - Fixed issue when, on the first time you logged in, a refresh was necessary to display the list of all the tenants you had access to.
