@@ -1,4 +1,17 @@
 ## In Development
+### Fixes
+- Fixed issue causing Copy by Recurrence to fail on edits.
+- Fixed issue when, on the first time you logged in, a refresh was necessary to display the list of all the tenants you had access to.
+- Fixed issue causing the Show Details option to not show up in the lines when on an approval or editing a closed document.
+- Fixed error visibility on calendars.
+- Fixed issue causing connector removal from a tenant to remove all the connectors from that tenant.
+- Fixed issue causing menu items to become unstable when their type was switched (i.e. item pointed to a dashboard and now points to a list of an entity).
+
+### Features
+- Global revision of several places in the platform to add more detailed errors and catching "contact support" messages to instead display what the user should be doing.
+- Added validation when creating lists that does not allow selecting the same column twice, which would cause an error when displaying it.
+- Revisions to connector storage, to improve stability and performance.
+
 
 ## [2.0.553](#20553)
 Release Date: 2017-06-14
