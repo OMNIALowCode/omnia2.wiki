@@ -1,3 +1,17 @@
+## [2.0.635](#20635)
+Release Date: 2017-06-22
+
+### Fixes
+- Reviewed error handling on creating interaction documents to display an error message when a wrong data type in a field was filled.
+- Fixed issue inactivating and re-activating a user when there were no Agent types set to Allow Users in a tenant.
+- Fix issue where the mouseover event in calendars was not shown (displaying the title of the event) in External Entity calendars.
+- Fixed the functionality of the "Show Details" button in small screens.
+- Reviewed logic behind the context menu in entity items in small screens, to allow users to use the Show Details option as well as add/delete/move the entity items.
+- Fixed issue where accessing an entity's list via a custom menu which had a List defined would have a loader block the screen permanently.
+
+### Features
+- Show List triggers now allow the usage of Commitment and Event lists.
+
 ## [2.0.591](#20591)
 Release Date: 2017-06-20
 
