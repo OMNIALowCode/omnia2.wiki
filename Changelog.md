@@ -1,4 +1,5 @@
 ## [2.0.638](#20638)
+Release Date: 2017-06-22
 ### Fixes
 - Reviewed error handling on creating interaction documents to display an error message when a wrong data type in a field was filled.
 - Fixed issue inactivating and re-activating a user when there were no Agent types set to Allow Users in a tenant.
