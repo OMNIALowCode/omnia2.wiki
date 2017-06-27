@@ -1,3 +1,12 @@
+## [2.0.665](#20665)
+Release Date: 2017-06-27
+### Fixes
+- Fixed issue not allowing creation of Charts for interaction types.
+- Fixed definition of Hidden entities to hide them correctly in the menu, as well as add them to the menu again if Hidden is removed.
+- Fixed issue where, when removing a single Approval Stage, it was possible for the already existing notifications for that type to be entirely removed and recalculated.
+- Fixed issue opening a list via a Show List action with defined Type Conditions.
+- Fixed issue causing the definition/reading of the Hidden property in external entities to be impossible.
+
 ## [2.0.638](#20638)
 Release Date: 2017-06-22
 ### Fixes
