@@ -1,3 +1,9 @@
+## [2.0.710](#20710)
+Release Date: 2017-06-28
+### Fixes
+- Fixed issue where it was not possible to edit non-external entities in the modeler after updating to version 2.0.665.
+- Fixed issue where notifications were not being sent when triggered by an Approval operation, under specific scenarios.
+
 ## [2.0.665](#20665)
 Release Date: 2017-06-27
 ### Fixes
