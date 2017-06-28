@@ -6,7 +6,9 @@ Release Date: 2017-06-28
 
 ## _[2.0.665 (REMOVED)](#20665)_
 Release Date: 2017-06-27
+
 Removed: 2017-06-28
+
 ### Fixes
 - Fixed issue not allowing creation of Charts for interaction types.
 - Fixed definition of Hidden entities to hide them correctly in the menu, as well as add them to the menu again if Hidden is removed.
