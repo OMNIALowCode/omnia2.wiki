@@ -4,8 +4,9 @@ Release Date: 2017-06-28
 - Fixed issue where it was not possible to edit non-external entities in the modeler after updating to version 2.0.665.
 - Fixed issue where notifications were not being sent when triggered by an Approval operation, under specific scenarios.
 
-## [2.0.665](#20665)
+## _[2.0.665 (REMOVED)](#20665)_
 Release Date: 2017-06-27
+Removed: 2017-06-28
 ### Fixes
 - Fixed issue not allowing creation of Charts for interaction types.
 - Fixed definition of Hidden entities to hide them correctly in the menu, as well as add them to the menu again if Hidden is removed.
