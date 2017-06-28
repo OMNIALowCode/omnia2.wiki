@@ -1,4 +1,4 @@
-## [2.0.710](#20710)
+## [2.0.715](#20715)
 Release Date: 2017-06-28
 ### Fixes
 - Fixed issue where it was not possible to edit non-external entities in the modeler after updating to version 2.0.665.
