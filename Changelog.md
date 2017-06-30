@@ -1,3 +1,15 @@
+## [2.0.746](#20746)
+Release Date: 2017-06-30
+### Fixes
+- Added validations to certain scenarios where an invalid query was performed (e.g. invalid filters in a list) so that the user gets an understandable message.
+- Fixed issue where it was possible to, in the menu, define a list for a process's children (e.g. an Event or Commitment) as the list to be opened in a menu entry, which would throw an error when using that entry.
+- Fixed issue where the Copy By Recurrence button was not being disabled in sub-grids, even when the associated formula should have disabled it.
+
+### Features
+- Improved testability of the platform by bringing more information to the HTML.
+- The default list of interactions is now generated with the Company Code, on top of the series and number, so that every interaction is immediately uniquely identifiable.
+- Improvements to the stability of the connector.
+
 ## [2.0.715](#20715)
 Release Date: 2017-06-28
 ### Fixes
