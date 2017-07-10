@@ -10,6 +10,6 @@ The OMNIA extension is a Visual Studio 2017 extension, designed to aid in develo
 
 [Publishing a script](Publish-Script)
 
-[Configure debug information](Debug-With)
+[Configuring the debug information](Debug-With)
 
-[Update a scripting file](Update-File)
+[Updating a scripting file](Update-File)
