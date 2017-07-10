@@ -1,3 +1,16 @@
+## In Development
+### Fixes
+- Fixed issue with changes not applying to the model in some scenarios, after script executions in interactions with transactional entities.
+
+### External System Review
+Completely reviewed the logic behind how external systems are represented in the platform and how scripts use them.
+- It is possible to define scripts that execute without an external system, if they execute on the cloud.
+- The script/company mapping is no longer hardcoded. Users can model this relation in any way they want - for example, having a single external system of type ExternalAPI whose code is defined as a Default Value, and getting another external system from the company's context.
+- Usage of multiple external systems / multiple external system types has been simplified.
+- The context dictionary scripts receieve is customizable.
+- Places that use scripts need to have an Other Entity > External System attribute that is used to identify the external system. In lists, this context is obtained automatically.
+
+
 ## [2.0.746](#20746)
 Release Date: 2017-06-30
 ### Fixes
