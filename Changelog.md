@@ -1,6 +1,11 @@
 ## In Development
 ### Fixes
 - Fixed issue with changes not applying to the model in some scenarios, after script executions in interactions with transactional entities.
+- Fixed issue removing entities whose lists/charts did not have any label.
+
+### Features
+- Updated the Model Compare Tool to 1.0.44, adding compatibility with the Get List triggers having information on the interactions and the external system review.
+- Updated the API Client DLL to allow connector creation and make External System creation easier.
 
 ### External System Review
 Completely reviewed the logic behind how external systems are represented in the platform and how scripts use them.
