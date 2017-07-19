@@ -1,7 +1,10 @@
-## In Development
+## [2.1.41](#2141)
+Release Date: 2017-07-19
 ### Fixes
 - Fixed issue with changes not applying to the model in some scenarios, after script executions in interactions with transactional entities.
 - Fixed issue removing entities whose lists/charts did not have any label.
+- Fixed issue where "Readonly" or "Readonlyif" attributes of File type would still let users remove or add files.
+- Fixed issue where editing an interaction with entity items would fail on save.
 
 ### Features
 - Updated the Model Compare Tool to 1.0.44, adding compatibility with the Get List triggers having information on the interactions and the external system review.
