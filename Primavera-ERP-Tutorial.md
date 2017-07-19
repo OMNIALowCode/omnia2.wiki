@@ -24,9 +24,11 @@ Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchas
 
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/PrimaveraTutorial/Images/1.png)](https://github.com/numbersbelieve/omnia/raw/master/media/PrimaveraTutorial/Images/1.png)
 
-3. Create at least one **Item** and **Supplier** whose codes in the platform match to codes that exist in the Primavera ERP system.
+3. Ensure that, in the **myCompany** entity, you have an attribute of type Other Entity > External System > Primavera. This attribute will be used for communication with the Primavera ERP.
 
-4.  Access the modeler, and create an external entity with the code **GetERPItem**. It should have the following parameters:
+4. Create at least one **Item** and **Supplier** whose codes in the platform match to codes that exist in the Primavera ERP system.
+
+5.  Access the modeler, and create an external entity with the code **GetERPItem**. It should have the following parameters:
 
   * **Query:**
 
@@ -41,6 +43,13 @@ Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchas
 
      Upload the [RemoteQuery.cs](https://raw.githubusercontent.com/numbersbelieve/omnia/master/media/PrimaveraTutorial/Scripts/RemoteQuery_V2.cs) file.
 
+  * **External System Type:**
+
+      Primavera
+
+  * **Executes on:**
+    On-premises System
+
   [![](https://github.com/numbersbelieve/omnia/raw/master/media/PrimaveraTutorial/Images/2.png)](https://github.com/numbersbelieve/omnia/raw/master/media/PrimaveraTutorial/Images/2.png)
 
   _If the connection to the database fails (for example, you did not connect the connector yet), you will see a Warning (yellow) notification (at the navigation bar), informing you that the default view for this external entity was not created._
@@ -49,15 +58,21 @@ Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchas
 
 5. Test the connector by accessing the external entity you just created and verifying if the list of articles shows up.
 
-6. Access the modeler again. Now we are going to write to the ERP instead of just reading. Access the interaction list, via Menu -> Process and Interactions, and open the context menu for the PurchaseRequest interaction.
+6. Access the modeler again. Now we are going to write to the ERP instead of just reading. Access the interaction list, via Menu -> Process and Interactions.
+
+7. Edit the **PurchaseRequest** interaction.
+
+7. Create an attribute with Code and Name **Primavera**, of type Other Entity > External System > Primavera. Make it not Visible.
+
+7. Edit the CompanyCode attribute. Add a triggered action to it with the code "GetPrimavera", that executes on change and obtains the Primavera attribute from the company, assigning it to the attribute in the interaction that you just created.
 
 7. Access **Configure Scripts** in the context menu, and use the **Add New** button to add a new script.
 
-8. Create an Extensibility Script named **PurchaseOrder** with the following configuration:
+8. Create an Extensibility Script named **Integrate Order** with the following configuration:
 
-  * **External System:**
+  * **External Systems:**
 
-    Primavera
+    Primavera type, using the Primavera attribute, set to "Use Instance Code"
 
   * **Action:**
 
