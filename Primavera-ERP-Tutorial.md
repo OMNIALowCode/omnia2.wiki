@@ -26,6 +26,8 @@ Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchas
 
 3. Ensure that, in the **myCompany** entity, you have an attribute of type Other Entity > External System > Primavera. This attribute will be used for communication with the Primavera ERP.
 
+    [![](https://github.com/numbersbelieve/omnia/raw/master/media/PrimaveraTutorial/Images/4.png)](https://github.com/numbersbelieve/omnia/raw/master/media/PrimaveraTutorial/Images/4.png)
+
 4. Create at least one **Item** and **Supplier** whose codes in the platform match to codes that exist in the Primavera ERP system.
 
 5.  Access the modeler, and create an external entity with the code **GetERPItem**. It should have the following parameters:
@@ -48,13 +50,14 @@ Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchas
       Primavera
 
   * **Executes on:**
-    On-premises System
 
-  [![](https://github.com/numbersbelieve/omnia/raw/master/media/PrimaveraTutorial/Images/2.png)](https://github.com/numbersbelieve/omnia/raw/master/media/PrimaveraTutorial/Images/2.png)
+      On-premises System
 
-  _If the connection to the database fails (for example, you did not connect the connector yet), you will see a Warning (yellow) notification (at the navigation bar), informing you that the default view for this external entity was not created._
+    [![](https://github.com/numbersbelieve/omnia/raw/master/media/PrimaveraTutorial/Images/2.png)](https://github.com/numbersbelieve/omnia/raw/master/media/PrimaveraTutorial/Images/2.png)
 
-  _Even after correcting the problem that caused the connection failure, creation of the list is necessary, otherwise the application will not reflect all the data in the SELECT. To create this view, access the Configure Lists option on the external entity, and add the Artigo and Descricao fields to the list you create._
+    _If the connection to the database fails (for example, you did not connect the connector yet), you will see a Warning (yellow) notification (at the navigation bar), informing you that the default view for this external entity was not created._
+
+    _Even after correcting the problem that caused the connection failure, creation of the list is necessary, otherwise the application will not reflect all the data in the SELECT. To create this view, access the Configure Lists option on the external entity, and add the Artigo and Descricao fields to the list you create._
 
 5. Test the connector by accessing the external entity you just created and verifying if the list of articles shows up.
 
@@ -64,7 +67,11 @@ Begin by following the [Modeling tutorial](Modeling-Tutorial). After the Purchas
 
 7. Create an attribute with Code and Name **Primavera**, of type Other Entity > External System > Primavera. Make it not Visible.
 
+    [![](https://github.com/numbersbelieve/omnia/raw/master/media/PrimaveraTutorial/Images/4.png)](https://github.com/numbersbelieve/omnia/raw/master/media/PrimaveraTutorial/Images/4.png)
+
 7. Edit the CompanyCode attribute. Add a triggered action to it with the code "GetPrimavera", that executes on change and obtains the Primavera attribute from the company, assigning it to the attribute in the interaction that you just created.
+
+    [![](https://github.com/numbersbelieve/omnia/raw/master/media/PrimaveraTutorial/Images/5.png)](https://github.com/numbersbelieve/omnia/raw/master/media/PrimaveraTutorial/Images/5.png)
 
 7. Access **Configure Scripts** in the context menu, and use the **Add New** button to add a new script.
 
