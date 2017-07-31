@@ -1,3 +1,9 @@
+## [2.1.48](#2148)
+Release Date: 2017-07-31
+### Fixes
+- Fixed migration that wouldn't handle scenarios where pre-external systems an interaction had a Default Value, requiring modelers to manually fix the migrated tenant.
+- Fixed issue where Redirection scripts would open a new window as if to download a file.
+
 ## [2.1.41](#2141)
 Release Date: 2017-07-19
 ### Fixes
