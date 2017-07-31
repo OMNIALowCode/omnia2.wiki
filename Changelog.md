@@ -3,6 +3,12 @@ Release Date: 2017-07-31
 ### Fixes
 - Fixed migration that wouldn't handle scenarios where pre-external systems an interaction had a Default Value, requiring modelers to manually fix the migrated tenant.
 - Fixed issue where Redirection scripts would open a new window as if to download a file.
+- Fixed scenario where using the entity picker in Internet Explorer would not send any value to the attribute.
+- Reviewed External System usage in interactions being hardcoded to use the CompanyCode field to determine the system.
+
+### Features
+- Updated the Model Compare Tool to 1.0.45, fixing the nomenclature of the downloaded scripts and fixing an issue with comparing Revert Approve scripts.
+
 
 ## [2.1.41](#2141)
 Release Date: 2017-07-19
