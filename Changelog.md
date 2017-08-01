@@ -1,4 +1,5 @@
-## In Development
+## [2.1.52]
+Release Data: 2017-08-01
 ### Fixes
 - Fixed external system migration that wouldn't handle scenarios where an interaction had a Default Value on its company, requiring modelers to manually add an onCreate trigger to obtain the external system.
 - Fixed issue where Redirection scripts would open a new window as if to download a file.
