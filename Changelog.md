@@ -1,3 +1,14 @@
+## [2.1.62](#2162)
+Release Data: 2017-08-03
+### Fixes
+- Removed the Retry policy that caused C# Cloud/Node scripts to attempt to execute multiple times if the first execution failed. Scripts now fail on the first time.
+- Fixed issue causing ID in interactions to not be set in the context of script executions under specific scenarios.
+- Fixed issue causing script changes to not apply to a model when the model had comment lines.
+- Fixed issue causing "Show List"-type triggers not opening a list if it was based off an External Entity.
+
+### Features
+- Add a way to apply filters to dashboard elements via Web Components.
+
 ## [2.1.52](#2152)
 Release Data: 2017-08-01
 ### Fixes
