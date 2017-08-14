@@ -4,7 +4,7 @@ Release Data: 2017-08-14
 ### Fixes
 - Fixed issue causing dashboard charts not to load correctly.
 - Fixed issue causing calendar filters sent via URL never to be applied.
-- Fixed issue not allowing to request a new license file for a connector.
+- Fixed issue not allowing to request a new license file for a connector from the Management portal.
 
 ## [2.1.62](#2162)
 Release Data: 2017-08-03
