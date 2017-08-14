@@ -1,5 +1,13 @@
+## [2.1.62](#2173)
+Release Data: 2017-08-14
+
+### Fixes
+- Fixed issue causing dashboard charts not to load correctly.
+- Fixed issue causing calendar filters sent via URL never to be applied.
+
 ## [2.1.62](#2162)
 Release Data: 2017-08-03
+
 ### Fixes
 - Removed the Retry policy that caused C# Cloud/Node scripts to attempt to execute multiple times if the first execution failed. Scripts now fail on the first time.
 - Fixed issue causing ID in interactions to not be set in the context of script executions under specific scenarios.
