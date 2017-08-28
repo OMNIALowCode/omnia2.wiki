@@ -1,5 +1,5 @@
 ## [2.1.79](#2179)
-Release Data: 2017-08-14
+Release Date: 2017-08-14
 
 ### Fixes
 - Fixed issue causing dashboard charts not to load correctly.
@@ -7,7 +7,7 @@ Release Data: 2017-08-14
 - Fixed issue not allowing to request a new license file for a connector from the Management portal.
 
 ## [2.1.62](#2162)
-Release Data: 2017-08-03
+Release Date: 2017-08-03
 
 ### Fixes
 - Removed the Retry policy that caused C# Cloud/Node scripts to attempt to execute multiple times if the first execution failed. Scripts now fail on the first time.
@@ -19,7 +19,8 @@ Release Data: 2017-08-03
 - Add a way to apply filters to dashboard elements via Web Components.
 
 ## [2.1.52](#2152)
-Release Data: 2017-08-01
+Release Date: 2017-08-01
+
 ### Fixes
 - Fixed external system migration that wouldn't handle scenarios where an interaction had a Default Value on its company, requiring modelers to manually add an onCreate trigger to obtain the external system.
 - Fixed issue where Redirection scripts would open a new window as if to download a file.
