@@ -1,5 +1,5 @@
-## [2.1.79](#2179)
-Release Date: 2017-08-14
+## [2.1.94](#2194)
+Release Date: 2017-09-04
 
 ### Fixes
 - Reviewed the way calendar events are grouped.
