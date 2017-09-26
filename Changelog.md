@@ -1,3 +1,9 @@
+## [2.1.104](#21104)
+Release Date: 2017-09-26
+
+### Features
+- Added logic to manage entity items via script when an interaction/entity is edited/created.
+
 ## [2.1.94](#2194)
 Release Date: 2017-09-04
 
