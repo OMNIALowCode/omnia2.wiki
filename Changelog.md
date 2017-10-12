@@ -1,3 +1,10 @@
+## [2.1.109](#21109)
+Release Date: 2017-10-12
+
+### Fixes
+- Fixed calendars loading issue on dashboards.
+- Fixed issue on users creation, when user has multiple agents associated.
+
 ## [2.1.104](#21104)
 Release Date: 2017-09-26
 
