@@ -1,3 +1,14 @@
+## [2.1.121](#21121)
+Release Date: 2017-10-18
+
+### Features
+- Tenants statistics available on Management Area now contain number of Web Components.
+
+### Fixes
+- Fixed script differences application on items, when there are multiple item types.
+- Reviewed entity data sent to scripts before approval and before update.
+
+
 ## [2.1.109](#21109)
 Release Date: 2017-10-12
 
