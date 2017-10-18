@@ -1,3 +1,10 @@
+## [2.1.123](#21123)
+Release Date: 2017-10-18
+
+### Fixes
+- Reviewed file upload controls to work properly with iOS
+- Fixed issue on tenant image update.
+
 ## [2.1.121](#21121)
 Release Date: 2017-10-18
 
