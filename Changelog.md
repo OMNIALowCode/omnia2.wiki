@@ -1,3 +1,9 @@
+## [2.1.129](#21129)
+Release Date: 2017-10-26
+
+### Fixes
+- Fixed script execution issue on tenant creation
+
 ## [2.1.123](#21123)
 Release Date: 2017-10-18
 
