@@ -1,3 +1,9 @@
+## [2.1.135](#21135)
+Release Date: 2017-10-31
+
+### Fixes
+- Fixed calendar navigation issue on non-UTC timezones
+
 ## [2.1.129](#21129)
 Release Date: 2017-10-26
 
