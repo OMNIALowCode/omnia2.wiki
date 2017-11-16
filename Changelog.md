@@ -1,3 +1,12 @@
+## [2.1.137](#21137)
+Release Date: 2017-11-16
+
+### Fixes
+- Reviewed commitments and events grids, so that an empty combo is not shown when comments are not allowed.
+- Fixed Roles issue where view privileges were not being updated correctly
+- Fixed user profile issue that allowed the user to change its login email
+- Reviewed forgot password operation so that the email is sent to the user contact email
+
 ## [2.1.135](#21135)
 Release Date: 2017-10-31
 
