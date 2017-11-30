@@ -1,3 +1,10 @@
+## [2.1.139](#21139)
+Release Date: 2017-11-30
+
+### Fixes
+- Reviewed lists render, so that the number of records shown by page is respected.
+- Reviewed export of lists as CSV, so that the filters applied by the user on columns are considered on file creation.
+
 ## [2.1.137](#21137)
 Release Date: 2017-11-16
 
