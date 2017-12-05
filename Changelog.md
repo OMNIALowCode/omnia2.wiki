@@ -1,3 +1,11 @@
+## [2.1.140](#21140)
+Release Date: 2017-12-05
+
+### Fixes
+- Reviewed lists render, so that lists without operations are shown correctly
+- Reviewed filter composal on external entity queries, so that filters are processed correctly when they have multiple clauses depending on logged user information
+
+
 ## [2.1.139](#21139)
 Release Date: 2017-11-30
 
