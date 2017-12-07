@@ -1,3 +1,9 @@
+## [2.1.142](#21142)
+Release Date: 2017-12-07
+
+### Fixes
+- Reviewed user update on cloud scripts, so that the users can be activated on API requests
+
 ## [2.1.141](#21141)
 Release Date: 2017-12-05
 
