@@ -1,3 +1,10 @@
+## [2.1.144](#21144)
+Release Date: 2017-12-13
+
+### Fixes
+- Reviewed handling of reconnections by invalid connectors, so that the number of retries is decreased and a proper message is logged
+
+
 ## [2.1.142](#21142)
 Release Date: 2017-12-07
 
