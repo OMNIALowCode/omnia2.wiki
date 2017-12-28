@@ -1,3 +1,11 @@
+## [2.1.145](#21145)
+Release Date: 2017-12-28
+
+### Fixes
+- Fixed issue on decimal part precision for negative values
+- Fixed issue on logout when user is not associated to a tenant
+- Reviewed queries to external systems to improve performance
+
 ## [2.1.144](#21144)
 Release Date: 2017-12-13
 
