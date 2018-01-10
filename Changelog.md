@@ -1,3 +1,10 @@
+## [2.1.146](#21146)
+Release Date: 2018-01-10
+
+### Fixes
+- Fixed issue on companies removal
+- Reviewed pagination and order from tenants and users lists on management 
+
 ## [2.1.145](#21145)
 Release Date: 2017-12-28
 
