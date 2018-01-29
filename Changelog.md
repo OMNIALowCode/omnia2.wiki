@@ -1,3 +1,9 @@
+## [2.1.149](#21149)
+Release Date: 2018-01-29
+
+### Features
+- It is now possible to view Entity Items lists on button click
+
 ## [2.1.146](#21146)
 Release Date: 2018-01-10
 
