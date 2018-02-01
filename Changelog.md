@@ -1,3 +1,10 @@
+## [2.1.150](#21150)
+Release Date: 2018-01-31
+
+### Fixes
+- Fixed issue on privileges evaluation for MisEntityItems lists, so that they are available on button clicks
+- Fixed external system issue on scripts executed from dashboard lists
+
 ## [2.1.149](#21149)
 Release Date: 2018-01-29
 
