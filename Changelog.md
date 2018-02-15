@@ -1,3 +1,12 @@
+## [2.1.152](#21152)
+Release Date: 2018-02-15
+
+### Fixes
+- Fixed issue on privileges evaluation to discard filter evaluation when user has a security role without filters
+- Fixed calendar issue to disallow users to add new entries outside the calendar range
+- Fixed calendar issue so that the default date is respected when the requests are edited
+
+
 ## [2.1.150](#21150)
 Release Date: 2018-01-31
 
