@@ -2,7 +2,7 @@
 Release Date: 2018-02-28
 
 ### Features
-- Addition of new features to ensure applications developed on OMNIA Platform are GDPR Compliant
+- Addition of new features to ensure applications developed on OMNIA Platform are GDPR Compliant:
   * Modeling: attributes and list columns can be identified as containing sensitive information
   * Application: Users can now execute the right to forget sensitive information
   * Logging: Accesses to OMNIA Platform and its information are logged and can be consulted
