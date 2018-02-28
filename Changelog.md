@@ -1,3 +1,15 @@
+## [2.2.1](#221)
+Release Date: 2018-02-28
+
+### Features
+- Addition of new features to ensure applications developed on OMNIA Platform are GDPR Compliant
+* Modeling: attributes and list columns can be identified as containing sensitive information
+* Application: Users can now execute the right to forget sensitive information
+* Logging: Accesses to OMNIA Platform and its information are logged and can be consulted
+
+### Fixes
+- Fixed issue on date filters located on commitments and events grids
+
 ## [2.1.152](#21152)
 Release Date: 2018-02-15
 
