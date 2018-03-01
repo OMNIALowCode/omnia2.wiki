@@ -1,3 +1,10 @@
+## [2.2.4](#224)
+Release Date: 2018-03-01
+
+### Fixes
+- Fixed issue on removal of Entity Items on approval operations
+- Fixed issue on calendar event addition on calendar end date
+
 ## [2.2.1](#221)
 Release Date: 2018-02-28
 
