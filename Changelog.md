@@ -1,3 +1,10 @@
+## [2.2.5](#225)
+Release Date: 2018-03-02
+
+### Fixes
+- Fixed issue on date picker availability when attribute has a read-only formula
+- Fixed issue on triggers execution on date attributes
+
 ## [2.2.4](#224)
 Release Date: 2018-03-01
 
