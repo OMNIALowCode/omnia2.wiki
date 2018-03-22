@@ -1,3 +1,10 @@
+## [2.2.7](#227)
+Release Date: 2018-03-21
+
+### Fixes
+- Fixed concurrency issue on interactions and entities processing
+- Fixed issue on external systems identified on lists
+
 ## [2.2.5](#225)
 Release Date: 2018-03-02
 
