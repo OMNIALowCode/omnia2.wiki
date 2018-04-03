@@ -1,3 +1,9 @@
+## [2.2.9](#229)
+Release Date: 2018-04-03
+
+### Fixes
+- Fixed issue on documents script changes application 
+
 ## [2.2.7](#227)
 Release Date: 2018-03-21
 
