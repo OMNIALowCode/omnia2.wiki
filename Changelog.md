@@ -1,3 +1,10 @@
+## [2.2.10](#2210)
+Release Date: 2018-04-27
+
+### Fixes
+- Fixed issue on Entity Items reorder
+- Fixed issue on visibility of number series lookup on documents
+
 ## [2.2.9](#229)
 Release Date: 2018-04-03
 
