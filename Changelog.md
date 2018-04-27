@@ -4,6 +4,8 @@ Release Date: 2018-04-27
 ### Fixes
 - Fixed issue on Entity Items reorder
 - Fixed issue on visibility of number series lookup on documents
+- Fixed report print issue on "Save and Print" documents operation
+- Fixed overzealous privileges evaluation when user has multiple roles
 
 ## [2.2.9](#229)
 Release Date: 2018-04-03
