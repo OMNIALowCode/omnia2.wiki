@@ -7,6 +7,7 @@ Release Date: 2018-05-09
 - Reviewed text areas height, so that more data is visible
 - Fixed favorites duplication issue
 - List operations are now disabled when approval is being processed
+- Fixed calendar range issue on queries
 
 ## [2.2.10](#2210)
 Release Date: 2018-04-27
