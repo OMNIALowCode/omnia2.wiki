@@ -1,3 +1,13 @@
+## [2.2.12](#2212)
+Release Date: 2018-05-09
+
+### Fixes
+- Fixed issue on xlsx files decrypt
+- Fixed issue on web components attribute modeling
+- Reviewed text areas height, so that more data is visible
+- Fixed favorites duplication issue
+- List operations are now disabled when approval is being processed
+
 ## [2.2.10](#2210)
 Release Date: 2018-04-27
 
