@@ -1,3 +1,10 @@
+## [2.2.14](#2214)
+Release Date: 2018-05-22
+
+### Fixes
+- Increased connector requests size limit, so that larger entities can be sent to scripts
+- Fixed issue on menus modeling when entities have single quotes
+
 ## [2.2.13](#2213)
 Release Date: 2018-05-09
 
