@@ -1,3 +1,11 @@
+## [2.2.16](#2216)
+Release Date: 2018-06-01
+
+### Fixes
+- Fixed issue on Entity Items number of records validation
+- Fixed issue on required attribute validation for references with cardinality > 1
+- Fixed issue on approval note visibility when a script is executed
+
 ## [2.2.15](#2215)
 Release Date: 2018-05-22
 
