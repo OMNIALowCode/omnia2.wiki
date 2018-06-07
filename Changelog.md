@@ -1,3 +1,9 @@
+## [2.2.18](#2218)
+Release Date: 2018-06-07
+
+### Fixes
+- Fixed issue files download issue on Internet Explorer 11
+
 ## [2.2.16](#2216)
 Release Date: 2018-06-01
 
