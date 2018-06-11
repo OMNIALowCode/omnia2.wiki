@@ -1,3 +1,10 @@
+## [2.2.20](#2220)
+Release Date: 2018-06-11
+
+### Fixes
+- Fixed web components load issue on dashboards
+- Fixed approval of entities that contain attributes with cardinality > 1
+
 ## [2.2.18](#2218)
 Release Date: 2018-06-07
 
