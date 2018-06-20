@@ -1,3 +1,11 @@
+## [2.2.21](#2221)
+Release Date: 2018-06-20
+
+### Fixes
+- Fixed issue on entity items list creation on modeler
+- Fixed issue on conditional visibility result application on attributes with cardinality > 1
+- Fixed issue on calendar default date on edit and approve operations
+
 ## [2.2.20](#2220)
 Release Date: 2018-06-11
 
