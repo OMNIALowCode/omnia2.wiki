@@ -1,3 +1,9 @@
+## [2.2.23](#2223)
+Release Date: 2018-07-04
+
+### Fixes
+- Fixed issue on foreign entity filters when multiple conditions are applied
+
 ## [2.2.21](#2221)
 Release Date: 2018-06-20
 
