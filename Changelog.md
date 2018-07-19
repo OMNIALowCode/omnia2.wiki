@@ -1,3 +1,10 @@
+## [2.2.24](#2224)
+Release Date: 2018-07-19
+
+### Fixes
+- Fixed issue on download of files that have single quotes on its name
+- Fixed issue on "Formula" trigger actions, so that multiple attributes can be set with formula result
+
 ## [2.2.23](#2223)
 Release Date: 2018-07-04
 
