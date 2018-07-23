@@ -1,3 +1,10 @@
+## [2.2.25](#2225)
+Release Date: 2018-07-23
+
+### Fixes
+- Fixed issue on interactions removal modeler option
+- Fixed issue on list filters for value pair columns
+
 ## [2.2.24](#2224)
 Release Date: 2018-07-19
 
