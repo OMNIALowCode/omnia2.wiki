@@ -1,3 +1,9 @@
+## [2.2.28](#2228)
+Release Date: 2018-08-01
+
+### Fixes
+- Fixed issue on export of lists with dimensions
+
 ## [2.2.25](#2225)
 Release Date: 2018-07-23
 
