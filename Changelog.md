@@ -1,3 +1,10 @@
+## [2.2.34](#2234)
+Release Date: 2018-08-29
+
+### Fixes
+- Fixed issue on attributes availability on approval stages
+- Fixed issue on navigation between calendar months
+
 ## [2.2.28](#2228)
 Release Date: 2018-08-01
 
