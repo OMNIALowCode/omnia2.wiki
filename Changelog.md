@@ -1,3 +1,10 @@
+## [2.2.37](#2237)
+Release Date: 2018-09-21
+
+### Fixes
+- Fixed issue on items row number availability on queries
+- Fixed issue on external systems trigger actions
+
 ## [2.2.34](#2234)
 Release Date: 2018-08-29
 
