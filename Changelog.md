@@ -1,3 +1,10 @@
+## [2.2.39](#2239)
+Release Date: 2018-10-09
+
+### Fixes
+- Fixed issue on file uploads during approval process
+- Fixed issue on value pairs availability on list filters
+
 ## [2.2.38](#2238)
 Release Date: 2018-09-21
 
