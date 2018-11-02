@@ -1,3 +1,10 @@
+## [2.2.40](#2240)
+Release Date: 2018-11-02
+
+### Fixes
+- Reviewed file download so that on iOS images are opened on a new tab
+- Fixed issue on Calendar configuration limits for interactions
+
 ## [2.2.39](#2239)
 Release Date: 2018-10-09
 
