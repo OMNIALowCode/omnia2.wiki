@@ -1,3 +1,9 @@
+## [2.2.41](#2241)
+Release Date: 2018-11-21
+
+### Fixes
+- Fixed issue on file download from iOS devices
+
 ## [2.2.40](#2240)
 Release Date: 2018-11-02
 
