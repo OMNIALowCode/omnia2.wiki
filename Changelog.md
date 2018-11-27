@@ -1,3 +1,9 @@
+## [2.2.42](#2242)
+Release Date: 2018-11-27
+
+### Fixes
+- Fixed date ranges on list data export
+
 ## [2.2.41](#2241)
 Release Date: 2018-11-21
 
