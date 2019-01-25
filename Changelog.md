@@ -1,3 +1,10 @@
+## [2.2.43](#2243)
+Release Date: 2019-01-25
+
+### Fixes
+- Fixed available languages issue on Reports modeling
+- Fixed issue on full access users privileges evaluation
+
 ## [2.2.42](#2242)
 Release Date: 2018-11-27
 
