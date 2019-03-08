@@ -1,3 +1,9 @@
+## [2.2.47](#2247)
+Release Date: 2019-03-08
+
+### Fixes
+- Fixed issue on files download triggered by scripts
+
 ## [2.2.43](#2243)
 Release Date: 2019-01-25
 
