@@ -1,3 +1,9 @@
+## [2.2.50](#2250)
+Release Date: 2019-04-01
+
+### Fixes
+- Fixed issue on calendar when first record is registered on last period day
+
 ## [2.2.47](#2247)
 Release Date: 2019-03-08
 
