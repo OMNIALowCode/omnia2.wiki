@@ -1,3 +1,10 @@
+## [2.2.52](#2252)
+Release Date: 2019-04-24
+
+### Fixes
+- Fixed issue on rendering of MisEntityItems on Calendars
+- Fixed issue on list operation links for MisEntityItems lists on Dashboards
+
 ## [2.2.50](#2250)
 Release Date: 2019-04-01
 
