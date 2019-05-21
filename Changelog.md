@@ -1,3 +1,10 @@
+## [2.2.54](#2254)
+Release Date: 2019-05-21
+
+### Fixes
+- Fixed issue on Calendars export
+- Fixed issue on export of lists of external entities
+
 ## [2.2.52](#2252)
 Release Date: 2019-04-24
 
