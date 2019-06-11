@@ -1,3 +1,10 @@
+## [2.2.55](#2255)
+Release Date: 2019-06-11
+
+### Fixes
+- Fixed issue on interactions data sent to scripts through UI
+- Fixed issue on handling of files on entity items that are part of an interaction
+
 ## [2.2.54](#2254)
 Release Date: 2019-05-21
 
