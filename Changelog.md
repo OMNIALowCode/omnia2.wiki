@@ -1,3 +1,11 @@
+## [2.2.58](#2258)
+Release Date: 2019-08-21
+
+### Fixes
+- Fixed issue on calendar export as CSV
+- Fixed issue on list filters when column references an foreign entity
+- Fixed issue on formula execution on Chrome, when browser culture is set as "portugues(portugal)"
+
 ## [2.2.55](#2255)
 Release Date: 2019-06-11
 
