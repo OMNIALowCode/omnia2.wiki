@@ -1,3 +1,9 @@
+## [2.2.59](#2259)
+Release Date: 2019-09-09
+
+### Fixes
+- Fixed issue on RequiredIf condition evaluation on attributes of cardinality >1
+
 ## [2.2.58](#2258)
 Release Date: 2019-08-21
 
