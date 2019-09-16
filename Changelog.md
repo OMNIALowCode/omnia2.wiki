@@ -1,3 +1,28 @@
+## [2.2.62](#2262)
+
+### Features
+- Added the possibility of modeling Javascript code to be executed on the browser, when creating or editing an entity.
+  This code can be added on Interactions, Agents, Resources and User Defined Entities, by editing that Entity Type and accessing option "UI Scripts".
+
+  The code added must obey the following rules:
+    * All code has to be within a Javascript function named initialize, with the following signature:
+      
+        function initialize(renderForm, model)
+
+      This function will be called by the platform when loading the form, before it is rendered.
+
+    * To render the form after initialize code is executed, a function renderForm must be called, as it follows:
+
+        renderForm(model)
+
+A simple example that will show an alert and then render the form:
+
+        function initialize(renderForm, model){
+            alert("Hello World!");
+            
+            renderForm(model);
+        }
+
 ## [2.2.59](#2259)
 Release Date: 2019-09-09
 
