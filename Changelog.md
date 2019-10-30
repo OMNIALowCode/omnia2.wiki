@@ -1,4 +1,11 @@
+## [2.2.63](#2263)
+Release Date: 2019-10-30
+
+### Fixes
+- Fixed issue on association of users to tenants, when administrator is changed
+
 ## [2.2.62](#2262)
+Release Date: 2019-09-15
 
 ### Features
 - Added the possibility of modeling Javascript code to be executed on the browser, when creating or editing an entity.
