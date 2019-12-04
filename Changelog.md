@@ -1,3 +1,10 @@
+## [2.2.65](#2265)
+Release Date: 2019-12-04
+
+### Fixes
+- Reviewed suggestion of revert emails to consider the address of the user responsible for the revert
+- Fixed issue on recover of interactions with entity items
+
 ## [2.2.63](#2263)
 Release Date: 2019-10-30
 
