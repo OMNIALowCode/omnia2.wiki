@@ -1,3 +1,12 @@
+## [2.2.71](#2271)
+Release Date: 2019-12-23
+
+### Features
+- New Calendar view: Week Scheduler
+
+### Fixes
+- Fixed issue on calendar events tooltips visibility
+
 ## [2.2.65](#2265)
 Release Date: 2019-12-04
 
