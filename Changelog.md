@@ -1,3 +1,9 @@
+## [2.2.73](#2273)
+Release Date: 2020-01-23
+
+### Fixes
+- Fixed issue on entities and interactions recover when operation fails
+
 ## [2.2.71](#2271)
 Release Date: 2019-12-23
 
