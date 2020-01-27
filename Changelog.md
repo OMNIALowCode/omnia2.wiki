@@ -1,3 +1,9 @@
+## [2.2.74](#2274)
+Release Date: 2020-01-27
+
+### Fixes
+- Fixed issue on list filters styles and usage
+
 ## [2.2.73](#2273)
 Release Date: 2020-01-23
 
