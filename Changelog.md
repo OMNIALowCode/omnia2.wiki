@@ -1,3 +1,13 @@
+## [2.2.78](#2278)
+Release Date: 2020-03-03
+
+### Features/Improvements
+- Allow revert notes to be sent on emails
+- List Filters: "Contains" is now the first option
+
+### Fixes
+- Fixed performance issue when user has more than 50 notifications on browser
+
 ## [2.2.74](#2274)
 Release Date: 2020-01-27
 
