@@ -1,3 +1,9 @@
+## [2.2.79](#2279)
+Release Date: 2020-03-20
+
+### Fixes
+- Fixed list export to CSV to consider order by columns correctly
+
 ## [2.2.78](#2278)
 Release Date: 2020-03-03
 
