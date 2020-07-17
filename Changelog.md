@@ -1,3 +1,9 @@
+## [2.2.92](#2292)
+Release Date: 2020-07-17
+
+### Fixes
+- Review numeric numbers parsing when decimal/thousands separator is a blank space
+
 ## [2.2.79](#2279)
 Release Date: 2020-03-20
 
