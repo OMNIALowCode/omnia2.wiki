@@ -1,3 +1,10 @@
+## [2.2.93](#2293)
+Release Date: 2020-07-20
+
+### Fixes
+- Calendar: Fix duplicate records issue
+- Calendar: Fix navigation between periods on month and week views
+
 ## [2.2.92](#2292)
 Release Date: 2020-07-17
 
