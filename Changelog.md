@@ -1,3 +1,9 @@
+## [2.2.95](#2295)
+Release Date: 2020-08-04
+
+### Features/Improvements
+- Save selected External Systems on browser Local Storage
+
 ## [2.2.93](#2293)
 Release Date: 2020-07-20
 
