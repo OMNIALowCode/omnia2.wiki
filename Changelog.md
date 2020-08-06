@@ -1,3 +1,9 @@
+## [2.2.96](#2296)
+Release Date: 2020-08-06
+
+### Fixes
+- Fix issue on SUM formula execution
+
 ## [2.2.95](#2295)
 Release Date: 2020-08-04
 
