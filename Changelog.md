@@ -1,3 +1,9 @@
+## [2.2.97](#2297)
+Release Date: 2020-09-04
+
+### Fixes
+- Fixed logout issue
+
 ## [2.2.96](#2296)
 Release Date: 2020-08-06
 
