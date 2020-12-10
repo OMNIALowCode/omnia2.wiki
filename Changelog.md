@@ -1,3 +1,10 @@
+## [2.2.99](#2299)
+Release Date: 2020-12-10
+
+### Fixes
+- Fixed files download on MacOS Chrome
+- Fixed retrieval of External Systems from local storage
+
 ## [2.2.97](#2297)
 Release Date: 2020-09-04
 
