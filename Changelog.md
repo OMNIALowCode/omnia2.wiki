@@ -1,3 +1,9 @@
+## [2.2.100](#22100)
+Release Date: 2021-03-05
+
+### Fixes
+- Fixed error on interactions update when ExternalSystemCode attribute value is changed
+
 ## [2.2.99](#2299)
 Release Date: 2020-12-10
 
