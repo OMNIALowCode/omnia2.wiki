@@ -1,3 +1,9 @@
+## [2.2.103](#22103)
+Release Date: 2021-06-17
+
+### Fixes
+- Columns size is not correct on MisEntityItems
+
 ## [2.2.102](#22102)
 Release Date: 2021-03-29
 
