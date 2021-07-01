@@ -1,8 +1,8 @@
-## [2.2.103](#22103)
-Release Date: 2021-06-17
+## [2.2.104](#22104)
+Release Date: 2021-07-01
 
 ### Fixes
-- Columns size is not correct on MisEntityItems
+- When grid column size is not defined, on render columns size is too small
 
 ## [2.2.102](#22102)
 Release Date: 2021-03-29
