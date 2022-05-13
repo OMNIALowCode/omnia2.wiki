@@ -1,3 +1,9 @@
+## [2.2.108](#22108)
+Release Date: 2022-05-13
+
+### Fixes
+- External system selection combo expands without limit, and not all entries are visible.
+
 ## [2.2.104](#22104)
 Release Date: 2021-07-01
 
