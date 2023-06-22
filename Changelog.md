@@ -1,3 +1,9 @@
+## [2.2.119](#22119)
+Release Date: 2023-06-22
+
+### Fixes
+- Fixed error on sending emails
+
 ## [2.2.108](#22108)
 Release Date: 2022-05-13
 
