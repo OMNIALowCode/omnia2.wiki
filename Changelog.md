@@ -1,3 +1,9 @@
+## [2.2.120](#22120)
+Release Date: 2023-07-24
+
+### Fixes
+- Fixed invalid date/time on Approval Trail when timezone is not UTC
+
 ## [2.2.119](#22119)
 Release Date: 2023-06-22
 
