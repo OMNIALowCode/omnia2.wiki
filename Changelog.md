@@ -1,3 +1,5 @@
+NOTE: OMNIA v2 is no longer supported. You can find the documentation for the current version [here](https://docs.omnialowcode.com/)
+
 ## [2.2.120](#22120)
 Release Date: 2023-07-24
 
